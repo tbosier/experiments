@@ -18,6 +18,8 @@ I saved a LunarLander pilot, gave it a different flying problem, and let an LLM 
 | [Can a compiler shrink a memory?](reinforcement-learning/compiler/) | Two bytes per agent plus shared rules preserved the earlier choices. Some useful information still disappeared. |
 | [Can smaller lessons teach LunarLander?](reinforcement-learning/lander/) | The agents used 44% fewer training moves, counting both lessons. |
 | [Can a lander fly a new course and still land?](reinforcement-learning/relay/) | Replay kept both skills. A separate 412-byte pilot was competitive too. |
+| [Can I freeze both pilots and just train the links?](reinforcement-learning/connections/) | That worked. A 512-byte update to the saved base still landed 95.58% of the time. |
+| [How much time do transfer and sleep save?](reinforcement-learning/timing/) | Reuse reached a modest target sooner. Scratch was stronger at high precision. Sleep cost extra training time. |
 
 [Try a short CPU run](reinforcement-learning/#quick-start) · [Browse the saved checkpoints](https://github.com/tbosier/experiments/releases/tag/rl-v1) · [MIT license](LICENSE)
 

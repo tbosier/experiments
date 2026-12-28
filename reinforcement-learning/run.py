@@ -9,7 +9,16 @@ from datetime import datetime
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
-STUDIES = ("mazes", "curricula", "sleep", "compiler", "lander", "relay")
+STUDIES = (
+    "mazes",
+    "curricula",
+    "sleep",
+    "compiler",
+    "lander",
+    "relay",
+    "connections",
+    "timing",
+)
 REPORTS = (
     "analyze",
     "curriculum_report",
@@ -17,6 +26,8 @@ REPORTS = (
     "compiler_report",
     "lander_report",
     "relay_report",
+    "connections_report",
+    "timing_report",
 )
 
 
@@ -81,6 +92,18 @@ def study(name, out, opts):
             script("relay_landings", folder, "--workers", opts.workers)
         script("relay_compact", out, *device)
         script("relay_verify", out)
+    elif name == "connections":
+        for program in (
+            "connections",
+            "connections_probe",
+            "connections_extra",
+            "connections_pairs",
+        ):
+            script(program, out, "--workers", opts.workers)
+        script("connections_clock", out)
+    elif name == "timing":
+        script("timing", out, *device)
+        script("timing_landings", out, "--workers", opts.workers)
     script(REPORTS[STUDIES.index(name)], out)
     shutil.copyfile(ROOT / name / "DESIGN.md", out / "DESIGN.md")
 

@@ -1,0 +1,38 @@
+{
+  "seeds": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+  ],
+  "arms": [
+    "scratch",
+    "111"
+  ],
+  "stages": [
+    "confirmed",
+    "full"
+  ],
+  "snapshots": [
+    128,
+    512,
+    3072
+  ],
+  "batch": 2048,
+  "offline_per_task": 256,
+  "mini": 512,
+  "epochs": 5,
+  "radius": 0.1,
+  "test_seed": 8753018,
+  "validation": 7812394,
+  "torch": "2.14.1+cu130",
+  "hardware": "NVIDIA GeForce RTX 5090"
+}

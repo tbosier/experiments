@@ -31,6 +31,6 @@ jobs:
       - name: Rebuild the reports and check the measured results
         run: |
           python run.py reports --out runs/reports
-          for study in mazes curricula sleep compiler lander relay; do
+          for study in mazes curricula sleep compiler lander relay connections timing; do
             diff -u "$study/REPORT.md" "runs/reports/$study/REPORT.md"
           done
