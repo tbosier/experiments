@@ -1,0 +1,27 @@
+{
+  "size": "135M",
+  "model_revision": "93efa2f097d58c2a74874c7e644dbc9b0cee75a2",
+  "data_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "seeds": [
+    73,
+    74,
+    75
+  ],
+  "ranks": [
+    1,
+    4,
+    16,
+    64,
+    128
+  ],
+  "device": "NVIDIA GeForce RTX 5090",
+  "torch": "2.14.1+cu130",
+  "batch": 16,
+  "lr": 2e-05,
+  "window": 256,
+  "blocks": 9934,
+  "val_blocks": 1037,
+  "parameters": 134515008,
+  "updated": 106168320,
+  "matrices": 210
+}

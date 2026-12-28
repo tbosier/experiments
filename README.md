@@ -2,6 +2,12 @@
 
 Small experiments about questions I keep coming back to. Each folder has the question, the result, what could explain it, and enough code and data to try it yourself.
 
+## [Language-model compression](llm-compression/)
+
+Can a model learn from a stream of text while keeping only small changes? I trained on WikiText-2, tested [how small the changes could get](llm-compression/REPORT.md) and compared [eight consecutive updates](llm-compression/chain/) to uninterrupted training. One rolling 2.44 MB update kept 89% of the improvement in test log loss on top of a 269 MB model.
+
+![Eight compressed changes to a language model](llm-compression/chain/comparison.png)
+
 ## [Reinforcement learning](reinforcement-learning/)
 
 Why should an agent start over every time the world changes?
@@ -20,6 +26,7 @@ I saved a LunarLander pilot, gave it a different flying problem, and let an LLM 
 | [Can a lander fly a new course and still land?](reinforcement-learning/relay/) | Replay kept both skills. A separate 412-byte pilot was competitive too. |
 | [Can I freeze both pilots and just train the links?](reinforcement-learning/connections/) | That worked. A 512-byte update to the saved base still landed 95.58% of the time. |
 | [How much time do transfer and sleep save?](reinforcement-learning/timing/) | Reuse reached a modest target sooner. Scratch was stronger at high precision. Sleep cost extra training time. |
+| [Does task ten cost less than task two?](reinforcement-learning/lifetime/) | A four-update limit on reuse helped. An unlimited attempt could hold the agent back. |
 
 [Try a short CPU run](reinforcement-learning/#quick-start) · [Browse the saved checkpoints](https://github.com/tbosier/experiments/releases/tag/rl-v1) · [MIT license](LICENSE)
 

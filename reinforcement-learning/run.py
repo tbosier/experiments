@@ -18,6 +18,7 @@ STUDIES = (
     "relay",
     "connections",
     "timing",
+    "lifetime",
 )
 REPORTS = (
     "analyze",
@@ -28,6 +29,7 @@ REPORTS = (
     "relay_report",
     "connections_report",
     "timing_report",
+    "lifetime_report",
 )
 
 
@@ -101,6 +103,8 @@ def study(name, out, opts):
         ):
             script(program, out, "--workers", opts.workers)
         script("connections_clock", out)
+    elif name == "lifetime":
+        script("lifetime", out, "--workers", opts.workers)
     elif name == "timing":
         script("timing", out, *device)
         script("timing_landings", out, "--workers", opts.workers)

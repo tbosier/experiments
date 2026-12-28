@@ -1,0 +1,58 @@
+{
+  "methods": [
+    "scratch",
+    "library",
+    "rank4",
+    "restart",
+    "rank4_restart"
+  ],
+  "seeds": [
+    321,
+    322,
+    323,
+    324,
+    325,
+    326,
+    327,
+    328,
+    329,
+    330,
+    331,
+    332
+  ],
+  "names": [
+    "Stock A",
+    "Stock B",
+    "Corridor A",
+    "Corridor B",
+    "Dispatch A",
+    "Dispatch B",
+    "Stopping A",
+    "Stopping B",
+    "Gates A",
+    "Gates B"
+  ],
+  "workers": 8,
+  "steps": 512,
+  "lanes": 64,
+  "horizon": 8,
+  "epochs": 4,
+  "cap": 48,
+  "target": 0.9,
+  "replay": 64,
+  "width": 32,
+  "rank": 4,
+  "torch": "2.14.1+cpu",
+  "columns": [
+    "task",
+    "updates",
+    "initial",
+    "before_storage",
+    "lookup_s",
+    "train_s",
+    "store_s",
+    "bytes",
+    "partner_seen",
+    "probes"
+  ]
+}

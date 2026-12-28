@@ -2,9 +2,9 @@ name: RL reproducibility
 on:
   push:
     branches: [main]
-    paths: ['reinforcement-learning/**', '.github/workflows/rl.yml']
+    paths: ['reinforcement-learning/**', 'llm-compression/**', '.github/workflows/rl.yml']
   pull_request:
-    paths: ['reinforcement-learning/**', '.github/workflows/rl.yml']
+    paths: ['reinforcement-learning/**', 'llm-compression/**', '.github/workflows/rl.yml']
   workflow_dispatch:
 permissions:
   contents: read
@@ -31,6 +31,13 @@ jobs:
       - name: Rebuild the reports and check the measured results
         run: |
           python run.py reports --out runs/reports
-          for study in mazes curricula sleep compiler lander relay connections timing; do
+          for study in mazes curricula sleep compiler lander relay connections timing lifetime; do
             diff -u "$study/REPORT.md" "runs/reports/$study/REPORT.md"
           done
+      - name: Check language-model compression and rebuild WikiText reports
+        working-directory: llm-compression
+        run: |
+          python -m unittest -v
+          python report.py
+          python chain_report.py
+          git diff --exit-code -- REPORT.md chain/REPORT.md

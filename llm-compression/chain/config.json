@@ -1,0 +1,27 @@
+{
+  "model": "135M",
+  "chunks": [
+    1200,
+    1216,
+    1200,
+    1216,
+    1216,
+    1200,
+    1216,
+    1214
+  ],
+  "hold_per_chunk": 32,
+  "batch": 16,
+  "window": 256,
+  "updates": 605,
+  "rank": 4,
+  "lr": 2e-05,
+  "arms": [
+    "chain",
+    "continuous",
+    "reset",
+    "rolling"
+  ],
+  "torch": "2.14.1+cu130",
+  "device": "NVIDIA GeForce RTX 5090"
+}
