@@ -1,0 +1,56 @@
+# What can a reinforcement learning agent reuse?
+
+These six studies follow one question from a shuffled maze to a pilot that learns two jobs. Pick any study. Each starts from saved inputs, so you can skip straight to the question you care about.
+
+## Quick start
+
+The tested setup is Linux x86-64 and Python 3.12. Run from a terminal with Git and Python installed.
+
+```sh
+git clone https://github.com/tbosier/experiments.git
+cd experiments/reinforcement-learning
+python3.12 -m venv .venv
+source .venv/bin/activate
+python -m pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu
+python -m pip install -r requirements.txt
+python run.py smoke
+```
+
+The smoke run trains tiny maze agents, verifies 56 stored policies, checks the Boolean compiler, flies two Box2D landings and runs a short PPO comparison. It only checks that the parts work. For measured results use the full commands below. No API key, external model, GPU or release download is needed for this path.
+
+Try two questions with the same eight sensor bits. The agent has an extra memory about one specific place.
+
+```sh
+python src/sleep_agent.py warehouse 25
+python src/sleep_agent.py warehouse 25 --location 533
+```
+
+It should say go for the first and change its decision to pause at site 533. Open [the warehouse explorer](compiler/explorer.html) or [the flight recorder](relay/explorer.html) directly in a browser from the local checkout. Both pages work offline.
+
+## Reproduce a result
+
+Run these commands from this folder with the environment active. Each writes to a new directory in `runs/`. Supply `--out path` to choose a fresh folder. Published data stays in place.
+
+| Command | What runs |
+|---|---|
+| `python run.py test` | Unit tests. One native build test skips if Martin is absent. |
+| `python run.py reports` | Regenerate all six reports from archived measurements, without training. |
+| `python run.py mazes` | [Paired maze transfers, retention, and ten layouts](mazes/) |
+| `python run.py curricula` | [63 logic curricula, transfer, rehearsal, and composition](curricula/) |
+| `python run.py sleep` | [Consolidation and selective recall](sleep/) |
+| `python run.py bench` | [CPU lookup vs integrated controller](sleep/bench/REPORT.md) |
+| `python run.py compiler` | [Portable memory compiler and generalization tests](compiler/) |
+| `python run.py lander --workers 4` | [LunarLander lessons and matched PPO](lander/) |
+| `python run.py relay --workers 4` | [Drift Relay transfer, offline replay, and fresh landings](relay/) |
+| `python run.py all` | Train all six studies using each study’s bundled starting state. |
+
+The full workloads are much larger than the smoke run. For accelerated training, install a CUDA-enabled build of PyTorch 2.14.1 instead of the CPU wheel above, then use e.g. `python run.py relay --device cuda`. The original runs used a 5090 with CUDA 13.0 and a Ryzen 9 5900X. The Box2D studies use Linux process workers on CPU. Reduce `--workers` if memory is limited. The source is shared in [src](src/). Each study links its main scripts.
+
+## What’s included?
+
+- Each study contains a short overview, a design note, a report, raw measurements and configuration. The reports describe the original runs. Random streams, PyTorch kernels, numerical precision and hardware can change retraining results. Rebuilding a report and retraining an agent answer different questions.
+- We use the published checkpoints at study boundaries so each comparison starts from the same prior even if earlier training varies. For example, the logic study uses the saved second-maze network. The sleep study includes the exact reader and controller slices in [sleep-inputs.safetensors](curricula/sleep-inputs.safetensors). The flight study reuses all 12 landing runs. `all` runs these as independent studies.
+- The model prompts, replies, and measured call times are saved. All commands above replay those replies locally. A new planner invocation can use service quota and produce a different plan. Only run the standalone proposal scripts if you want to make a new proposal. The optional native compiler uses [Martin](https://github.com/tbosier/martinLang) via `MARTIN_BIN` or `PATH`. Use `python run.py compiler --native` to test it.
+- Extra neural checkpoints are [release downloads](https://github.com/tbosier/experiments/releases/tag/rl-v1). Use them only to inspect all the original networks or replay their exact actions. Download a ZIP, then run `python checkpoints.py /path/to/rl-mazes.zip`, substituting the file you chose. The importer checks the [published SHA-256 and file list](checkpoints.json). It leaves existing files alone. Retraining produces these checkpoints too.
+
+If something differs, please share the command, Python and Torch versions, device and result in [Discussions](https://github.com/tbosier/experiments/discussions).

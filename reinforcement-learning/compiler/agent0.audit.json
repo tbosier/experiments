@@ -1,0 +1,104 @@
+{
+  "native_verified": true,
+  "nodes": 49,
+  "rules": {
+    "world0": {
+      "dead": [
+        "x5"
+      ],
+      "source_operations": 4,
+      "nodes": 12,
+      "inputs_checked": 256
+    },
+    "repairedworld0": {
+      "dead": [],
+      "source_operations": 9,
+      "nodes": 27,
+      "inputs_checked": 256
+    },
+    "d0": {
+      "dead": [],
+      "source_operations": 2,
+      "nodes": 15,
+      "inputs_checked": 256
+    },
+    "d1": {
+      "dead": [
+        "x0"
+      ],
+      "source_operations": 2,
+      "nodes": 13,
+      "inputs_checked": 256
+    },
+    "d2": {
+      "dead": [
+        "x0",
+        "x1"
+      ],
+      "source_operations": 2,
+      "nodes": 11,
+      "inputs_checked": 256
+    },
+    "d3": {
+      "dead": [
+        "x0",
+        "x1",
+        "x2"
+      ],
+      "source_operations": 2,
+      "nodes": 9,
+      "inputs_checked": 256
+    },
+    "d4": {
+      "dead": [
+        "x0",
+        "x1",
+        "x2",
+        "x3"
+      ],
+      "source_operations": 2,
+      "nodes": 7,
+      "inputs_checked": 256
+    },
+    "d5": {
+      "dead": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4"
+      ],
+      "source_operations": 2,
+      "nodes": 5,
+      "inputs_checked": 256
+    },
+    "d6": {
+      "dead": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5"
+      ],
+      "source_operations": 2,
+      "nodes": 3,
+      "inputs_checked": 256
+    },
+    "d7": {
+      "dead": [
+        "x0",
+        "x1",
+        "x2",
+        "x3",
+        "x4",
+        "x5",
+        "x6"
+      ],
+      "source_operations": 0,
+      "nodes": 1,
+      "inputs_checked": 256
+    }
+  },
+  "shared_nodes_saved": 54
+}

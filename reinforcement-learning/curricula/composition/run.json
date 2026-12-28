@@ -1,0 +1,57 @@
+{
+  "methods": [
+    "direct/prior",
+    "direct/all",
+    "direct/any",
+    "direct/none",
+    "direct/one",
+    "direct/order",
+    "direct/any+none+order",
+    "direct/path",
+    "direct/order+path",
+    "direct/any+none+order+path",
+    "direct/any+none+one+order+path",
+    "direct/symbols",
+    "direct/all+any+none+one+order+path",
+    "direct/mixed_maze",
+    "head/prior",
+    "head/all",
+    "head/any",
+    "head/none",
+    "head/one",
+    "head/order",
+    "head/any+none+order",
+    "head/path",
+    "head/order+path",
+    "head/any+none+order+path",
+    "head/any+none+one+order+path",
+    "head/symbols",
+    "head/all+any+none+one+order+path",
+    "head/mixed_maze",
+    "head/bank_equal",
+    "head/bank_long"
+  ],
+  "block": 32,
+  "rng": 65081,
+  "probes": [
+    0,
+    64,
+    256,
+    1024,
+    2048,
+    4096
+  ],
+  "seconds": 20.173736836994067,
+  "names": [
+    "both",
+    "either",
+    "exclusive",
+    "implies"
+  ],
+  "controller": [
+    6,
+    16,
+    16,
+    1
+  ]
+}

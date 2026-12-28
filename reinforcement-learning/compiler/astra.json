@@ -1,0 +1,17 @@
+{
+  "invocation": {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "max",
+    "seconds": 54.21
+  },
+  "proposal": {
+    "source": "f0(a,b) = a ^ b\nf1(a,b) = a & b\nf2(a,b) = ~a | b\nf3(a,b) = a | b\npause(a,b,c,d,e,f,g) = f3(f1(a,~b),~c & ~d & e & f & g)\nw0(x0,x1,x2,x3,x4,x5,x6,x7) = pause(x3,x2,x1,x4,x5,x6,~x7)\nw1(x0,x1,x2,x3,x4,x5,x6,x7) = pause(x2,x6,x0,x1,x3,x4,x5)\nw2(x0,x1,x2,x3,x4,x5,x6,x7) = pause(~x1,x4,x0,x7,x3,x5,x6)",
+    "memory": {
+      "min_incidents": 3,
+      "min_days": 2,
+      "max_clear_percent": 0,
+      "rank_by": "net_cost"
+    },
+    "summary": "The bandits learn XOR, AND, implication, and OR. Each warehouse shares a two-sensor routine pause condition and a five-sensor hazard condition. Retain up to eight location overrides with at least three incidents across two or more days and no clear visits, prioritizing net cost."
+  }
+}

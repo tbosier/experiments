@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Drift Relay · Flight recorder</title>
+<style>
+:root{--ink:#122e34;--soft:#445f61;--a:#00796d;--b:#ae4e0e;--line:#c8d7d6;--bg:#f5f7f2}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1130px;margin:auto;padding:36px 4vw 50px}
+h1,h2,p{margin:0}
+h1{font-size:clamp(34px,5vw,58px);letter-spacing:-.055em;line-height:1.1;margin:12px 0}
+p{max-width:780px;color:var(--soft)}
+small,label,.tag{font-size:13px;font-weight:600}
+.tag{letter-spacing:.14em;text-transform:uppercase;color:var(--a);display:flex;align-items:center;gap:8px}
+.tag:before{content:"";display:inline-block;width:22px;border-top:3px solid}
+.grid,.pair{display:grid;gap:18px}
+.grid{grid-template-columns:1fr 1.22fr 1fr;margin:26px 0 18px}
+.pair{grid-template-columns:1fr 1fr}
+label{color:var(--soft);display:block}
+select,button{font:inherit;font-size:15px;font-weight:600;color:var(--ink);border:1px solid var(--line);background:white;border-radius:8px;padding:9px 10px;min-width:0}
+select{display:block;width:100%;margin-top:5px}
+button{cursor:pointer}
+button:hover{background:#e3eeec}
+select:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #62acae}
+.trace{padding:12px 18px 14px;background:#fff;border-radius:5px 5px 12px 12px;border-top:4px solid var(--hue)}
+.trace label,.count{color:var(--hue)}
+.trace select{padding:4px 2px;border:0;border-radius:0;font-size:17px;margin:0 0 3px}
+.stats{display:flex;gap:6px 15px;align-items:baseline;flex-wrap:wrap}
+.count{font-size:26px;font-weight:750;letter-spacing:-.04em}
+.note{font-size:13px;color:var(--soft)}
+.trace div:last-child{font-size:14px}
+.board{margin-top:18px;background:#fff;border:1px solid var(--line);border-radius:14px;padding:18px}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:14px}
+h2{font-size:17px;letter-spacing:-.02em}
+#tick{font-variant-numeric:tabular-nums;font-weight:700;color:var(--soft)}
+svg{width:100%;display:block;height:auto;overflow:visible;margin-top:8px}
+input{width:100%;accent-color:var(--a);margin:8px 0;cursor:pointer;height:22px}
+#hint{font-size:14px;margin-top:8px}
+footer{margin-top:20px;font-size:14px;color:var(--soft)}
+footer b{color:var(--ink)}
+@media(max-width:660px){main{padding:23px 14px}p{font-size:14px}.grid,.pair{gap:10px}.grid{grid-template-columns:1fr 1fr}.grid label:nth-child(2){grid-row:2;grid-column:1/-1}select{font-size:14px}.pair{grid-template-columns:1fr}.trace{padding:8px 12px}.trace select{font-size:16px}.stats{gap:6px}.count{font-size:21px}.board{padding:12px}.bar{gap:8px}h2{font-size:15px}.trace div:last-child{font-size:13px}}
+</style>
+<main>
+<div class="tag">Drift Relay &nbsp; / &nbsp; flight recorder</div>
+<h1>What did the pilot bring along?</h1>
+<p>Every 24 ticks, the courier must meet a drifting beacon. A pulse sends it up. Coasting lets gravity take over. Compare two policies on the same flight and see which can reach all 12.</p>
+<div class="grid">
+<label>Allowed miss<select id="level"><option value="1">Tight ±0.10</option><option value="0">Standard ±0.20</option></select></label>
+<label>Training checkpoint<select id="stage"><option value="initial">Before flight training</option><option value="milestone">First confirmed target</option><option value="final">After the full budget</option></select></label>
+<label>Held-out route<select id="course"></select></label>
+</div>
+<div class="pair">
+<div class="trace" style="--hue:var(--a)"><label>Solid line<select id="a"></select></label><div class="stats"><span id="ca" class="count"></span><span class="note" id="sa"></span></div><div id="ha"></div></div>
+<div class="trace" style="--hue:var(--b)"><label>Dashed line<select id="b"></select></label><div class="stats"><span id="cb" class="count"></span><span class="note" id="sb"></span></div><div id="hb"></div></div>
+</div>
+<div class="board">
+<div class="bar"><h2>Flight altitude &amp; pulse timing</h2><span id="tick"></span></div>
+<svg id="sky" role="img" aria-label="Flight height against time with vertical beacon windows, end points and two rows of pulse times"></svg>
+<input id="cursor" type="range" min="0" max="288" value="24" aria-label="Inspect tick">
+<div class="bar"><button id="prev">← 24 ticks</button><button id="next">24 ticks →</button></div>
+<p id="hint">The dark vertical bars show where each beacon will be at intercept. Each short mark below the plot is a pulse by the matching pilot. Move the slider to inspect the flight.</p>
+</div>
+<footer><b id="seed"></b> · Each route comes from the first 32 held-out courses. The paths are CPU replays checked against GPU scores. Each policy qualifies separately after two checks averaging at least 10 captures over 128 routes. For the one-skill comparisons, the other two slots start with fresh weights.</footer>
+</main>
+<script>
+const D=/*DATA*/;
+const $=id=>document.getElementById(id);
+const names={'111':'All three trained skills','010':'Trained throttle only','100':'Trained lander only','000':'Fresh weights in the same slots',rule:'Pulse rule alone',scratch:'Scratch PPO'};
+for(const key of ['a','b']){
+ for(const id of ['111','010','100','000','rule','scratch']) $(key).add(new Option(names[id],id));
+}
+$('a').value='111';$('b').value='scratch';
+for(let i=0;i<D[0].courses.length;i++) $('course').add(new Option('Route '+String(i+1).padStart(2,'0'),i));
+function draw(){
+ const data=D[+$('level').value],checkpoint=$('stage').value,route=+$('course').value,tick=+$('cursor').value;
+ const w=Math.max(300,$('sky').clientWidth),left=29,span=w-left-10,top=30,height=w<480?210:252,bottom=height+top;
+ const X=t=>left+t/288*span,Y=h=>top+(1-h)*height/2;
+ $('sky').setAttribute('viewBox','0 0 '+w+' '+(bottom+70));
+ $('tick').textContent='Tick '+tick+' / 288';$('seed').textContent='Pilot seed '+data.seed;
+ let svg='';
+ const line=(x,y,x2,y2,color,width=1)=>'<line x1="'+x+'" x2="'+x2+'" y1="'+y+'" y2="'+y2+'" stroke="'+color+'" stroke-width="'+width+'"/>';
+ const label=(x,y,s,anchor='middle')=>'<text x="'+x+'" y="'+y+'" fill="#445f61" font-family="system-ui" font-size="11" text-anchor="'+anchor+'">'+s+'</text>';
+ for(const h of [-1,-.5,0,.5,1]) svg+=line(left,Y(h),w-6,Y(h),'#dce4e4')+label(left-5,Y(h)+4,h,'end');
+ data.courses[route].forEach((y,i)=>{
+   const x=X((i+1)*24);
+   svg+=label(x,17,i+1)+line(x,top,x,bottom,'#edf1f0')+line(x,Y(y-data.radius),x,Y(y+data.radius),'#335155',w<480?4:6);
+ });
+ const traces=['a','b'].map(key=>data.paths[checkpoint][$(key).value][route]);
+ traces.forEach((tr,j)=>{
+   const key=j?'b':'a',hue=j?'#ae4e0e':'#00796d',last=tr.heights.length-1,at=Math.min(tick,last);
+   const steps=checkpoint==='initial'?0:checkpoint==='final'?data.budget:data.milestone[$(key).value];
+   $('c'+key).textContent=tr.passed+' / 12';
+   $('s'+key).textContent=steps.toLocaleString('en-US')+' training moves';
+   $('h'+key).textContent=(tick>=last?(tr.passed===12?'Finished':'Missed at tick '+last):'Height '+(tr.heights[at]/10000).toFixed(3))+' · '+tr.pulses.filter(k=>k<at).length+' pulses so far';
+   const path=tr.heights.map((h,t)=>X(t).toFixed(2)+','+Y(h/10000).toFixed(2)).join(' ');
+   svg+='<polyline fill="none" stroke="'+hue+'" points="'+path+'" stroke-linejoin="round" stroke-width="'+(j?2:2.5)+'" stroke-dasharray="'+(j?'5 3':'none')+'"/>';
+   const py=bottom+25+j*22;
+   svg+=label(left-6,py+3,j?'B':'A','end')+line(left,py,w-6,py,'#dce4e4');
+   for(const t of tr.pulses)svg+=line(X(t),py-6,X(t),py+6,hue,2);
+   svg+='<circle cx="'+X(at)+'" cy="'+Y(tr.heights[at]/10000)+'" r="'+(j?4:6)+'" stroke="white" stroke-width="1.5" fill="'+hue+'"/>';
+ });
+ $('sky').innerHTML=line(X(tick),top-1,X(tick),bottom+56,'#92a5a6',1.3)+svg;
+}
+for(const id of ['level','stage','course','a','b','cursor']) $(id).addEventListener('input',draw);
+$('prev').onclick=()=>{$('cursor').value=+$('cursor').value-24;draw()};
+$('next').onclick=()=>{$('cursor').value=+$('cursor').value+24;draw()};
+window.addEventListener('resize',draw);draw();
+</script>
+</html>

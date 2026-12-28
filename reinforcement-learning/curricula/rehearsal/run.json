@@ -1,0 +1,10 @@
+{
+  "methods": [
+    "blocks",
+    "blocks_old_rules",
+    "blocks_both",
+    "mixed_maze",
+    "mixed"
+  ],
+  "seconds": 44.95456492199446
+}

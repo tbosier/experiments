@@ -1,0 +1,6 @@
+*.csv text eol=lf
+*.safetensors binary
+*.npz binary
+*.bin binary
+# Keep the archived planner request byte-for-byte.
+reinforcement-learning/lander/prompt.txt -text -whitespace

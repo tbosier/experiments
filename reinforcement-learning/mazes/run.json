@@ -1,0 +1,57 @@
+{
+  "config": {
+    "out": "mazes",
+    "device": "cuda",
+    "seeds": 128,
+    "first": 0,
+    "rng": 62911,
+    "steps": 900,
+    "interval": 10,
+    "pre_steps": 600,
+    "batch": 32,
+    "pre_lr": 0.003,
+    "lr": 0.003,
+    "buffer_steps": 64,
+    "replay": 128,
+    "target_period": 10,
+    "decay_steps": 400,
+    "gamma": 0.94
+  },
+  "cases": [
+    "plain_scratch",
+    "plain_symbols",
+    "plain_logic",
+    "gates_scratch",
+    "gates_symbols",
+    "gates_logic",
+    "gates_reader"
+  ],
+  "arms": [
+    "scratch",
+    "symbols",
+    "logic"
+  ],
+  "layers": [
+    96,
+    64,
+    64,
+    1
+  ],
+  "directions": "NESW",
+  "cells": 64,
+  "command": [
+    "src/experiment.py",
+    "--out",
+    "mazes"
+  ],
+  "hardware": "NVIDIA GeForce RTX 5090",
+  "python": "3.12.14",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "numpy": "2.5.4",
+  "safetensors": "0.8.0",
+  "parameters": 10433,
+  "pre_seconds": 3.979196824016981,
+  "peak_allocated": 1492202496,
+  "seconds": 16.496137357025873
+}

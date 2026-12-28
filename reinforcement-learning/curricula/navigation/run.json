@@ -1,0 +1,72 @@
+{
+  "methods": [
+    "scratch",
+    "prior",
+    "all",
+    "any",
+    "none",
+    "one",
+    "order",
+    "any+none+order",
+    "path",
+    "order+path",
+    "any+none+order+path",
+    "any+none+one+order+path",
+    "all+any+none+one+order+path",
+    "symbols",
+    "pair practice",
+    "mixed_reader",
+    "bank_equal",
+    "bank_long",
+    "pair_reader",
+    "oracle"
+  ],
+  "direct": [
+    "scratch",
+    "prior",
+    "all",
+    "any",
+    "none",
+    "one",
+    "order",
+    "any+none+order",
+    "path",
+    "order+path",
+    "any+none+order+path",
+    "any+none+one+order+path",
+    "all+any+none+one+order+path",
+    "symbols",
+    "pair practice"
+  ],
+  "readers": [
+    "mixed_reader",
+    "bank_equal",
+    "bank_long",
+    "pair_reader",
+    "oracle"
+  ],
+  "seeds": 128,
+  "length": 4,
+  "cfg": {
+    "batch": 32,
+    "interval": 10,
+    "lr": 0.003,
+    "steps": 1800,
+    "gamma": 0.94,
+    "replay": 128,
+    "buffer_steps": 64,
+    "target_period": 10,
+    "decay_steps": 600,
+    "rng": 805201
+  },
+  "plain_steps": 900,
+  "states": 128,
+  "reader_shape": [
+    3,
+    128,
+    2,
+    6,
+    4096
+  ],
+  "seconds": 68.30749646999175
+}

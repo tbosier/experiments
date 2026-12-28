@@ -1,0 +1,37 @@
+{
+  "out": "sleep",
+  "device": "cuda",
+  "seeds": 128,
+  "development": 128,
+  "seed": 730013,
+  "dev_seed": 492164,
+  "updates": 1600,
+  "steps": 40,
+  "capacity": 8,
+  "methods": [
+    "before",
+    "cache_only",
+    "uniform",
+    "popular",
+    "surprise",
+    "uniform_cost",
+    "cost",
+    "vote",
+    "forecast_only",
+    "forecast_frequency",
+    "forecast_cost",
+    "adaptive",
+    "all_sites",
+    "forecast_all"
+  ],
+  "replay": [
+    "uniform",
+    "cost",
+    "vote",
+    "forecast"
+  ],
+  "days": 6,
+  "seconds": 19.665714532980928,
+  "fit_seconds": 7.495507996995002,
+  "hardware": "NVIDIA GeForce RTX 5090"
+}

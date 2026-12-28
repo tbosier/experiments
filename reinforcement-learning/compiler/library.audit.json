@@ -1,0 +1,55 @@
+{
+  "native_verified": true,
+  "nodes": 33,
+  "rules": {
+    "f0": {
+      "dead": [],
+      "source_operations": 1,
+      "nodes": 3,
+      "inputs_checked": 4
+    },
+    "f1": {
+      "dead": [],
+      "source_operations": 1,
+      "nodes": 2,
+      "inputs_checked": 4
+    },
+    "f2": {
+      "dead": [],
+      "source_operations": 2,
+      "nodes": 2,
+      "inputs_checked": 4
+    },
+    "f3": {
+      "dead": [],
+      "source_operations": 1,
+      "nodes": 2,
+      "inputs_checked": 4
+    },
+    "w0": {
+      "dead": [
+        "x0"
+      ],
+      "source_operations": 2,
+      "nodes": 9,
+      "inputs_checked": 256
+    },
+    "w1": {
+      "dead": [
+        "x7"
+      ],
+      "source_operations": 1,
+      "nodes": 11,
+      "inputs_checked": 256
+    },
+    "w2": {
+      "dead": [
+        "x2"
+      ],
+      "source_operations": 2,
+      "nodes": 10,
+      "inputs_checked": 256
+    }
+  },
+  "shared_nodes_saved": 6
+}

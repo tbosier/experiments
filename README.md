@@ -1,0 +1,26 @@
+# Experiments
+
+Small experiments about questions I keep coming back to. Each folder has the question, the result, what could explain it, and enough code and data to try it yourself.
+
+## [Reinforcement learning](reinforcement-learning/)
+
+Why should an agent start over every time the world changes?
+
+I saved a LunarLander pilot, gave it a different flying problem, and let an LLM connect three old networks. The combination hit the target in about a fifth as many training moves as a fresh agent. Then a much simpler idea worked almost as well. The [flight experiment](reinforcement-learning/relay/) includes that control and the comparison after a full training budget.
+
+![What the pilot learned and what it forgot](reinforcement-learning/relay/comparison.png)
+
+| Question | What happened |
+|---|---|
+| [Does a second maze get easier?](reinforcement-learning/mazes/) | Navigation practice roughly halved the work when the goal stayed put. |
+| [Which logic lessons transfer?](reinforcement-learning/curricula/) | Across 63 mixtures, a reusable reader helped most when the new task actually needed it. |
+| [Can an agent put its notes away?](reinforcement-learning/sleep/) | Offline replay restored quiz accuracy. For a tiny table, lookup was cheaper. |
+| [Can a compiler shrink a memory?](reinforcement-learning/compiler/) | Two bytes per agent plus shared rules preserved the earlier choices. Some useful information still disappeared. |
+| [Can smaller lessons teach LunarLander?](reinforcement-learning/lander/) | The agents used 44% fewer training moves, counting both lessons. |
+| [Can a lander fly a new course and still land?](reinforcement-learning/relay/) | Replay kept both skills. A separate 412-byte pilot was competitive too. |
+
+[Try a short CPU run](reinforcement-learning/#quick-start) · [Browse the saved checkpoints](https://github.com/tbosier/experiments/releases/tag/rl-v1) · [MIT license](LICENSE)
+
+## What would you try?
+
+I’d be especially interested in a task where two old skills together beat either one alone. If you have an idea, another explanation, or a run that went differently, [start a discussion](https://github.com/tbosier/experiments/discussions). Bugs and reproduction trouble are welcome in [Issues](https://github.com/tbosier/experiments/issues).

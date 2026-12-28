@@ -1,0 +1,13 @@
+# Could a pilot learn to land in pieces?
+
+I split the controls into steering and throttle. A planner designed two simplified lessons. Each specialist learned with PPO, then the two networks became one trainable LunarLander-v3 actor.
+
+**The curriculum used 150,187 training actions versus 270,336 from scratch**, counting both lessons. That’s 44.4% fewer over 12 paired seeds. The one-time planner call cost more wall time than it saved on a single run. Both approaches ended at similar scores.
+
+From the [RL folder](../#quick-start), run the full CPU comparison with the saved plan.
+
+```sh
+python run.py lander --workers 4
+```
+
+[Design](DESIGN.md) · [Results](REPORT.md) · [Prompt](prompt.txt) · [Lesson plan](curriculum.json) · [PPO](../src/lander_ppo.py) · [Specialists and merge](../src/lander_drills.py)

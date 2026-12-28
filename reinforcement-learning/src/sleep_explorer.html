@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>After sleep · A warehouse policy lab</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#182f35;--dim:#4c6669;--pale:#f3f5f2;--line:#d9e1dc;--blue:#364a99;--green:#08705c;--red:#aa411d}
+body{margin:0;background:var(--pale);color:var(--ink);font:15px/1.48 system-ui,sans-serif}
+main{max-width:1120px;margin:0 auto;padding:30px 36px 50px}
+header,.row,.buttons,.tags{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+header{border-bottom:1px solid #cddad2;padding-bottom:16px}
+.label,header,.mono{font:600 12px/1.45 ui-monospace,'DejaVu Sans Mono',monospace;letter-spacing:.065em}
+.label,header{text-transform:uppercase;color:var(--dim)}
+header strong{color:var(--green)}
+h1{margin:22px 0 4px;letter-spacing:-.045em;font-size:clamp(29px,4.5vw,44px);line-height:1.16}
+h2{font-size:19px;margin:0;letter-spacing:-.025em}
+p{margin:6px 0;color:var(--dim)}
+.lead{font-size:16px;max-width:800px}
+button,select{color:var(--ink);padding:9px 12px;border-radius:7px;border:1px solid #bfcfc8;font:600 14px system-ui;background:white;cursor:pointer}
+button:hover,select:hover{border-color:var(--green);background:#f0fbf4}
+button:focus-visible,select:focus-visible{outline:3px solid #4c6ce3;outline-offset:2px}
+button:active{transform:translateY(1px)}
+.buttons{justify-content:flex-start;margin:23px 0 17px;gap:8px}
+.buttons button{border-radius:30px}
+.buttons label{margin-left:auto}
+.wrap{display:grid;grid-template-columns:1.44fr 1fr;gap:17px;align-items:start}
+section{background:white;border:1px solid var(--line);border-radius:14px;padding:23px 25px}
+#switches{display:grid;grid-template-columns:repeat(8,1fr);gap:7px;margin:13px 0 17px}
+.bit{font:600 21px ui-monospace,monospace;background:#f4f7f6;padding:7px 0 10px}
+.bit small{display:block;font:12px ui-monospace,monospace;font-weight:400;color:var(--dim);margin-bottom:4px}
+.bit[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:white}
+.bit[aria-pressed=true] small{color:#acdbcc}
+#explain{min-height:68px;padding:13px 15px;background:#e8f5ee;border-left:3px solid var(--green);color:#184e41;font-size:14px;margin:16px 0;border-radius:4px}
+#grid{max-width:315px;margin:20px auto 17px;display:grid;grid-template-columns:repeat(16,1fr);gap:3px}
+#grid button,.square{padding:0;border:none;border-radius:3px;background:#e2e9e5;aspect-ratio:1}
+#grid .pause,.square.pause{background:#228670}
+#grid .change,.square.change{background:#de6a33}
+#grid .selected{outline:2px solid #172f36;outline-offset:1px}
+#grid button:hover{box-shadow:inset 0 0 0 2px var(--ink)}
+.tags{font-size:13px;justify-content:center;color:var(--dim);gap:15px}
+.square{width:11px;display:inline-block;margin-right:6px}
+.score{padding:12px 0;border-bottom:1px solid #e4eae5;display:flex;align-items:center;justify-content:space-between;gap:12px}
+.score small{display:block;color:var(--dim);font-size:13px;margin-top:1px}
+.score b,.last b{padding:4px 11px;border-radius:6px;color:var(--green);background:#e6f5ef;font-size:15px;min-width:66px;text-align:center}
+b.hold{background:#fff1db;color:#934017}
+.last{margin-top:15px;display:flex;align-items:center;justify-content:space-between;gap:5px;flex-wrap:wrap}
+.last select{font-size:13px;max-width:100%}
+.sub{font-size:13px;color:var(--dim)}
+#stats{margin-top:13px;font-size:14px}
+details{font-size:14px;color:var(--dim);margin-top:17px}
+summary{cursor:pointer;color:var(--ink);font-weight:650}
+pre{background:var(--ink);color:#cdffe7;padding:14px;border-radius:8px;overflow:auto;line-height:1.65}
+footer{font-size:13px;color:var(--dim);margin-top:18px}
+@media(max-width:870px){.wrap{grid-template-columns:1fr}main{padding:20px 15px}.buttons label{margin-left:0}section{padding:18px}.bit{font-size:17px}#switches{gap:4px}.buttons button{font-size:12px;padding:8px 9px}}
+@media(max-width:510px){.last{display:grid;grid-template-columns:1fr auto}.last label{grid-column:1/3}.last select{width:100%;min-width:0}}
+</style>
+<main>
+<header><strong>◒ &nbsp; Offline learning lab</strong><span>Experiment 04 &nbsp; / &nbsp; 128 saved agents</span></header>
+<h1>What changed after sleep?</h1>
+<p class="lead">Flip a sensor or choose a case. Both neural networks run here from saved weights. The middle decision comes from the rule compiled from Astra’s proposal.</p>
+<div class="buttons">
+<button id="warning">Missed warning</button>
+<button id="exception">Local exception</button>
+<button id="rewire">Changed wiring</button>
+<button id="random">Random reading</button>
+<label class="sub">Warehouse &nbsp;<select id="world" aria-label="Warehouse"></select></label>
+</div>
+<div class="wrap">
+<section>
+<div class="row"><h2>Sensor inputs</h2><span id="pattern" class="mono"></span></div>
+<div id="switches"></div>
+<div class="row"><label class="sub" for="board">Sensor board</label><select id="board"><option value="old">Original</option><option value="broken">Changed · raw readings</option><option value="fixed">Changed · adapter on</option></select></div>
+<div id="explain" aria-live="polite"></div>
+<div class="score"><div>Before sleep<small>Original network with no lookup</small></div><b id="before"></b></div>
+<div class="score"><div>Compiled rule<small id="binding"></small></div><b id="rule"></b></div>
+<div class="score"><div>After sleep<small>Updated network with no rule lookup</small></div><b id="after"></b></div>
+<div class="last"><label class="sub" for="location">With memory</label><select id="location"></select><b id="action"></b></div>
+</section>
+<section>
+<div class="row"><h2>All 256 readings</h2><span class="label" id="counter"></span></div>
+<p class="sub">Select any square to test that physical input. The grid shows the updated policy on the original board.</p>
+<div id="grid" role="group" aria-label="Physical sensor patterns 0 to 255"></div>
+<div class="tags"><span><i class="square"></i>Go</span><span><i class="square pause"></i>Pause</span><span><i class="square change"></i>Changed</span></div>
+<p id="stats"></p>
+<p id="guard" class="sub"></p>
+<details><summary>Inspect the rule and sensor mapping</summary><pre id="source"></pre><p>Inputs are numbered from x0 on the left. A tilde flips a bit. The new board mixes adjacent bits. Its adapter reconstructs the original input using the learned XOR function.</p></details>
+</section>
+</div>
+<footer>Simulated data. The general rule cannot identify a particular location. A remembered exception can change the final action when the location is supplied. All calculations run offline.</footer>
+</main>
+<script id="data" type="application/json">__MEASUREMENTS__</script>
+<script>
+const D=JSON.parse(document.getElementById('data').textContent);
+const by=id=>document.getElementById(id), text=(id,x)=>by(id).textContent=x;
+const sequence=n=>Array.from({length:n},(_,i)=>i), eight=sequence(8);
+const floats=new Float32Array(Uint8Array.from(atob(D.weights),c=>c.charCodeAt(0)).buffer);
+const keys=sequence(256);
+function predict(agent,k,after){
+ let v=eight.map(i=>2*((k>>i)&1)-1),offset=(after*D.worlds+agent)*D.stride;
+ for (const m of [24,16,1]){
+  const w=offset, bias=w+v.length*m;
+  const out=sequence(m).map(j=>{
+   let z=floats[bias+j];
+   for(let i=0;i<v.length;i++)z+=v[i]*floats[w+i*m+j];
+   return m===1?z:Math.max(0,z);
+  });
+  v=out;offset=bias+m;
+ }
+ return Number(v[0]>0);
+}
+function decision(g,name,k){
+ let id=g.exports[name][1];
+ while(id>1){let [b,l,r]=g.nodes[id-2];id=(k>>b)&1?r:l}
+ return id;
+}
+function compiled(agent,k){
+ let m=D.bindings[agent].reduce((v,p,i)=>v|((((k>>(Math.abs(p)-1))&1)^Number(p<0))<<i),0);
+ return decision(D.library,'w0',m);
+}
+const encode=k=>k^(k>>1);
+const decode=k=>eight.reduce((v,i)=>v|(decision(D.decoder,'d'+i,k)<<i),0);
+let world=1,physical=85,saved=-1;
+function setVerdict(id,value){text(id,value?'Pause':'Go');by(id).classList.toggle('hold',!!value)}
+function selectPhysical(k){physical=k;saved=-1;render()}
+function raw(){return by('board').value==='old'?physical:encode(physical)}
+function create(id,handler){
+ const b=document.createElement('button');b.onclick=handler;by(id).appendChild(b);return b;
+}
+for(const i of sequence(D.worlds)) by('world').add(new Option(String(i).padStart(3,'0'),i));
+const bits=eight.map(i=>create('switches',()=>{let k=raw()^(1<<i);selectPhysical(by('board').value==='old'?k:decode(k))}));
+const cells=keys.map(k=>create('grid',()=>selectPhysical(k)));
+function render(){
+ by('world').value=String(world);
+ const mode=by('board').value, k=raw(), input=mode==='fixed'?decode(k):k;
+ bits.forEach((b,i)=>{
+   let val=(k>>i)&1;b.innerHTML='<small>x'+i+'</small>'+val;
+   b.className='bit';b.setAttribute('aria-label','Flip sensor '+i);
+   b.setAttribute('aria-pressed',String(!!val));
+ });
+ text('pattern','Reading '+k);
+ let pr=predict(world,input,0),now=predict(world,input,1),rule=compiled(world,input),target=D.target[world][physical]==='1';
+ setVerdict('before',pr);setVerdict('after',now);setVerdict('rule',rule);setVerdict('action',saved>=0?1:now);
+ text('binding','Input '+input+' after board selection');
+ by('location').replaceChildren(new Option('Unknown location',-1));
+ for(const [site,pattern] of D.locations[world]) by('location').add(new Option('Location '+site+' · input '+pattern,site));
+ by('location').value=String(saved);
+ let note;
+ if(mode==='broken')note='The board now sends '+k+' for physical input '+physical+'. The rule '+(rule===Number(target)?'still agrees here.':'now gives the wrong answer.')+' Turn on the adapter to restore the original reading.';
+ else if(mode==='fixed')note='The adapter turns reading '+k+' back into '+physical+' before either network runs. It uses the XOR skill inferred from earlier quiz rewards.';
+ else if(saved>=0)note='At location '+saved+', repeated incidents justify an exception. Choose Unknown location to see the same sensor input without this memory.';
+ else if(pr!==now)note=(D.hidden[world][physical]==='1'?'No real visit in this simulation had this reading. ':'This combination appeared in the simulator. ')+'The original network chose '+(pr?'pause':'go')+'. The updated weights now match the rule without retrieving it.';
+ else note='The two networks agree here. Orange squares mark inputs where the new network changed its choice. Try a local exception to see how a specific memory changes the final action.';
+ text('explain',note);
+ let changed=0;
+ cells.forEach((b,j)=>{
+   const before=predict(world,j,0),after=predict(world,j,1),edit=before!==after;
+   changed+=Number(edit);
+   b.className=(edit?'change':after?'pause':'')+(j===physical?' selected':'');
+   b.title='Input '+j+' · '+(after?'pause':'go')+(edit?' · changed':'');
+   b.setAttribute('aria-label',b.title);
+ });
+ text('counter',changed+' changed');
+ const steps=D.steps[world];
+ text('guard',D.accepted[world]?'The optional cost check accepted the updated policy.':'The optional cost check kept the original policy. The candidate shown here would have increased cost on recent visits.');
+ text('stats',steps===0?'The original network already matched the rule on all 256 inputs. No update was needed.':'By update '+steps+', this network matched the compiled rule on every input. The teaching step used synthetic examples and no new visits.');
+ const args=D.bindings[world].map(p=>(p<0?'~':'')+'x'+(Math.abs(p)-1)).join(', ');
+ text('source',D.source+'\n\nThis world calls\nw0('+args+')');
+}
+by('board').onchange=render;
+by('world').onchange=e=>{world=+e.target.value;selectPhysical(physical)};
+by('location').onchange=e=>{saved=+e.target.value;if(saved>=0)physical=D.locations[world].find(([k])=>k===saved)[1];render()};
+by('warning').onclick=()=>{world=1;by('board').value='old';selectPhysical(85)};
+by('exception').onclick=()=>{world=0;by('board').value='old';physical=25;saved=533;render()};
+by('rewire').onclick=()=>{by('board').value='broken';selectPhysical(keys.find(j=>compiled(world,j)!==compiled(world,encode(j))))};
+by('random').onclick=()=>selectPhysical(Math.floor(Math.random()*256));
+render();
+</script>
+</html>

@@ -1,0 +1,32 @@
+{
+  "first": {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "max",
+    "seconds": 54.21
+  },
+  "second": {
+    "model": "gpt-6.3-astra",
+    "reasoning_effort": "max",
+    "seconds": 32.16
+  },
+  "program_nodes": 33,
+  "preferences": {
+    "bytes_per_agent": 2,
+    "source_bytes_per_agent": 64,
+    "menus_checked": 131072,
+    "agents": 128
+  },
+  "native": true,
+  "variants": 21504,
+  "demo_exact": 3,
+  "baseline_cases_equal": 768,
+  "adapter_correct": 256,
+  "parity_correct": 256,
+  "validation_pairs": 176,
+  "hardware": "NVIDIA GeForce RTX 5090",
+  "seeds": 128,
+  "agent0_nodes": 49,
+  "elapsed": 11.525143883016426,
+  "archive_seed": 730013,
+  "fresh_seed": 672913
+}

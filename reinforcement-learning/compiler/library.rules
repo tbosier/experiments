@@ -1,0 +1,8 @@
+f0(a,b) = a ^ b
+f1(a,b) = a & b
+f2(a,b) = ~a | b
+f3(a,b) = a | b
+pause(a,b,c,d,e,f,g) = f3(f1(a,~b),~c & ~d & e & f & g)
+w0(x0,x1,x2,x3,x4,x5,x6,x7) = pause(x3,x2,x1,x4,x5,x6,~x7)
+w1(x0,x1,x2,x3,x4,x5,x6,x7) = pause(x2,x6,x0,x1,x3,x4,x5)
+w2(x0,x1,x2,x3,x4,x5,x6,x7) = pause(~x1,x4,x0,x7,x3,x5,x6)

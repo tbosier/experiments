@@ -1,0 +1,125 @@
+{
+  "type": "object",
+  "properties": {
+    "full": {
+      "type": "object",
+      "properties": {
+        "skill": {
+          "type": "string",
+          "enum": [
+            "lander",
+            "graduate"
+          ]
+        },
+        "inputs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "coefficients": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "skill",
+        "inputs",
+        "coefficients"
+      ]
+    },
+    "second": {
+      "type": "object",
+      "properties": {
+        "skill": {
+          "type": "string",
+          "enum": [
+            "throttle",
+            "steering",
+            "logic",
+            "alarm"
+          ]
+        },
+        "inputs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "coefficients": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "skill",
+        "inputs",
+        "coefficients"
+      ]
+    },
+    "third": {
+      "type": "object",
+      "properties": {
+        "skill": {
+          "type": "string",
+          "enum": [
+            "throttle",
+            "steering",
+            "logic",
+            "alarm"
+          ]
+        },
+        "inputs": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        },
+        "coefficients": {
+          "type": "array",
+          "items": {
+            "type": "number"
+          }
+        }
+      },
+      "additionalProperties": false,
+      "required": [
+        "skill",
+        "inputs",
+        "coefficients"
+      ]
+    },
+    "bias": {
+      "type": "number"
+    },
+    "best_single": {
+      "type": "string",
+      "enum": [
+        "lander",
+        "graduate",
+        "throttle",
+        "steering",
+        "logic",
+        "alarm"
+      ]
+    },
+    "summary": {
+      "type": "string"
+    }
+  },
+  "additionalProperties": false,
+  "required": [
+    "full",
+    "second",
+    "third",
+    "bias",
+    "best_single",
+    "summary"
+  ]
+}

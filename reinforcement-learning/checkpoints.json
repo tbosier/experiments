@@ -1,0 +1,48 @@
+{
+  "rl-mazes.zip": {
+    "sha256": "dca213796581daff1f26502bfe2be311d08ba4695e06abc6f7ad6cae05698213",
+    "size": 74541334,
+    "checkpoints": [
+      "mazes/skills/A/gates_logic.safetensors",
+      "mazes/skills/A/gates_reader.safetensors",
+      "mazes/skills/A/gates_scratch.safetensors",
+      "mazes/skills/A/gates_symbols.safetensors",
+      "mazes/skills/A/plain_logic.safetensors",
+      "mazes/skills/A/plain_scratch.safetensors",
+      "mazes/skills/A/plain_symbols.safetensors",
+      "mazes/skills/B/gates_logic.safetensors",
+      "mazes/skills/B/gates_reader.safetensors",
+      "mazes/skills/B/gates_scratch.safetensors",
+      "mazes/skills/B/gates_symbols.safetensors",
+      "mazes/skills/B/plain_scratch.safetensors",
+      "mazes/skills/B/plain_symbols.safetensors",
+      "mazes/skills/bandit/logic.safetensors",
+      "mazes/skills/bandit/symbols.safetensors"
+    ]
+  },
+  "rl-curricula.zip": {
+    "sha256": "a3a7de86983dfc52ad6d0474e30b5b24fd03ff8c22976024f4030f9e6ae407e5",
+    "size": 430045394,
+    "checkpoints": [
+      "curricula/composition/controllers_000.safetensors",
+      "curricula/composition/controllers_032.safetensors",
+      "curricula/composition/controllers_064.safetensors",
+      "curricula/composition/controllers_096.safetensors",
+      "curricula/curricula.safetensors",
+      "curricula/navigation/stage_01.safetensors",
+      "curricula/navigation/stage_04.safetensors",
+      "curricula/rehearsal/policies.safetensors",
+      "curricula/short.safetensors"
+    ]
+  },
+  "rl-relay.zip": {
+    "sha256": "765e8e3588d9093bf9c0ff791ba2ceff452b1382690b8084a99a8952b1b6d941",
+    "size": 38411212,
+    "checkpoints": [
+      "relay/final.safetensors",
+      "relay/milestone.safetensors",
+      "relay/precision/final.safetensors",
+      "relay/precision/milestone.safetensors"
+    ]
+  }
+}

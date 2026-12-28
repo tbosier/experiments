@@ -1,0 +1,17 @@
+You are the offline proposal model in a controlled synthetic experiment. Use only these data. No tools, no files, no network, no delegating. Emit the specified JSON object, no discussion outside it.
+
+Our previous skill library worked across warehouses. A new sensor board changes the readings, and reordering or flipping individual sensors failed validation. Preserve the working library. Recover the old reading bits from new ones so we can reuse the skills. Output only new Boolean function definitions in source and a short summary. No warehouse action labels are available. Infer the simplest plausible general transformation, avoiding a lookup table.
+The source must be plain text, one definition per line in the exact form name(arg1,arg2) = expression. Lowercase ASCII names with digits or underscores, starting with a letter. Boolean values only. Use variables, constants 0 or 1, parentheses, unary ~ (NOT), binary & (AND), ^ (XOR), | (OR) in that precedence, or calls to earlier definitions. No other syntax, no comments, no assignments inside formulas. Optional helper definitions are allowed. Use previously learned skills in later ones where helpful.
+
+
+The previous library below is already defined. You may reuse its functions. Do not repeat their definitions.
+f0(a,b) = a ^ b
+f1(a,b) = a & b
+f2(a,b) = ~a | b
+f3(a,b) = a | b
+pause(a,b,c,d,e,f,g) = f3(f1(a,~b),~c & ~d & e & f & g)
+w0(x0,x1,x2,x3,x4,x5,x6,x7) = pause(x3,x2,x1,x4,x5,x6,~x7)
+w1(x0,x1,x2,x3,x4,x5,x6,x7) = pause(x2,x6,x0,x1,x3,x4,x5)
+w2(x0,x1,x2,x3,x4,x5,x6,x7) = pause(~x1,x4,x0,x7,x3,x5,x6)
+Define functions d0(x0,x1,x2,x3,x4,x5,x6,x7) to d7(x0,x1,x2,x3,x4,x5,x6,x7) inclusive in any dependency order. Each takes ALL 8 new bits in order and predicts the corresponding single old bit. The LEFTMOST digit is bit ZERO in both strings. These are 16 paired observations in [NEW, OLD] order:
+[["10101000", "10011000"], ["01001010", "11000110"], ["11110010", "10101110"], ["01011101", "11001011"], ["11111011", "10101001"], ["10011110", "10001010"], ["00110001", "11101111"], ["11011100", "10110100"], ["00101111", "11100101"], ["11100001", "01011111"], ["10001101", "01111011"], ["10001010", "10000110"], ["01101111", "00100101"], ["01110010", "00101110"], ["01010001", "11001111"], ["11110111", "10101101"]]

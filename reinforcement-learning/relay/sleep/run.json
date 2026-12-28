@@ -1,0 +1,33 @@
+{
+  "modes": [
+    "teachers",
+    "new_only",
+    "replay",
+    "compact"
+  ],
+  "seeds": [
+    41,
+    42,
+    43,
+    44,
+    45,
+    46,
+    47,
+    48,
+    49,
+    50,
+    51,
+    52
+  ],
+  "seconds": 15.84742798600928,
+  "flight_seed": 825110,
+  "count": 512,
+  "updates": 3072,
+  "batch": 256,
+  "raw_bytes": {
+    "pilot": 19984,
+    "flight": 71172,
+    "shared": 20500,
+    "compact_flight": 5508
+  }
+}

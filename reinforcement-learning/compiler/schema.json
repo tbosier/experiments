@@ -1,0 +1,46 @@
+{
+  "type": "object",
+  "properties": {
+    "source": {
+      "type": "string"
+    },
+    "memory": {
+      "type": "object",
+      "properties": {
+        "min_incidents": {
+          "type": "integer"
+        },
+        "min_days": {
+          "type": "integer"
+        },
+        "max_clear_percent": {
+          "type": "integer"
+        },
+        "rank_by": {
+          "type": "string",
+          "enum": [
+            "incidents",
+            "days",
+            "net_cost"
+          ]
+        }
+      },
+      "required": [
+        "min_incidents",
+        "min_days",
+        "max_clear_percent",
+        "rank_by"
+      ],
+      "additionalProperties": false
+    },
+    "summary": {
+      "type": "string"
+    }
+  },
+  "required": [
+    "source",
+    "memory",
+    "summary"
+  ],
+  "additionalProperties": false
+}

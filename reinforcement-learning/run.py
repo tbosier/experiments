@@ -1,0 +1,165 @@
+"""Run a study using the bundled starting state and offline planner responses."""
+
+import argparse
+import os
+import shutil
+import subprocess
+import sys
+from datetime import datetime
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent
+STUDIES = ("mazes", "curricula", "sleep", "compiler", "lander", "relay")
+REPORTS = (
+    "analyze",
+    "curriculum_report",
+    "sleep_report",
+    "compiler_report",
+    "lander_report",
+    "relay_report",
+)
+
+
+def execute(*args):
+    print("→ python", *args, flush=True)
+    subprocess.run([sys.executable, *map(str, args)], cwd=ROOT, check=True)
+
+
+def script(name, *args):
+    execute(f"src/{name}.py", *args)
+
+
+def report_copy(out):
+    for name, program in zip(STUDIES, REPORTS, strict=True):
+        folder = out / name
+        shutil.copytree(ROOT / name, folder)
+        for old in ("REPORT.md", "comparison.png", "learning.png", "sleep.png"):
+            (folder / old).unlink(missing_ok=True)
+        script(program, folder)
+        if not (folder / "REPORT.md").is_file():
+            raise RuntimeError(f"Report missing for {name}")
+
+
+def study(name, out, opts):
+    device = ("--device", opts.device)
+    if name == "mazes":
+        script("experiment", "--out", out, *device)
+        script("sequence", out, *device)
+        script("holdout", out, *device)
+        script("recall", out, "--verify")
+    elif name == "curricula":
+        script("curriculum", "--out", out, *device)
+        for program in ("transfer", "rehearse", "revisit", "compose"):
+            script(program, out, *device)
+        script("memory", out)
+        script("verify_curriculum", out)
+    elif name == "sleep":
+        script("sleep_logic", "curricula", out, *device)
+        script("sleep_policy", out, *device)
+        script("verify_sleep", "curricula", out)
+    elif name == "compiler":
+        options = ["--native"] if opts.native else []
+        script("sleep_experiment", out, *device, *options)
+        script("sleep_protect", out, *device)
+    elif name == "lander":
+        for arm in ("scratch", "skills"):
+            script(
+                "lander_ppo",
+                out / arm,
+                "--arms",
+                arm,
+                "--seeds",
+                *range(41, 53),
+                "--workers",
+                opts.workers,
+            )
+        script("lander_verify", out, "--workers", opts.workers)
+    elif name == "relay":
+        for folder, radius in ((out, "0.20"), (out / "precision", "0.10")):
+            script("relay_ppo", folder, "--radius", radius, *device)
+            script("relay_sleep", folder, *device)
+            script("relay_landings", folder, "--workers", opts.workers)
+        script("relay_compact", out, *device)
+        script("relay_verify", out)
+    script(REPORTS[STUDIES.index(name)], out)
+    shutil.copyfile(ROOT / name / "DESIGN.md", out / "DESIGN.md")
+
+
+def main():
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument(
+        "action", choices=["test", "smoke", "reports", "bench", *STUDIES, "all"]
+    )
+    p.add_argument(
+        "--device",
+        choices=("cpu", "cuda"),
+        default="cpu",
+        help="Training device. Box2D and the smoke test use CPU.",
+    )
+    p.add_argument(
+        "--workers",
+        type=int,
+        default=min(os.cpu_count() or 1, 4),
+        help="CPU simulation processes",
+    )
+    p.add_argument(
+        "--out",
+        type=Path,
+        help="New output directory. Defaults to a dated directory under runs/.",
+    )
+    p.add_argument(
+        "--native",
+        action="store_true",
+        help="Also build and run the optional Martin backend.",
+    )
+    opts = p.parse_args()
+    if opts.workers < 1:
+        p.error("Need at least one simulation worker.")
+    os.environ.update(
+        OMP_NUM_THREADS="1",
+        OPENBLAS_NUM_THREADS="1",
+        MKL_NUM_THREADS="1",
+        MPLBACKEND="Agg",
+    )
+    if opts.action == "test":
+        execute("-m", "unittest", "discover", "-s", "src", "-v")
+        return
+    out = (
+        opts.out.resolve()
+        if opts.out
+        else ROOT / "runs" / f"{opts.action}-{datetime.now():%Y%m%d-%H%M%S-%f}"
+    )
+    if out.exists() or any(out.is_relative_to(ROOT / n) for n in (*STUDIES, "src")):
+        p.error("Choose a new folder outside the published studies and source tree.")
+    out.parent.mkdir(exist_ok=True, parents=True)
+    print("Output", out, flush=True)
+    if opts.action == "smoke":
+        script(
+            "experiment",
+            "--out",
+            out / "mazes",
+            "--device",
+            "cpu",
+            "--seeds",
+            4,
+            "--steps",
+            40,
+            "--pre-steps",
+            30,
+        )
+        script("recall", out / "mazes", "--verify")
+        script("smoke", out)
+    elif opts.action == "reports":
+        report_copy(out)
+    elif opts.action == "bench":
+        script("sleep_bench", out)
+    elif opts.action == "all":
+        for name in STUDIES:
+            study(name, out / name, opts)
+    else:
+        study(opts.action, out, opts)
+    print("Done", out)
+
+
+if __name__ == "__main__":
+    main()
