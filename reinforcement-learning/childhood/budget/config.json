@@ -1,0 +1,94 @@
+{
+  "seeds": [
+    801,
+    802,
+    803,
+    804,
+    805,
+    806,
+    807,
+    808,
+    809,
+    810,
+    811,
+    812
+  ],
+  "conditions": [
+    [
+      "scratch",
+      0
+    ],
+    [
+      "carry",
+      0
+    ],
+    [
+      "replay",
+      0
+    ],
+    [
+      "carry",
+      8
+    ],
+    [
+      "replay",
+      8
+    ],
+    [
+      "carry",
+      16
+    ],
+    [
+      "replay",
+      16
+    ],
+    [
+      "carry",
+      32
+    ],
+    [
+      "replay",
+      32
+    ],
+    [
+      "carry",
+      64
+    ],
+    [
+      "replay",
+      64
+    ],
+    [
+      "carry",
+      128
+    ],
+    [
+      "replay",
+      128
+    ]
+  ],
+  "columns": [
+    "updates",
+    "actions",
+    "checks_actions",
+    "qualified",
+    "entry",
+    "after_ppo",
+    "post_sleep",
+    "sleep_steps",
+    "train_s",
+    "check_s",
+    "sleep_s",
+    "running_retention"
+  ],
+  "lengths": [
+    0,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "torch": "2.14.1+cu130",
+  "device": "NVIDIA GeForce RTX 5090"
+}

@@ -14,6 +14,8 @@ Did that practice help the model [learn *War and Peace*](llm-compression/book/)?
 
 Why should an agent start over every time the world changes?
 
+In **[Artificial Childhood](reinforcement-learning/childhood/)**, a short curriculum and offline rehearsal brought ten-town training down from 106,396 to 15,050 actions, including the cost of the lessons. The final policy succeeded on 98.26% of test trips. [The sleep experiment](reinforcement-learning/childhood/PRACTICE.md) measures how much practice survived after each night. A harder test found an example where previous training hurt.
+
 I saved a LunarLander pilot, gave it a different flying problem, and let an LLM connect three old networks. The combination hit the target in about a fifth as many training moves as a fresh agent. Then a much simpler idea worked almost as well. The [flight experiment](reinforcement-learning/relay/) includes that control and the comparison after a full training budget.
 
 ![What the pilot learned and what it forgot](reinforcement-learning/relay/comparison.png)

@@ -31,9 +31,10 @@ jobs:
       - name: Rebuild the reports and check the measured results
         run: |
           python run.py reports --out runs/reports
-          for study in mazes curricula sleep compiler lander relay connections timing lifetime; do
+          for study in mazes curricula sleep compiler lander relay connections timing lifetime childhood; do
             diff -u "$study/REPORT.md" "runs/reports/$study/REPORT.md"
           done
+          diff -u childhood/PRACTICE.md runs/reports/childhood/PRACTICE.md
       - name: Check language-model compression and rebuild WikiText and novel reports
         working-directory: llm-compression
         run: |

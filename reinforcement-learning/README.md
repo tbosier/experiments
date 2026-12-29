@@ -1,8 +1,8 @@
 # What can a reinforcement learning agent reuse?
 
-These nine studies follow one question from a shuffled maze to a pilot that learns two jobs. Pick any study. Each starts from saved inputs, so you can skip straight to the question you care about.
+These ten studies follow one question from a shuffled maze to a pilot that learns two jobs. Pick any study. Each starts from saved inputs, so you can skip straight to the question you care about.
 
-See [whether task ten is cheaper than task two](lifetime/), [how long scratch, transfer and sleep took](timing/) and [what happened when we froze two specialists](connections/).
+Start with **[Artificial Childhood](childhood/)** for ten new towns, a shorter curriculum and [how much sleep helps](childhood/PRACTICE.md). See [whether task ten is cheaper than task two](lifetime/), [how long scratch, transfer and sleep took](timing/) and [what happened when we froze two specialists](connections/).
 
 ## Quick start
 
@@ -36,7 +36,7 @@ Run these commands from this folder with the environment active. Each writes to 
 | Command | What runs |
 |---|---|
 | `python run.py test` | Unit tests. One native build test skips if Martin is absent. |
-| `python run.py reports` | Regenerate all nine reports from archived measurements, without training. |
+| `python run.py reports` | Regenerate all ten reports from archived measurements, without training. |
 | `python run.py mazes` | [Paired maze transfers, retention, and ten layouts](mazes/) |
 | `python run.py curricula` | [63 logic curricula, transfer, rehearsal, and composition](curricula/) |
 | `python run.py sleep` | [Consolidation and selective recall](sleep/) |
@@ -47,9 +47,10 @@ Run these commands from this folder with the environment active. Each writes to 
 | `python run.py connections --workers 4` | [Train or cut the links between frozen specialists, retest both lessons and compare 144 pairs](connections/) |
 | `python run.py timing --device cuda --workers 4` | [Time one flight pilot at a time and check retention at three sleep checkpoints](timing/). Use `--device cpu` for a CPU run. |
 | `python run.py lifetime --workers 4` | [Ten tasks, skill libraries, replay, compression and restarts](lifetime/) |
-| `python run.py all` | Train all nine studies using each study’s bundled starting state. |
+| `python run.py childhood --device cuda` | [Six lessons, ten towns, repeated practice and offline replay](childhood/). Uses CUDA when available. |
+| `python run.py all` | Train all ten studies using each study’s bundled starting state. |
 
-The full workloads are much larger than the smoke run. For accelerated training, install a CUDA-enabled build of PyTorch 2.14.1 instead of the CPU wheel above, then use e.g. `python run.py relay --device cuda`. The original runs used a 5090 with CUDA 13.0 and a Ryzen 9 5900X. The Box2D studies use Linux process workers on CPU. Reduce `--workers` if memory is limited. The source is shared in [src](src/). Each study links its main scripts.
+The full workloads are much larger than the smoke run. For a CPU-only reproduction of all studies, use `python run.py all --device cpu`. The childhood study will take considerably longer on CPU. For accelerated training, install a CUDA-enabled build of PyTorch 2.14.1 instead of the CPU wheel above, then use e.g. `python run.py relay --device cuda`. The original runs used a 5090 with CUDA 13.0 and a Ryzen 9 5900X. The Box2D studies use Linux process workers on CPU. Reduce `--workers` if memory is limited. The source is shared in [src](src/). Each study links its main scripts.
 
 ## What’s included?
 

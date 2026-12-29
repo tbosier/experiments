@@ -19,6 +19,7 @@ STUDIES = (
     "connections",
     "timing",
     "lifetime",
+    "childhood",
 )
 REPORTS = (
     "analyze",
@@ -30,6 +31,7 @@ REPORTS = (
     "connections_report",
     "timing_report",
     "lifetime_report",
+    "child_report",
 )
 
 
@@ -54,7 +56,12 @@ def report_copy(out):
 
 
 def study(name, out, opts):
-    device = ("--device", opts.device)
+    preferred = opts.device
+    if name == "childhood" and preferred is None:
+        import torch
+
+        preferred = "cuda" if torch.cuda.is_available() else "cpu"
+    device = ("--device", preferred or "cpu")
     if name == "mazes":
         script("experiment", "--out", out, *device)
         script("sequence", out, *device)
@@ -103,6 +110,13 @@ def study(name, out, opts):
         ):
             script(program, out, "--workers", opts.workers)
         script("connections_clock", out)
+    elif name == "childhood":
+        script("childhood", out, *device)
+        script("child_practice", out / "repetition", *device)
+        script("child_budget", out / "budget", *device)
+        script("child_confirm", out / "confirm", *device)
+        script("child_joint", out / "combined", *device)
+        shutil.copyfile(ROOT / name / "README.md", out / "README.md")
     elif name == "lifetime":
         script("lifetime", out, "--workers", opts.workers)
     elif name == "timing":
@@ -120,8 +134,7 @@ def main():
     p.add_argument(
         "--device",
         choices=("cpu", "cuda"),
-        default="cpu",
-        help="Training device. Box2D and the smoke test use CPU.",
+        help="Training device. Childhood uses CUDA when available. Other studies default to CPU.",
     )
     p.add_argument(
         "--workers",
