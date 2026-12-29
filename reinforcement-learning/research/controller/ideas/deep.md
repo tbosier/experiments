@@ -1,0 +1,18 @@
+# When should a pilot use eight ticks of help?
+
+**First choice — learn when to intervene once.** The [existing correction](../../../lander/reliability/REPORT.md) raised wind landings from 52.60% to 64.84%, yet gravity plus wind still produced 840 impacts in 1,536 flights. Can a small critic recognize a recoverable descent early and leave competent flights alone? Limiting intervention to one window keeps every eligible prefix on the baseline’s trajectory. This makes the cost of waiting measurable from the same source flights.
+
+## Precedents
+
+[Rapid Motor Adaptation](https://arxiv.org/abs/2107.04034) separates motor control and adaptation. The [CAPABLE preprint](https://arxiv.org/abs/2610.11971) uses command and motion history to correct a frozen robot policy. [Selective Residual Action Chunking](https://www.mdpi.com/1424-8220/26/21/6992) already predicts gains over a frozen policy with fallback, supervised by imitation error. We can test terminal success directly by combining [AggreVaTe’s rollout idea](https://arxiv.org/abs/1406.5979) with [Longstaff and Schwartz’s continuation regression](https://doi.org/10.1093/rfs/14.1.113).
+
+## Implementation
+
+1. Screen in the [C++ steering simulator](../../driving/lab.cpp). Over 48 ticks of intermittent steering reversal, allow one eight-tick window of inverted or neutral steering at ticks 8, 16, 24 or 32. Score centered fraction minus off-road fraction. Hold out delayed controls. Transfer the procedure, refitting coefficients by task.
+2. For each frozen PPO pilot keep the same opening coast and [16/8 drift correction](../../../lander/reliability/router.py). At first downward crossings of normalized heights 1.0, 0.6, 0.3 and 0.12, consider subtracting 0.12 from the corrected vertical velocity input or doubling corrected spin for eight ticks. Recompute the pilot’s discrete action each tick. End help on contact. Track actual commands throughout.
+3. Feed each critic the eight observations, smoothed drift and spin, plus main-engine count, coast count and respective mean vertical velocity increments over 16 ticks. Zero-fill missing means. On source flights only, replay each seed and command prefix, verifying identical observations. Label each option with `land(option then baseline) − land(baseline)`. Four NumPy 14→12→3 tanh networks with linear outputs need 3,504 FP32 weight and bias bytes.
+4. Fit backward by squared error, one model per height shared across pilots. The third output predicts the realized gain of waiting and following the later rule trained on disjoint seeds. Assign zero when no later decision is available. Intervene only if the best predicted gain exceeds `max(0, wait) + margin`. Tune a nonnegative margin on source validation. Without both main and coast samples, defer the braking option because gravity can mimic lost thrust. No target fitting, branching or persistent records.
+
+## Decisive comparison
+
+Start with 2,048 source flights across calm, wind, gravity and weak thrust separately, costing at most 18,432 runs including branches. Check how often any branch rescues a failure before fitting. Hold out wind plus sudden thrust loss. Pair fresh starts across all six pilots. Compare tuned feedback, a fixed intervention schedule, exact lookup with fallback, nearest neighbors on identical examples, a history ablation and first-positive intervention. Require positive paired 95% lower bounds on landing gains against feedback and retrieval, resampling starts with pilots together. Check calm retention, impacts, saved versus spoiled landings, intervention rates, branch costs and latency. If waiting ties first-positive, drop the continuation model. If histories tie, claim scheduling only.
