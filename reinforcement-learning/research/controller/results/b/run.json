@@ -1,0 +1,37 @@
+{
+  "actors": [
+    "135eb16f4204577726270c74647534984b64ad2e90fe44bc4b30bf21c412c86f",
+    "b36e1d634a93b1e7e16f0e8277c09c48540ccfb602f37faba81b5de7a07da19c",
+    "f483a05fc3a2a324636612f828aa89b6118f5fc4004ea0fd2d6d98d800f2d3f7",
+    "bd9889d43ecd4aff0ee5912f3c619267f2c35986edde2c81b965333450054155",
+    "08d7c5c50d92fb3caa8ffd06854b1963656aefe5e9c8763ab51cf3f5f9424519",
+    "c6c72df1a05d76d5f01108325d76e240c179b3bd814338885b3d8d0923ed3c8a"
+  ],
+  "worlds": [
+    "home",
+    "wind",
+    "gravity",
+    "weak"
+  ],
+  "heights": [
+    1.0,
+    0.6,
+    0.3,
+    0.12
+  ],
+  "workers": 4,
+  "python": "3.12.16",
+  "system": "Darwin",
+  "machine": "arm64",
+  "numpy": "2.5.4",
+  "gym": "1.2.3",
+  "flights_sha256": "dd297933cb95ec615ac86f21658e56354fdf939a21d25bd7e94bdf3bb2548323",
+  "script_sha256": "c4bbfabc2136712c7fbffda9ac1a978089059d6f11a4dd8a81daa717d198e93f",
+  "raw_sha256": "b7b5c0cdbff897c569cdd994eded1486d8a55a92d28eed99f14109189af6ec01",
+  "seconds": 27.556020375021035,
+  "episodes": 19887,
+  "actions": 6149119,
+  "verified_prefixes": 18351,
+  "verified_observations": 1801407,
+  "verified_commands": 1783056
+}

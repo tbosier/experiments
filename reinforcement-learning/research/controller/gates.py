@@ -60,6 +60,18 @@ def select(cells):
     return selected
 
 
+def select_filter(cells):
+    cheap = main_rate(cells, "three")
+    rolling = max(main_rate(cells, a) for a in ("best", "vote"))
+    selected = None
+    for arm in ("hmm", "imm"):
+        rate = main_rate(cells, arm)
+        if qualifies(cells, arm) and rate - cheap >= 5 and rate - rolling >= 3:
+            if selected is None or rate - main_rate(cells, selected) >= 3:
+                selected = arm
+    return selected
+
+
 if __name__ == "__main__":
     root = Path(sys.argv[1])
     assert screen(groups(root, "screen"))
@@ -76,3 +88,17 @@ if __name__ == "__main__":
         )
     print("Eligible", [a for a in ("three", "best", "vote") if qualifies(cells, a)])
     print("Advance", select(cells))
+
+    if (root / "filters.csv.gz").exists():
+        extra = groups(root, "filters")
+        cells.update(extra)
+        for (w, a), r in extra.items():
+            print(
+                w,
+                a,
+                len(r),
+                f"{landing(r):.2f}",
+                f"flip {pct(r, 'flipped'):.2f}%",
+                delay(r),
+            )
+        print("Advance filter", select_filter(cells))

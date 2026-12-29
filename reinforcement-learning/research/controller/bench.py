@@ -12,6 +12,7 @@ from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 
 import numpy as np
+from belief import Belief, diagnostic_filters
 from sign import SIDE, SWAP, Wiring, diagnostic
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "lander/reliability"))
@@ -54,6 +55,10 @@ HEADER = [
 BATCH = 64
 
 
+def policy(n, arm):
+    return Belief(n, arm) if arm in ("hmm", "imm") else Wiring(n, arm)
+
+
 def one_batch(bank, slot, arm, world, first, n):
     start = time.perf_counter()
     envs = [
@@ -81,7 +86,7 @@ def one_batch(bank, slot, arm, world, first, n):
         reverse = world in ("reverse", "combined", "restore", "two", "weak_swap")
         lag = 2 if world == "two" else int(world in ("combined", "late", "restore"))
         ref = Pilot(bank, slot, 0, GAINS.index((16, 8, 0)), False, [])
-        wiring = None if arm in ("drift", "known") else Wiring(n, arm)
+        wiring = None if arm in ("drift", "known") else policy(n, arm)
         inputs, outputs = [], []
         rows = []
         reward = np.zeros(n)
@@ -197,7 +202,7 @@ def one_batch(bank, slot, arm, world, first, n):
 
 def verify_prefix(bank, slot, arm, inputs, outputs, rows):
     pilot = Pilot(bank, slot, 0, GAINS.index((16, 8, 0)), False, [])
-    wire = None if arm == "drift" else Wiring(len(inputs[0]), arm)
+    wire = None if arm == "drift" else policy(len(inputs[0]), arm)
     for obs, expected in zip(inputs, outputs, strict=True):
         act = pilot(obs)
         if wire is not None:
@@ -228,6 +233,18 @@ def schedule(stage, root, winner):
     elif stage == "dev":
         designs = [(WORLDS[:5], ["drift", "known", "three", "best", "vote"], 96)]
         base = 173000000
+    elif stage == "filters":
+        designs = [(WORLDS[:5], ["hmm", "imm"], 96)]
+        base = 173000000
+    elif stage == "confirm":
+        designs = [
+            (WORLDS[:2], [winner], 512),
+            (("home", "wind", "late", "restore", "two"), [winner], 128),
+        ]
+        base = 175000000
+    elif stage == "transfer":
+        designs = [(("weak", "weak_swap"), [winner], 128)]
+        base = 176000000
     elif stage == "test":
         controls = ["drift", "three", "best", "vote"]
         arms = controls[: controls.index(winner) + 1]
@@ -245,7 +262,9 @@ def schedule(stage, root, winner):
         for w in worlds:
             for slot in range(6):
                 for arm in arms:
-                    for scratch in [False, True] if stage == "context" else [False]:
+                    for scratch in (
+                        [False, True] if stage in ("context", "transfer") else [False]
+                    ):
                         yield (
                             root,
                             scratch,
@@ -259,13 +278,16 @@ def schedule(stage, root, winner):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("stage", choices=["screen", "dev", "test", "context"])
+    parser.add_argument(
+        "stage",
+        choices=["screen", "dev", "test", "context", "filters", "confirm", "transfer"],
+    )
     parser.add_argument(
         "--root", type=Path, default=Path("../../lander/adaptation/results")
     )
     parser.add_argument("--out", type=Path, default=Path("runs/a"))
     parser.add_argument("--workers", type=int, default=4)
-    parser.add_argument("--winner", choices=["three", "best", "vote"])
+    parser.add_argument("--winner", choices=["three", "best", "vote", "hmm", "imm"])
     args = parser.parse_args()
     out = args.out
     out.mkdir(exist_ok=True, parents=True)
@@ -274,7 +296,9 @@ def main():
         raise FileExistsError(prefix)
     if args.stage == "test" and args.winner is None:
         parser.error("specify the qualifying controller")
-    checks = diagnostic()
+    if args.stage in ("confirm", "transfer") and args.winner not in ("hmm", "imm"):
+        parser.error("specify the qualifying filter")
+    checks = diagnostic() + "; " + diagnostic_filters()
     start = time.perf_counter()
     meta = {
         "checks": checks,
@@ -286,10 +310,10 @@ def main():
         "winner": args.winner,
         "source": {
             f: hashlib.sha256(Path(f).read_bytes()).hexdigest()
-            for f in ("bench.py", "sign.py")
+            for f in ("bench.py", "sign.py", "belief.py")
         },
     }
-    if args.stage == "context":
+    if args.stage in ("context", "transfer"):
         meta["scratch"] = load_pilots(args.root, True)[1]
     jobs = list(schedule(args.stage, args.root, args.winner))
     costs = {}

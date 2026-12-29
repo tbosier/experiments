@@ -1,0 +1,207 @@
+{
+  "fit_seconds": 0.0823251249967143,
+  "n": 1536,
+  "opportunities": [
+    1536,
+    1536,
+    1536,
+    1509
+  ],
+  "no_crossing": 0,
+  "ridge": 0.05,
+  "margin": 0,
+  "fixed_arms": [
+    2,
+    4,
+    8,
+    7,
+    7,
+    7
+  ],
+  "mse": {
+    "critic": 0.0629728098,
+    "constant": 0.0623286443
+  },
+  "mse_by_height": [
+    {
+      "critic": 0.0812883372,
+      "constant": 0.0805407206
+    },
+    {
+      "critic": 0.0595829752,
+      "constant": 0.0590288798
+    },
+    {
+      "critic": 0.0542576106,
+      "constant": 0.0541298421
+    },
+    {
+      "critic": 0.0566511942,
+      "constant": 0.0554950122
+    }
+  ],
+  "landing_pct": {
+    "baseline": 84.635417,
+    "critic": 85.546875,
+    "sham": 84.309896,
+    "fixed": 83.072917,
+    "no_history": 84.960938,
+    "no_wait": 84.570312
+  },
+  "world_pct": {
+    "home": {
+      "baseline": 95.052083,
+      "critic": 94.791667,
+      "sham": 94.53125,
+      "fixed": 94.010417,
+      "no_history": 95.052083,
+      "no_wait": 94.010417
+    },
+    "wind": {
+      "baseline": 67.1875,
+      "critic": 69.010417,
+      "sham": 68.489583,
+      "fixed": 63.802083,
+      "no_history": 67.447917,
+      "no_wait": 66.666667
+    },
+    "gravity": {
+      "baseline": 92.1875,
+      "critic": 94.010417,
+      "sham": 91.40625,
+      "fixed": 91.145833,
+      "no_history": 92.708333,
+      "no_wait": 93.75
+    },
+    "weak": {
+      "baseline": 84.114583,
+      "critic": 84.375,
+      "sham": 82.8125,
+      "fixed": 83.333333,
+      "no_history": 84.635417,
+      "no_wait": 83.854167
+    }
+  },
+  "pilot_pct": {
+    "41": {
+      "baseline": 79.6875,
+      "critic": 78.90625,
+      "sham": 78.515625,
+      "fixed": 76.171875,
+      "no_history": 77.734375,
+      "no_wait": 76.5625
+    },
+    "42": {
+      "baseline": 80.46875,
+      "critic": 82.421875,
+      "sham": 77.734375,
+      "fixed": 77.734375,
+      "no_history": 80.859375,
+      "no_wait": 79.6875
+    },
+    "43": {
+      "baseline": 87.890625,
+      "critic": 89.453125,
+      "sham": 91.015625,
+      "fixed": 86.71875,
+      "no_history": 88.671875,
+      "no_wait": 89.453125
+    },
+    "44": {
+      "baseline": 92.1875,
+      "critic": 91.796875,
+      "sham": 91.796875,
+      "fixed": 90.234375,
+      "no_history": 92.578125,
+      "no_wait": 92.1875
+    },
+    "45": {
+      "baseline": 76.171875,
+      "critic": 78.515625,
+      "sham": 76.5625,
+      "fixed": 77.34375,
+      "no_history": 77.734375,
+      "no_wait": 76.5625
+    },
+    "46": {
+      "baseline": 91.40625,
+      "critic": 92.1875,
+      "sham": 90.234375,
+      "fixed": 90.234375,
+      "no_history": 92.1875,
+      "no_wait": 92.96875
+    }
+  },
+  "counts": {
+    "baseline": {
+      "landed": 1300,
+      "impacts": 176,
+      "saved": 0,
+      "spoiled": 0,
+      "interventions": 0,
+      "ticks": 0,
+      "actions": 465418
+    },
+    "critic": {
+      "landed": 1314,
+      "impacts": 162,
+      "saved": 53,
+      "spoiled": 39,
+      "interventions": 1432,
+      "ticks": 11442,
+      "actions": 473683
+    },
+    "sham": {
+      "landed": 1295,
+      "impacts": 172,
+      "saved": 48,
+      "spoiled": 53,
+      "interventions": 1432,
+      "ticks": 11441,
+      "actions": 472841
+    },
+    "fixed": {
+      "landed": 1276,
+      "impacts": 183,
+      "saved": 42,
+      "spoiled": 66,
+      "interventions": 1536,
+      "ticks": 12287,
+      "actions": 485833
+    },
+    "no_history": {
+      "landed": 1305,
+      "impacts": 162,
+      "saved": 53,
+      "spoiled": 48,
+      "interventions": 1451,
+      "ticks": 11608,
+      "actions": 481324
+    },
+    "no_wait": {
+      "landed": 1299,
+      "impacts": 164,
+      "saved": 54,
+      "spoiled": 55,
+      "interventions": 1487,
+      "ticks": 11893,
+      "actions": 480545
+    }
+  },
+  "gain_pp": {
+    "baseline": 0.911458,
+    "sham": 1.236979,
+    "fixed": 2.473958,
+    "no_history": 0.585938,
+    "no_wait": 0.976562
+  },
+  "calm_gain_pp": -0.260417,
+  "gates": {
+    "baseline": false,
+    "sham": false,
+    "fixed": true,
+    "mse": false,
+    "calm": true
+  },
+  "advance": false
+}
