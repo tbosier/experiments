@@ -19,7 +19,7 @@ OPS = {ast.Add: np.add, ast.Sub: np.subtract, ast.Mult: np.multiply, ast.Div: np
 VARIABLES = set(OBS) | {"n" + s for s in OBS[:6]} | {"side", "firing", "contact"}
 
 
-def arithmetic(expr):
+def arithmetic(expr, functions=FUNCTIONS, operators=OPS):
     """Compile only the bounded element-wise arithmetic supplied in the lesson."""
     if len(expr) > 2000:
         raise ValueError("Reward expression too long")
@@ -36,8 +36,8 @@ def arithmetic(expr):
             and abs(node.value) < 10000
         ):
             return lambda x: float(node.value)
-        if isinstance(node, ast.BinOp) and type(node.op) in OPS:
-            op = OPS[type(node.op)]
+        if isinstance(node, ast.BinOp) and type(node.op) in operators:
+            op = operators[type(node.op)]
             a, b = compile_node(node.left), compile_node(node.right)
             return lambda x: op(a(x), b(x))
         if isinstance(node, ast.UnaryOp) and isinstance(node.op, ast.USub):
@@ -46,9 +46,9 @@ def arithmetic(expr):
         if (
             isinstance(node, ast.Call)
             and isinstance(node.func, ast.Name)
-            and node.func.id in FUNCTIONS
+            and node.func.id in functions
         ):
-            fn, n = FUNCTIONS[node.func.id]
+            fn, n = functions[node.func.id]
             if len(node.args) == n and not node.keywords:
                 terms = [compile_node(t) for t in node.args]
                 return lambda x: fn(*(term(x) for term in terms))

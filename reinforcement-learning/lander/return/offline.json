@@ -1,0 +1,14 @@
+{
+  "setup_s": 2.8429947729746345,
+  "checks": [
+    512,
+    3072
+  ],
+  "batch": 256,
+  "modes": [
+    "notes",
+    "teacher",
+    "repair"
+  ],
+  "device": "cuda"
+}

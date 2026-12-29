@@ -8,6 +8,8 @@ With all ten towns available at once, [one joint model](childhood/mixed/) needed
 
 We [saved those starting models and moved to town eleven](childhood/eleven/). One reversed rule was enough to break ordinary transfer. The follow-up compares learning a tiny table with integrating it into the weights through offline replay.
 
+In [the return to LunarLander](lander/return/), we measured how much steering and throttle lessons helped PPO, then tested whether a pilot could recover a forgotten skill from 256 saved examples.
+
 ## Quick start
 
 The tested setup is Linux x86-64 and Python 3.12. Run from a terminal with Git and Python installed.
@@ -40,20 +42,21 @@ Run these commands from this folder with the environment active. Each writes to 
 | Command | What runs |
 |---|---|
 | `python run.py test` | Unit tests. One native build test skips if Martin is absent. |
-| `python run.py reports` | Regenerate all ten reports from archived measurements, without training. |
+| `python run.py reports` | Regenerate the reports from archived measurements, without training. |
 | `python run.py mazes` | [Paired maze transfers, retention, and ten layouts](mazes/) |
 | `python run.py curricula` | [63 logic curricula, transfer, rehearsal, and composition](curricula/) |
 | `python run.py sleep` | [Consolidation and selective recall](sleep/) |
 | `python run.py bench` | [CPU lookup vs integrated controller](sleep/bench/REPORT.md) |
 | `python run.py compiler` | [Portable memory compiler and generalization tests](compiler/) |
 | `python run.py lander --workers 4` | [LunarLander lessons and matched PPO](lander/) |
+| `python run.py revisit --device cuda` | [Return to LunarLander](lander/return/) with saved lessons, separate pilots, shared weights and offline replay. Uses one Box2D process. |
 | `python run.py relay --workers 4` | [Drift Relay transfer, offline replay, and fresh landings](relay/) |
 | `python run.py connections --workers 4` | [Train or cut the links between frozen specialists, retest both lessons and compare 144 pairs](connections/) |
 | `python run.py timing --device cuda --workers 4` | [Time one flight pilot at a time and check retention at three sleep checkpoints](timing/). Use `--device cpu` for a CPU run. |
 | `python run.py lifetime --workers 4` | [Ten tasks, skill libraries, replay, compression and restarts](lifetime/) |
 | `python run.py childhood --device cuda` | [Six lessons, ten towns, repeated practice and offline replay](childhood/). Uses CUDA when available. |
 | `python run.py eleven --device cuda` | [Town eleven](childhood/eleven/) from the cached ten-town models. Defaults to CUDA. |
-| `python run.py all` | Train all ten studies and the town-eleven follow-up using each study’s bundled starting state. |
+| `python run.py all` | Train all ten studies and the town eleven and LunarLander follow-ups using each study’s bundled starting state. |
 
 The full workloads are much larger than the smoke run. For a CPU-only reproduction of all studies, use `python run.py all --device cpu`. The childhood study will take considerably longer on CPU. For accelerated training, install a CUDA-enabled build of PyTorch 2.14.1 instead of the CPU wheel above, then use e.g. `python run.py relay --device cuda`. The original runs used a 5090 with CUDA 13.0 and a Ryzen 9 5900X. The Box2D studies use Linux process workers on CPU. Reduce `--workers` if memory is limited. The source is shared in [src](src/). Each study links its main scripts.
 

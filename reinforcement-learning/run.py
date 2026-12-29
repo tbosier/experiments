@@ -56,6 +56,10 @@ def report_copy(out):
             for old in ("REPORT.md", "scores.csv", "checkpoints.csv"):
                 (folder / "eleven" / old).unlink(missing_ok=True)
             script("eleven_report", folder / "eleven")
+        if name == "lander":
+            for old in ("REPORT.md", "scores.csv", "checkpoints.csv", "comparison.svg"):
+                (folder / "return" / old).unlink(missing_ok=True)
+            script("return_report", folder / "return")
         script(program, folder)
         if not (folder / "REPORT.md").is_file():
             raise RuntimeError(f"Report missing for {name}")
@@ -81,6 +85,14 @@ def town_eleven(out, device):
     script("eleven_verify", out, "--device", device or "cuda")
     script("eleven_report", out)
     shutil.copyfile(published / "README.md", out / "README.md")
+
+
+def revisit(out, device):
+    for program in ("lander_return", "return_sleep", "return_flight", "return_drills"):
+        script(program, out, "--device", device or "cuda")
+    script("return_report", out)
+    for file in ("README.md", "DESIGN.md"):
+        shutil.copyfile(ROOT / "lander/return" / file, out / file)
 
 
 def study(name, out, opts):
@@ -161,12 +173,21 @@ def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument(
         "action",
-        choices=["test", "smoke", "reports", "bench", "eleven", *STUDIES, "all"],
+        choices=[
+            "test",
+            "smoke",
+            "reports",
+            "bench",
+            "eleven",
+            "revisit",
+            *STUDIES,
+            "all",
+        ],
     )
     p.add_argument(
         "--device",
         choices=("cpu", "cuda"),
-        help="Training device. Eleven defaults to CUDA. Childhood uses CUDA when available. Other studies default to CPU.",
+        help="Training device. Eleven and revisit default to CUDA. Childhood uses CUDA when available. Other studies default to CPU.",
     )
     p.add_argument(
         "--workers",
@@ -227,10 +248,13 @@ def main():
         script("sleep_bench", out)
     elif opts.action == "eleven":
         town_eleven(out, opts.device)
+    elif opts.action == "revisit":
+        revisit(out, opts.device)
     elif opts.action == "all":
         for name in STUDIES:
             study(name, out / name, opts)
         town_eleven(out / "childhood/eleven", opts.device)
+        revisit(out / "lander/return", opts.device)
     else:
         study(opts.action, out, opts)
     print("Done", out)

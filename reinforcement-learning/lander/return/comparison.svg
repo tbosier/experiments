@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 630" role="img" aria-labelledby="title">
+<title id="title">Initial training costs and returning pilot test results</title>
+<rect width="920" height="630" rx="16" fill="#f6f8fa"/>
+<g font-family="system-ui, sans-serif" fill="#162f46">
+<text x="35" y="44" font-size="23" font-weight="650" fill="#162f46" text-anchor="start">How many actions did the first landing policy need?</text>
+<rect x="36" y="65" width="14.00" height="14" rx="2" fill="#ca8432"/>
+<text x="58" y="78" font-size="14" font-weight="500" fill="#526a7e" text-anchor="start">Preparation</text>
+<rect x="188" y="65" width="14.00" height="14" rx="2" fill="#325790"/>
+<text x="210" y="78" font-size="14" font-weight="500" fill="#526a7e" text-anchor="start">LunarLander PPO</text>
+<text x="886" y="78" font-size="14" font-weight="500" fill="#526a7e" text-anchor="end">Both stages</text>
+<text x="35" y="119" font-size="15" font-weight="550" fill="#162f46" text-anchor="start">Scratch PPO</text>
+<rect x="196" y="102" width="0.00" height="23" rx="2" fill="#ca8432"/>
+<rect x="196.0" y="102" width="550.00" height="23" rx="2" fill="#325790"/>
+<text x="886" y="120" font-size="16" font-weight="620" fill="#162f46" text-anchor="end">278,528</text>
+<text x="35" y="161" font-size="15" font-weight="550" fill="#162f46" text-anchor="start">Steering only</text>
+<rect x="196" y="144" width="97.06" height="23" rx="2" fill="#ca8432"/>
+<rect x="293.05882352941177" y="144" width="226.47" height="23" rx="2" fill="#325790"/>
+<text x="886" y="162" font-size="16" font-weight="620" fill="#162f46" text-anchor="end">163,840</text>
+<text x="35" y="203" font-size="15" font-weight="550" fill="#162f46" text-anchor="start">Throttle only</text>
+<rect x="196" y="186" width="97.06" height="23" rx="2" fill="#ca8432"/>
+<rect x="293.05882352941177" y="186" width="345.10" height="23" rx="2" fill="#325790"/>
+<text x="886" y="204" font-size="16" font-weight="620" fill="#162f46" text-anchor="end">223,915</text>
+<text x="35" y="245" font-size="15" font-weight="550" fill="#162f46" text-anchor="start">Both lessons</text>
+<rect x="196" y="228" width="194.12" height="23" rx="2" fill="#ca8432"/>
+<rect x="390.11764705882354" y="228" width="10.78" height="23" rx="2" fill="#325790"/>
+<text x="886" y="246" font-size="16" font-weight="620" fill="#162f46" text-anchor="end">103,765</text>
+<text x="35" y="288" font-size="14" font-weight="450" fill="#526a7e" text-anchor="start">Mean training actions through confirmation. Missed targets count at the limit.</text>
+<rect x="35" y="311" width="850.00" height="1" rx="2" fill="#ccd6dd"/>
+<text x="35" y="351" font-size="23" font-weight="650" fill="#162f46" text-anchor="start">What survived another round of landing practice?</text>
+<text x="35" y="378" font-size="15" font-weight="430" fill="#526a7e" text-anchor="start">One shared pilot, before and after 32,768 additional landing actions</text>
+<rect x="36" y="399" width="14.00" height="14" rx="2" fill="#325790"/>
+<text x="58" y="412" font-size="14" font-weight="500" fill="#526a7e" text-anchor="start">Successful landings</text>
+<rect x="265" y="399" width="14.00" height="14" rx="2" fill="#007367"/>
+<text x="287" y="412" font-size="14" font-weight="500" fill="#526a7e" text-anchor="start">Completed flight courses</text>
+<text x="35" y="461" font-size="15" font-weight="550" fill="#162f46" text-anchor="start">Before practice</text>
+<rect x="196" y="435" width="560.34" height="16" rx="2" fill="#325790"/>
+<text x="765.34" y="448" font-size="14" font-weight="600" fill="#325790" text-anchor="start">94.3%</text>
+<rect x="196" y="455" width="572.15" height="16" rx="2" fill="#007367"/>
+<text x="777.150390625" y="468" font-size="14" font-weight="600" fill="#007367" text-anchor="start">96.3%</text>
+<text x="35" y="520" font-size="15" font-weight="550" fill="#162f46" text-anchor="start">After practice</text>
+<rect x="196" y="494" width="560.34" height="16" rx="2" fill="#325790"/>
+<text x="765.34" y="507" font-size="14" font-weight="600" fill="#325790" text-anchor="start">94.3%</text>
+<rect x="196" y="514" width="561.90" height="16" rx="2" fill="#007367"/>
+<text x="766.90234375" y="527" font-size="14" font-weight="600" fill="#007367" text-anchor="start">94.6%</text>
+<text x="35" y="579" font-size="15" font-weight="550" fill="#162f46" text-anchor="start">After replay</text>
+<rect x="196" y="553" width="560.34" height="16" rx="2" fill="#325790"/>
+<text x="765.34" y="566" font-size="14" font-weight="600" fill="#325790" text-anchor="start">94.3%</text>
+<rect x="196" y="573" width="571.76" height="16" rx="2" fill="#007367"/>
+<text x="776.763671875" y="586" font-size="14" font-weight="600" fill="#007367" text-anchor="start">96.3%</text>
+</g></svg>

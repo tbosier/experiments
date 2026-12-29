@@ -43,6 +43,9 @@ jobs:
           for file in REPORT.md scores.csv checkpoints.csv; do
             diff -u "childhood/eleven/$file" "runs/reports/childhood/eleven/$file"
           done
+          for file in REPORT.md scores.csv checkpoints.csv comparison.svg; do
+            diff -u "lander/return/$file" "runs/reports/lander/return/$file"
+          done
       - name: Check language-model compression and rebuild WikiText and novel reports
         working-directory: llm-compression
         run: |
