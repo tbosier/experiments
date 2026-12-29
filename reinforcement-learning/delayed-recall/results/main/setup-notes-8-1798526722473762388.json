@@ -1,0 +1,12 @@
+{
+  "arch": "notes",
+  "gap": 8,
+  "jax": "0.11.2",
+  "device": "NVIDIA GeForce RTX 5090",
+  "params": 26309,
+  "init_s": 0.04665110300993547,
+  "compile_s": 4.370651866978733,
+  "warm_s": 0.11053434497443959,
+  "eval_warm_s": 0.001731734024360776,
+  "actions": 18432
+}

@@ -1,0 +1,4 @@
+# Optional model downloads
+/results/**/*.msgpack
+/results/**/selected.safetensors
+/results/pilot/**/*.safetensors

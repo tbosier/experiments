@@ -1,0 +1,24 @@
+{
+  "files": {
+    "end.safetensors": "8137c3d61362fd88f7649cf6471c1b33756a6df1d124f48b61aa54377d9936a5",
+    "selected.safetensors": "d09973e50a9dae5975973bb52758a5a0b6cc2b6e90f7a0b8590838965e8ccadd",
+    "state.msgpack": "43346d520789299c998fdddc769f2234981e0104471f3131a299b5ede8507331",
+    "scores.npz": "e5c8e0996e08ca272598435f6a123af1ed9748a6619760735d9656a785425583"
+  },
+  "arch": "notes",
+  "stage": "direct",
+  "seeds": [
+    801,
+    802,
+    803,
+    804
+  ],
+  "parent": null,
+  "gap": 100,
+  "stream": 2,
+  "updates": 256,
+  "interval": 4,
+  "steps_per_update": 12928,
+  "train_s": 0.8309439890144859,
+  "train_eval_s": 0.8918805750145111
+}

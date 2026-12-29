@@ -1,0 +1,24 @@
+{
+  "files": {
+    "end.safetensors": "77207b17f7fc6a310f49212c8ac17bd1522306cb9da926bd9de80b874753e8a5",
+    "selected.safetensors": "77207b17f7fc6a310f49212c8ac17bd1522306cb9da926bd9de80b874753e8a5",
+    "state.msgpack": "75637b5294ffa7f2cda1242d9d5e0b3b05c827c05596da5d409c251d7ef0a6c4",
+    "scores.npz": "7cc551eb4007c70b9c52d11bb99078c69962fc33823d16ecf381c63dbbb47894"
+  },
+  "arch": "gru",
+  "stage": "direct",
+  "seeds": [
+    801,
+    802,
+    803,
+    804
+  ],
+  "parent": null,
+  "gap": 100,
+  "stream": 2,
+  "updates": 256,
+  "interval": 4,
+  "steps_per_update": 12928,
+  "train_s": 3.339311762887519,
+  "train_eval_s": 3.5017301389889326
+}

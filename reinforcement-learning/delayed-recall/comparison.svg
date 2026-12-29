@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 494" width="1000" height="494" role="img">
+<title>Delivery after 100 turns, and what a frozen reader can do after a restart</title>
+<rect width="1000" height="494" rx="16" fill="#f6f8f5"/>
+<g font-family="Inter, DejaVu Sans, sans-serif">
+<text x="30" y="45" font-size="27" fill="#142e3c" text-anchor="start" font-weight="700">Can an agent recall a code after 100 other decisions?</text>
+<text x="30" y="76" font-size="17" fill="#506978" text-anchor="start" font-weight="400">Delivery success across 16 training seeds. The dashed line is chance at 25%.</text>
+<text x="30" y="128" font-size="22" fill="#142e3c" text-anchor="start" font-weight="700">Learning to read</text>
+<text x="520" y="128" font-size="22" fill="#142e3c" text-anchor="start" font-weight="700">Choosing what to keep</text>
+<text x="30" y="157" font-size="16" fill="#506978" text-anchor="start" font-weight="400">Train on 100 moves, then test on new trips.</text>
+<text x="520" y="157" font-size="16" fill="#506978" text-anchor="start" font-weight="400">Freeze the full Transformer. Restore four bytes.</text>
+<text x="30" y="195" font-size="16" fill="#142e3c" text-anchor="start" font-weight="500">GRU</text>
+<text x="469" y="195" font-size="17" fill="#435d88" text-anchor="end" font-weight="700">34.85%</text>
+<rect x="30" y="205" width="439.00" height="14" fill="#dfe7e7" rx="3"/>
+<rect x="30" y="205" width="152.98" height="14" fill="#435d88" rx="3"/>
+<path d="M139.75 201v22" stroke="#112e38" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="30" y="257" font-size="16" fill="#142e3c" text-anchor="start" font-weight="500">GRU with longer initial retention</text>
+<text x="469" y="257" font-size="17" fill="#435d88" text-anchor="end" font-weight="700">50.42%</text>
+<rect x="30" y="267" width="439.00" height="14" fill="#dfe7e7" rx="3"/>
+<rect x="30" y="267" width="221.33" height="14" fill="#435d88" rx="3"/>
+<path d="M139.75 263v22" stroke="#112e38" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="30" y="319" font-size="16" fill="#142e3c" text-anchor="start" font-weight="500">Full Transformer</text>
+<text x="469" y="319" font-size="17" fill="#057163" text-anchor="end" font-weight="700">97.65%</text>
+<rect x="30" y="329" width="439.00" height="14" fill="#dfe7e7" rx="3"/>
+<rect x="30" y="329" width="428.70" height="14" fill="#057163" rx="3"/>
+<path d="M139.75 325v22" stroke="#112e38" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="30" y="381" font-size="16" fill="#142e3c" text-anchor="start" font-weight="500">Four-note Transformer</text>
+<text x="469" y="381" font-size="17" fill="#057163" text-anchor="end" font-weight="700">99.997%</text>
+<rect x="30" y="391" width="439.00" height="14" fill="#dfe7e7" rx="3"/>
+<rect x="30" y="391" width="438.99" height="14" fill="#057163" rx="3"/>
+<path d="M139.75 387v22" stroke="#112e38" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="520" y="195" font-size="16" fill="#142e3c" text-anchor="start" font-weight="500">Last four arrivals</text>
+<text x="959" y="195" font-size="17" fill="#a65222" text-anchor="end" font-weight="700">28.11%</text>
+<rect x="520" y="205" width="439.00" height="14" fill="#dfe7e7" rx="3"/>
+<rect x="520" y="205" width="123.42" height="14" fill="#a65222" rx="3"/>
+<path d="M629.75 201v22" stroke="#112e38" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="520" y="257" font-size="16" fill="#142e3c" text-anchor="start" font-weight="500">Rank by attention</text>
+<text x="959" y="257" font-size="17" fill="#a65222" text-anchor="end" font-weight="700">48.06%</text>
+<rect x="520" y="267" width="439.00" height="14" fill="#dfe7e7" rx="3"/>
+<rect x="520" y="267" width="210.97" height="14" fill="#a65222" rx="3"/>
+<path d="M629.75 263v22" stroke="#112e38" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="520" y="319" font-size="16" fill="#142e3c" text-anchor="start" font-weight="500">Keep rare symbols</text>
+<text x="959" y="319" font-size="17" fill="#057163" text-anchor="end" font-weight="700">95.84%</text>
+<rect x="520" y="329" width="439.00" height="14" fill="#dfe7e7" rx="3"/>
+<rect x="520" y="329" width="420.72" height="14" fill="#057163" rx="3"/>
+<path d="M629.75 325v22" stroke="#112e38" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="520" y="381" font-size="16" fill="#142e3c" text-anchor="start" font-weight="500">Learn priorities from reward</text>
+<text x="959" y="381" font-size="17" fill="#057163" text-anchor="end" font-weight="700">96.26%</text>
+<rect x="520" y="391" width="439.00" height="14" fill="#dfe7e7" rx="3"/>
+<rect x="520" y="391" width="422.60" height="14" fill="#057163" rx="3"/>
+<path d="M629.75 387v22" stroke="#112e38" stroke-width="2" stroke-dasharray="4 3"/>
+<text x="30" y="457" font-size="16" fill="#506978" text-anchor="start" font-weight="400">Left   ·   Four notes precede the road.      Right   ·   Four notes are mixed among the road signs.</text>
+</g></svg>

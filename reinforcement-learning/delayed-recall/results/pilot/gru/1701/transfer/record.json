@@ -1,0 +1,23 @@
+{
+  "files": {
+    "end.safetensors": "96f27dff3448ad3f1086a8e875a05cae664c3be3548742dac3f40c131eea1c00",
+    "selected.safetensors": "96f27dff3448ad3f1086a8e875a05cae664c3be3548742dac3f40c131eea1c00",
+    "state.msgpack": "e4760f2d404cc1e16b7abb4c3643eced3a5480c8274e57e6553cc89255e1c1bb",
+    "scores.npz": "c5890c39fb7566dbe74219ce25e1862737d5ad81e32dcd91aceae9712df5a5b2"
+  },
+  "arch": "gru",
+  "stage": "transfer",
+  "seeds": [
+    1701,
+    1702,
+    1703,
+    1704
+  ],
+  "parent": "916c6dbc54df4aee2f6c92b0e4c744633a8666eef5da59af42e626d755b6e977",
+  "gap": 100,
+  "stream": 2,
+  "updates": 256,
+  "steps_per_update": 12928,
+  "train_s": 3.3130505830049515,
+  "train_eval_s": 3.356215642997995
+}

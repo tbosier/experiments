@@ -2,6 +2,8 @@
 
 These studies follow one question from a shuffled maze to a pilot that learns two jobs. Pick any study. Each starts from saved inputs, so you can skip straight to the question you care about.
 
+**[Delayed recall](delayed-recall/)** asks whether a Transformer can recall a customer code after 100 road decisions. We also gave the agent four bytes of persistent storage and trained it to choose what to save. [Inspect the actual bytes](https://github.com/tbosier/experiments/releases/download/rl-recall-v1/explorer.html) or [reproduce the experiment](delayed-recall/REPRODUCE.md).
+
 **[Skill growth](skill-growth/)** tests whether broader practice makes the next game cheaper. Students who practiced 24 related drills won 87.35% on nine new combinations before practicing those games. Students who spent the same time repeating six drills won 12.24%. [Inspect individual learning curves](skill-growth/explorer.html) or [reproduce the GPU experiment](skill-growth/REPRODUCE.md).
 
 **[UnlockPickup](unlock-pickup/)** asks whether the agent can combine lessons that it practiced separately. Giving it a chance to free an occupied pocket helped it learn a locked-room task sooner. [Open the replay viewer locally](unlock-pickup/explorer.html) to inspect individual decisions.

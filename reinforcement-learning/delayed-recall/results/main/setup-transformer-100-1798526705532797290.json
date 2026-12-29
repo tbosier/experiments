@@ -1,0 +1,12 @@
+{
+  "arch": "transformer",
+  "gap": 100,
+  "jax": "0.11.2",
+  "device": "NVIDIA GeForce RTX 5090",
+  "params": 26309,
+  "init_s": 0.38426329198409803,
+  "compile_s": 7.248437870002817,
+  "warm_s": 0.035441455023828894,
+  "eval_warm_s": 0.0021386219887062907,
+  "actions": 206848
+}
