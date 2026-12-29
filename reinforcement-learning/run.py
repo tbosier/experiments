@@ -52,7 +52,11 @@ def report_copy(out):
     execute("unlock-pickup/report.py", "--out", out / "unlock-pickup")
     for name, program in zip(STUDIES, REPORTS, strict=True):
         folder = out / name
-        shutil.copytree(ROOT / name, folder)
+        shutil.copytree(
+            ROOT / name,
+            folder,
+            ignore=shutil.ignore_patterns("runs", ".venv", "__pycache__"),
+        )
         for old in ("REPORT.md", "comparison.png", "learning.png", "sleep.png"):
             (folder / old).unlink(missing_ok=True)
         if name == "childhood":
@@ -62,6 +66,26 @@ def report_copy(out):
                 (folder / "eleven" / old).unlink(missing_ok=True)
             script("eleven_report", folder / "eleven")
         if name == "lander":
+            for old in (
+                "REPORT.md",
+                "curves.csv",
+                "differences.csv",
+                "trials.csv",
+                "sleep.csv",
+                "retention.csv",
+                "inflight.csv",
+                "wiring.csv",
+                "dreams.csv",
+                "comparison.svg",
+                "order.csv",
+            ):
+                (folder / "adaptation" / old).unlink(missing_ok=True)
+            execute(
+                "lander/adaptation/report.py",
+                "--out",
+                folder / "adaptation",
+                "--interactive",
+            )
             for old in (
                 "REPORT.md",
                 "comparison.svg",

@@ -43,6 +43,10 @@ jobs:
           for file in REPORT.md scores.csv checkpoints.csv; do
             diff -u "childhood/eleven/$file" "runs/reports/childhood/eleven/$file"
           done
+          for file in REPORT.md curves.csv differences.csv trials.csv sleep.csv retention.csv inflight.csv wiring.csv dreams.csv order.csv comparison.svg; do
+            diff -u "lander/adaptation/$file" "runs/reports/lander/adaptation/$file"
+          done
+          test -s runs/reports/lander/adaptation/explorer.html
           for file in REPORT.md comparison.svg trials.csv curves.csv drills.csv drill_curves.csv responses.csv differences.csv holdout.csv holdout_differences.csv; do
             diff -u "lander/causal/$file" "runs/reports/lander/causal/$file"
           done

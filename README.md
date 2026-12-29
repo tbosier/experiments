@@ -14,6 +14,8 @@ Did that practice help the model [learn *War and Peace*](llm-compression/book/)?
 
 Why should an agent start over every time the world changes?
 
+In **[Adapting to new physics](reinforcement-learning/lander/adaptation/)** a pilot that practiced changing gravity and wind landed 89.6% of its first flights on a weaker engine. A home-trained pilot landed 62.0%. With three engine buttons shuffled, a 36-byte memory helped the pilot identify the controls in four actions. [Replay the flights](https://github.com/tbosier/experiments/releases/download/rl-lander-adaptation-v1/explorer.html).
+
 In **[LunarLander control lessons](reinforcement-learning/lander/causal/)** a pilot practiced steering and throttle separately. Ordinary PPO took 2.28 s including practice, versus 28.18 s from scratch. Estimating what each engine caused during training took 2.96 s with the same lessons. [See all six comparisons and the follow-up](reinforcement-learning/lander/causal/REPORT.md).
 
 In **[Inventory transfer](reinforcement-learning/inventory-transfer/)** a buying policy practiced on small networks before running 30 warehouses. It needed 23.25 new updates versus 56.25 from scratch. Counting the 32-update lesson brought the two paths close to a tie. [Explore the service and spending trade-off](https://github.com/tbosier/experiments/releases/download/rl-inventory-v1/explorer.html).

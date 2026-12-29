@@ -1,0 +1,18 @@
+{
+  "training_s": [
+    1.6650389099959284,
+    1.6520397230051458,
+    1.6348019260040019
+  ],
+  "tasks": [
+    "home",
+    "home",
+    "home"
+  ],
+  "hashes": {
+    "actor-8.safetensors": "8eacaf7db3f317c27154713af9ee13895f5edcd9b85634766009d27e386fcc64",
+    "actor-16.safetensors": "7f45a45d82ed05d16af785671cee7735f6fa88fa152ae409072c4ce0190bd23a",
+    "actor-24.safetensors": "7dd2d82010c688334be235dc1d2e470fc515378fd8f2e4e3a9e3972fe5a723c5"
+  },
+  "source": "19524b948de84e7f85d2d745576621388ed87a1458aa446e22790d2e42c304c7"
+}

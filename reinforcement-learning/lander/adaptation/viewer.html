@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LunarLander • The first flight</title>
+<style>
+*{box-sizing:border-box}
+:root{color-scheme:light;--ink:#162d3e;--text:#476274;--paper:#f5f5ee;--line:#d6ddd7;--teal:#006f60;--gold:#ad5521;--blue:#163548}
+body{margin:0;background:var(--paper);font:16px/1.48 system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+main{width:min(1100px,94%);margin:0 auto 55px}
+header{padding:36px 0 22px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:20px}
+.eyebrow,th,.tag{font:bold 12px/1.4 ui-monospace,monospace;letter-spacing:.08em;text-transform:uppercase}
+.eyebrow{color:var(--teal)}
+h1{font-size:clamp(30px,4vw,47px);letter-spacing:-.04em;line-height:1.12;margin:10px 0}
+h2{font-size:27px;line-height:1.2;letter-spacing:-.025em;margin:7px 0}
+p{color:var(--text);margin:8px 0;max-width:85ch}
+button,select,input{font:inherit;accent-color:var(--teal)}
+select,button{border:1px solid #9eb1b4;background:#fff;color:var(--ink);border-radius:7px;padding:8px 11px;min-height:42px;cursor:pointer}
+button:hover,select:hover{border-color:var(--teal)}
+button:focus-visible,select:focus-visible,input:focus-visible{outline:3px solid #ee9341;outline-offset:2px}
+label{font-weight:600;font-size:14px;display:flex;align-items:center;gap:8px}
+.controls{display:flex;flex-wrap:wrap;gap:16px;margin:18px 0;align-items:center}
+.panel{background:white;border:1px solid var(--line);border-radius:14px;padding:20px 23px;box-shadow:0 2px 0 #2832470a}
+section{margin-top:32px}
+.scroll{overflow-x:auto}
+table{width:100%;min-width:690px;border-collapse:collapse;font-size:15px}
+th{font-size:11px;color:var(--text)}
+td,th{text-align:right;padding:9px 6px;white-space:nowrap}
+tr+tr,tbody{border-top:1px solid #e7ece7}
+td:first-child,th:first-child{text-align:left}
+tbody tr:hover{background:#f6f8f5}
+td:first-child{font-weight:550}
+td:nth-child(2){width:34%}
+.rate{display:flex;align-items:center;gap:7px}
+.rate strong{min-width:58px}
+.bar{background:#e8efeb;flex-grow:1;height:13px;border-radius:3px;overflow:hidden}
+.fill{background:var(--teal);height:100%}
+.first .fill{background:var(--gold)}
+.small{font-size:14px}
+.note{font-size:14px;margin:14px 0 0}
+#caption{background:#e8f0e9;padding:10px 14px;border-left:3px solid var(--teal);margin-bottom:13px;color:#23453e}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.card{background:#102b3e;border-radius:12px;overflow:hidden;color:#fff}
+.legend{display:flex;align-items:center;justify-content:space-between;padding:16px 20px 0;gap:8px;font-weight:650}
+canvas{width:100%;display:block;aspect-ratio:1.6}
+.outcome{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:7px 20px 16px;font-size:14px;color:#bfd2db}
+.gold{color:#ffc186}.green{color:#63e8c2}
+input[type=range]{flex:1 1 110px;min-width:0}
+#play{min-width:92px;background:var(--teal);color:#fff;border:none}
+#clock{width:80px;text-align:right}
+#overview{font-weight:600;color:var(--ink)}
+#buttons{background:#e6ece9;border-radius:7px;padding:12px 16px;display:flex;gap:10px;flex-wrap:wrap;align-items:center}
+#buttons span{background:#fff;border-radius:5px;padding:6px 9px;font-size:14px}
+a{color:var(--teal)}
+@media(max-width:700px){header{padding-top:18px}header svg{display:none}.controls{gap:11px}.panel{padding:14px}.pair{grid-template-columns:1fr}.controls label{flex-wrap:wrap} .legend{padding:12px 14px 2px}.outcome{padding:8px 14px}h2{font-size:23px}}
+</style></head>
+<body><main>
+<header><div><div class="eyebrow">Experiments / LunarLander-v3</div>
+<h1>The first flight in unfamiliar physics</h1>
+<p>Six pilots per method. Each faces the same 32 fresh starts per world. Compare their first attempts, their progress with practice and the time they spent learning.</p></div>
+<svg aria-hidden="true" viewBox="0 0 130 95" width="145" fill="none" stroke="#006f60" stroke-width="3"><path d="M20 84h93M45 62h41l-6-28-8-10H58l-8 10ZM43 50l-16 28h-8m68-28 16 28h8M52 62l-5 8h36l-5-8M55 33h20M64 24V9l9 2"/><path stroke="#ad5521" d="M59 74l6 9 6-9M14 15h14m-7-7v14M104 30h12m-6-6v12"/></svg></header>
+<section>
+<div class="eyebrow">01 / Training</div><h2>How much practice did the pilot need?</h2>
+<div class="controls">
+<label>World <select id="task"></select></label>
+<label>Checkpoint <select id="phase"><option value="zero">Before new training</option><option value="eight">After 8 updates</option><option value="selected_land">First pass or cap</option></select></label>
+<label><input type="checkbox" id="prior"> Include earlier practice</label>
+</div>
+<div class="panel"><div class="scroll"><table><thead><tr><th>Method</th><th>Test landings</th><th>Updates</th><th>Actions</th><th>Seconds</th><th>Passed¹</th></tr></thead><tbody id="rows"></tbody></table></div>
+<p id="caption"></p><p class="note" id="rule"></p>
+<p class="note">¹ Pilots that had passed by the checkpoint. Passing required 16 landings in 20 validation flights. Test landings are separate. Home pilots practiced steering and throttle before normal flight. Sequence pilots then practiced gravity, wind and both in order. Mixed PPO practiced the three together. Sleep means offline imitation of stored decisions. Effect PPO fits the effects of the engines while training.</p>
+</div>
+</section>
+<section>
+<div class="eyebrow">02 / In-flight identification</div><h2>What happens when the engine buttons change?</h2>
+<p>Both pilots use the same network in high gravity and gusts. The right pilot coasts and tries the three buttons, then matches the observed changes in speed and rotation to a stored example of each engine. All four actions count.</p>
+<div class="controls">
+<label>Wiring <select id="pattern"><option value="shuffle">Shuffled</option><option value="swap">Sides swapped</option><option value="normal">Normal</option></select></label>
+<label>Left pilot <select id="reference"><option value="frozen">No adjustment</option><option value="probe">Same probes, no remap</option></select></label>
+<label>Pilot <select id="pilot"></select></label>
+<label>Flight <select id="flight"></select></label>
+<button id="next" type="button">Next flight →</button>
+</div>
+<p id="overview"></p>
+<div id="buttons"></div>
+<div class="controls"><button id="play" type="button">Replay</button><input aria-label="Flight frame" type="range" id="frame" min="0" value="0"><output id="clock"></output></div>
+<div class="pair">
+<div class="card"><div class="legend"><span id="base">No adjustment</span><span id="s0" class="gold"></span></div><canvas id="c0" width="920" height="575" aria-label="Comparison flight path"></canvas><div class="outcome" id="end0"></div></div>
+<div class="card"><div class="legend"><span>Infer and remap</span><span id="s1" class="green"></span></div><canvas id="c1" width="920" height="575" aria-label="Flight path after inferring the controls"></canvas><div class="outcome" id="end1"></div></div>
+</div>
+<p id="double"></p>
+<p class="small">Recorded positions and angles, sampled every other simulator step. The opening example was chosen to show a successful correction. Use the selectors to see every trial. The two panels share a time axis. The surface marker shows the nominal landing level. Terrain and leg contacts are omitted. An unsuccessful episode can end on impact, outside the play area or at the time limit.</p>
+</section>
+<section><p class="small">Source, archived weights, paired uncertainty intervals and follow-up experiments are in the <a href="https://github.com/tbosier/experiments/tree/main/reinforcement-learning/lander/adaptation">public study</a>.</p></section>
+</main>
+<script>
+"use strict";
+const data=/*BUNDLE*/null;
+const $=id=>document.getElementById(id);
+const avg=(rows,key)=>rows.reduce((s,r)=>s+r[key],0)/rows.length;
+const pct=n=>(100*n).toFixed(1)+"%";
+const options=(el,dict)=>Object.entries(dict).forEach(([k,v])=>el.add(new Option(v,k)));
+options($("task"),data.tasks);$("task").value="weak";
+function compare(){
+  const t=$("task").value,phase=$("phase").value,prior=$("prior").checked,cap=t==="weak"?96:8;
+  $("rows").replaceChildren();
+  const upper=phase==="zero"?0:phase==="eight"?8:cap;
+  for(const [key,label] of Object.entries(data.labels)){
+    const rows=data.trials.filter(r=>r.arm===key&&r.task===t);
+    if(!rows.length) continue;
+    const x=avg(rows,phase);
+    const sum=f=>rows.reduce((v,r)=>v+f(r),0)/rows.length;
+    const updates=sum(r=>(phase==="selected_land"?r.updates:upper)+(prior?r.home_updates+r.previous_updates:0));
+    const actions=sum(r=>4096*(phase==="selected_land"?r.updates:upper)+(prior?r.prior_actions:0));
+    const time=sum(r=>(phase==="selected_land"?r.new_s:phase==="eight"?r.eight_s:0)+(prior?r.prior_s:0));
+    const passes=rows.filter(r=>r.passed&&r.updates<=upper).length;
+    const tr=document.createElement("tr");
+    if(key.startsWith("scratch")) tr.className="first";
+    tr.innerHTML='<td>'+label+'</td><td><div class="rate"><div class="bar"><div class="fill" style="width:'+100*x+'%"></div></div><strong>'+pct(x)+'</strong></div></td><td>'+updates.toFixed(2)+'</td><td>'+Math.round(actions).toLocaleString("en-US")+'</td><td>'+time.toFixed(2)+'</td><td>'+passes+'/6</td>';
+    $("rows").appendChild(tr);
+  }
+  $("caption").textContent=({gravity:"Gravity increases from 10 to 11.75. This is the first stop for the sequential pilots.",wind:"Normal gravity with wind power 15 and turbulence 1.5. Sequence pilots already practiced high gravity.",both:"High gravity and gusts at once. Sequence pilots already practiced each separately.",weak:"Main thrust falls by 18% in calm conditions. Sequence and mixed pilots have practiced all three earlier changes."})[t];
+  $("rule").textContent="The cap is "+cap+" updates here. Each new update uses 4,096 actions. "+(prior?"Earlier practice includes 48 shorter control updates of 2,048 actions, home training and any new worlds visited. ":"Times cover new practice in the selected world. ")+"Seconds include any sleep. Update counts cover PPO only. Setup, tests and validation are separate.";
+}
+for(const key of ["task","phase","prior"]) $(key).onchange=compare;
+compare();
+const combined=data.wiring.filter(r=>r.mode==="combination");
+$("double").textContent="A separate test used calm air, 18% less main thrust and shuffled controls. After the same four actions, landings rose from "+pct(avg(combined,"probe"))+" without remapping to "+pct(avg(combined,"infer"))+" with remapping. Given the wiring in advance, pilots landed "+pct(avg(combined,"oracle"))+".";
+const keys=Object.keys(data.paths);
+keys.forEach(k=>$("pilot").add(new Option(k,k)));
+for(let k=0;k<36;k++)$("flight").add(new Option(k+1,k));
+$("pilot").value="43";$("reference").value="probe";
+const trip=()=>data.paths[$("pilot").value][$("pattern").value][+$("flight").value];
+let playing=0,paths,extent;
+function stop(){if(playing)cancelAnimationFrame(playing);playing=0;$("play").textContent="Replay"}
+function init(){
+  stop();
+  const info=trip(),method=$("reference").value;
+  paths=[info[method],info.infer];
+  $("base").textContent=method==="frozen"?"No adjustment":"Probes only";
+  const rows=data.wiring.filter(r=>r.mode===$("pattern").value);
+  $("overview").textContent="Across 216 flights, the left pilot landed "+pct(avg(rows,method))+" and the right pilot landed "+pct(avg(rows,"infer"))+". The right pilot identified "+pct(avg(rows,"recognized"))+" of the layouts across 36 shared starts.";
+  const names=["Coast","Side A","Main","Side B"];
+  $("buttons").innerHTML="<strong>Actual buttons</strong>"+info.truth.slice(1).map((a,i)=>"<span>"+(i+1)+" → "+names[a]+"</span>").join("")+"<b>"+(info.truth.join()===info.guess.join()?"All three identified":"Estimated "+info.guess.slice(1).map(a=>names[a]).join(", "))+"</b>";
+  const pts=paths.flatMap(q=>q.p);
+  extent={h:Math.max(1.66,...pts.map(p=>p[1]/1000+.16)),w:Math.max(.85,...pts.map(p=>Math.abs(p[0])/1000+.12))};
+  $("frame").max=Math.max(...paths.map(z=>z.n));
+  $("frame").value=$("frame").max;
+  paint();
+}
+function draw(id,q,frame){
+  const c=$("c"+id),g=c.getContext("2d"),w=c.width,h=c.height,fg=id?"#63e8c2":"#ffc186";
+  g.clearRect(0,0,w,h);
+  const scale=Math.min((h-87)/extent.h,(w-98)/(3*extent.w)),x=u=>w/2+1.5*scale*u/1000,y=v=>h-55-scale*v/1000;
+  g.lineWidth=1.6;g.strokeStyle="#29536d";
+  for(let i=-1;i<=1;i+=.25){
+    g.beginPath();g.moveTo(x(1000*i),20);g.lineTo(x(1000*i),y(0));g.stroke()
+  }
+  g.fillStyle="#9dbbca";g.font="20px ui-monospace, monospace";g.textAlign="start";
+  for(let i=0;i<=extent.h;i+=.5){
+    g.beginPath();g.moveTo(61,y(i*1000));g.lineTo(w-22,y(i*1000));g.stroke();
+    g.fillText(i.toFixed(1),11,y(i*1000)+6)
+  }
+  g.beginPath();g.lineWidth=5;g.strokeStyle="#acc7d4";g.moveTo(x(-200),y(0));g.lineTo(x(200),y(0));g.stroke();
+  g.fillStyle="#acc7d4";g.textAlign="center";g.fillText("landing level",w/2,h-16);
+  const k=Math.min(q.p.length-1,Math.floor(frame/2));
+  const pt=q.p[k];
+  g.beginPath();g.lineWidth=4.5;g.lineJoin="round";g.strokeStyle=fg;
+  for(let j=0;j<=k;j++){let [u,v]=q.p[j];if(j)g.lineTo(x(u),y(v));else g.moveTo(x(u),y(v))}
+  g.stroke();
+  g.fillStyle=fg;for(let j=0;j<=k;j+=25){g.beginPath();g.arc(x(q.p[j][0]),y(q.p[j][1]),6,0,2*Math.PI);g.fill()}
+  g.save();g.translate(x(pt[0]),y(pt[1])-14);g.rotate(-pt[2]/1000);g.strokeStyle=fg;g.fillStyle="#102b3e";g.lineWidth=3.7;
+  g.beginPath();g.moveTo(-18,7);g.lineTo(-12,-14);g.lineTo(12,-14);g.lineTo(18,7);g.closePath();g.fill();g.stroke();
+  for(let u of [-1,1]){g.beginPath();g.moveTo(u*15,-3);g.lineTo(u*24,13);g.lineTo(u*31,13);g.stroke()}
+  g.fillStyle=fg;g.fillRect(-7,-7,14,6);g.restore();
+  $("s"+id).textContent=frame>=q.n?(q.ok?"Landed":(q.n===1000?"Time limit":"Failed")):"Flying";
+  $("end"+id).innerHTML="<span>Step "+Math.min(frame,q.n)+" / "+q.n+"</span><span>Final reward "+q.r+"</span>";
+}
+function paint(){const f=+$("frame").value;$("clock").textContent=(f/50).toFixed(2)+" s";paths.forEach((p,i)=>draw(i,p,f))}
+$("play").onclick=()=>{
+  if(playing){stop();return}
+  const seek=$("frame");
+  if(+seek.value>=+seek.max)seek.value=0;
+  const start=performance.now()-20*Number(seek.value);
+  const tick=t=>{seek.value=Math.floor((t-start)/20);paint();if(+seek.value<+seek.max)playing=requestAnimationFrame(tick);else stop()};
+  $("play").textContent="Pause";playing=requestAnimationFrame(tick);
+};
+$("frame").oninput=()=>{stop();paint()};
+$("next").onclick=()=>{$("flight").value=(Number($("flight").value)+1)%36;init()};
+for(const k of ["pattern","reference","pilot","flight"])$(k).onchange=init;
+init();
+</script>
+</body></html>

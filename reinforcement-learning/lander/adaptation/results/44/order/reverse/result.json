@@ -1,0 +1,18 @@
+{
+  "training_s": [
+    1.7355538879928645,
+    1.7244348659878597,
+    1.528621948993532
+  ],
+  "tasks": [
+    "both",
+    "wind",
+    "gravity"
+  ],
+  "hashes": {
+    "actor-8.safetensors": "e5dc576ed413ab31020d0341b7b16013728e5cd9393e3bdf7cc6ac19be035547",
+    "actor-16.safetensors": "fafefafcd49abbcc7db2bf497120bd3407fc55c1e569e00628f8816abe647704",
+    "actor-24.safetensors": "fd1378700be7613ca0c18c0b851dabeee54a061d36ee99278d5244c5b06a25b6"
+  },
+  "source": "cf7ac0697980de770682007d2d3449994d06219c98ccc49ace65394d8a3af549"
+}

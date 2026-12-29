@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="709" viewBox="0 0 1050 709" role="img">
+<title>Transfer when the main engine loses 18% of its impulse</title>
+<desc>Landing success before training, warm training time split by stage and validation pass counts for six matched pilots.</desc>
+<rect width="1050" height="709" rx="14" fill="#f7f7f1"/>
+<g font-family="DejaVu Sans,sans-serif">
+<text x="30" y="47" fill="#123044" font-size="31" font-weight="700" text-anchor="start">What carries over to a weaker engine?</text>
+<text x="30" y="81" fill="#506978" font-size="16" font-weight="400" text-anchor="start">LunarLander-v3    /    18% less main thrust    /    6 training seeds    /    32 test starts per seed</text>
+<text x="30" y="130" fill="#123044" font-size="18" font-weight="700" text-anchor="start">Earlier practice</text>
+<text x="242" y="130" fill="#123044" font-size="18" font-weight="700" text-anchor="start">First-flight landings</text>
+<text x="579" y="130" fill="#123044" font-size="18" font-weight="700" text-anchor="start">Training time</text>
+<text x="972" y="130" fill="#123044" font-size="18" font-weight="700" text-anchor="start">Pass</text>
+<text x="30" y="156" fill="#506978" font-size="14" font-weight="400" text-anchor="start">Method</text>
+<text x="242" y="156" fill="#506978" font-size="14" font-weight="400" text-anchor="start">Before any new updates</text>
+<rect x="579.00" y="145" width="12.00" height="12" fill="#8da9bd"/>
+<text x="597" y="156" fill="#506978" font-size="14" font-weight="400" text-anchor="start">Earlier</text>
+<rect x="676.00" y="145" width="12.00" height="12" fill="#bc5821"/>
+<text x="694" y="156" fill="#506978" font-size="14" font-weight="400" text-anchor="start">New</text>
+<text x="794" y="156" fill="#506978" font-size="14" font-weight="400" text-anchor="start">Total seconds</text>
+<text x="974" y="156" fill="#506978" font-size="14" font-weight="400" text-anchor="start">of 6</text>
+<rect x="30.00" y="171" width="984.00" height="1" fill="#d0dcd7"/>
+<text x="30" y="200" fill="#123044" font-size="16" font-weight="400" text-anchor="start">Scratch PPO</text>
+<rect x="242.00" y="185" width="221.00" height="17" fill="#dfece6"/>
+<rect x="242.00" y="185" width="0.00" height="17" fill="#007965"/>
+<text x="532" y="200" fill="#123044" font-size="16" font-weight="600" text-anchor="end">0.0%</text>
+<rect x="579.00" y="185" width="0.00" height="17" fill="#8da9bd"/>
+<rect x="579.00" y="185" width="260.00" height="17" fill="#bc5821"/>
+<text x="915" y="200" fill="#123044" font-size="16" font-weight="600" text-anchor="end">13.89 s</text>
+<text x="993" y="200" fill="#123044" font-size="16" font-weight="600" text-anchor="middle">4</text>
+<text x="30" y="242" fill="#123044" font-size="16" font-weight="400" text-anchor="start">Scratch effect PPO</text>
+<rect x="242.00" y="227" width="221.00" height="17" fill="#dfece6"/>
+<rect x="242.00" y="227" width="0.00" height="17" fill="#007965"/>
+<text x="532" y="242" fill="#123044" font-size="16" font-weight="600" text-anchor="end">0.0%</text>
+<rect x="579.00" y="227" width="0.00" height="17" fill="#8da9bd"/>
+<rect x="579.00" y="227" width="252.03" height="17" fill="#bc5821"/>
+<text x="915" y="242" fill="#123044" font-size="16" font-weight="600" text-anchor="end">13.46 s</text>
+<text x="993" y="242" fill="#123044" font-size="16" font-weight="600" text-anchor="middle">5</text>
+<rect x="30.00" y="255" width="984.00" height="1" fill="#d0dcd7"/>
+<text x="30" y="284" fill="#123044" font-size="16" font-weight="400" text-anchor="start">Home PPO</text>
+<rect x="242.00" y="269" width="221.00" height="17" fill="#dfece6"/>
+<rect x="242.00" y="269" width="136.97" height="17" fill="#007965"/>
+<text x="532" y="284" fill="#123044" font-size="16" font-weight="600" text-anchor="end">62.0%</text>
+<rect x="579.00" y="269" width="42.63" height="17" fill="#8da9bd"/>
+<rect x="621.63" y="269" width="119.68" height="17" fill="#bc5821"/>
+<text x="915" y="284" fill="#123044" font-size="16" font-weight="600" text-anchor="end">8.67 s</text>
+<text x="993" y="284" fill="#123044" font-size="16" font-weight="600" text-anchor="middle">6</text>
+<text x="30" y="326" fill="#123044" font-size="16" font-weight="400" text-anchor="start">Home effect PPO</text>
+<rect x="242.00" y="311" width="221.00" height="17" fill="#dfece6"/>
+<rect x="242.00" y="311" width="115.10" height="17" fill="#007965"/>
+<text x="532" y="326" fill="#123044" font-size="16" font-weight="600" text-anchor="end">52.1%</text>
+<rect x="579.00" y="311" width="55.49" height="17" fill="#8da9bd"/>
+<rect x="634.49" y="311" width="137.99" height="17" fill="#bc5821"/>
+<text x="915" y="326" fill="#123044" font-size="16" font-weight="600" text-anchor="end">10.33 s</text>
+<text x="993" y="326" fill="#123044" font-size="16" font-weight="600" text-anchor="middle">6</text>
+<text x="30" y="368" fill="#123044" font-size="16" font-weight="400" text-anchor="start">Home PPO → effect</text>
+<rect x="242.00" y="353" width="221.00" height="17" fill="#dfece6"/>
+<rect x="242.00" y="353" width="136.97" height="17" fill="#007965"/>
+<text x="532" y="368" fill="#123044" font-size="16" font-weight="600" text-anchor="end">62.0%</text>
+<rect x="579.00" y="353" width="42.63" height="17" fill="#8da9bd"/>
+<rect x="621.63" y="353" width="78.65" height="17" fill="#bc5821"/>
+<text x="915" y="368" fill="#123044" font-size="16" font-weight="600" text-anchor="end">6.48 s</text>
+<text x="993" y="368" fill="#123044" font-size="16" font-weight="600" text-anchor="middle">6</text>
+<text x="30" y="410" fill="#123044" font-size="16" font-weight="400" text-anchor="start">Home effect → PPO</text>
+<rect x="242.00" y="395" width="221.00" height="17" fill="#dfece6"/>
+<rect x="242.00" y="395" width="115.10" height="17" fill="#007965"/>
+<text x="532" y="410" fill="#123044" font-size="16" font-weight="600" text-anchor="end">52.1%</text>
+<rect x="579.00" y="395" width="55.49" height="17" fill="#8da9bd"/>
+<rect x="634.49" y="395" width="104.66" height="17" fill="#bc5821"/>
+<text x="915" y="410" fill="#123044" font-size="16" font-weight="600" text-anchor="end">8.55 s</text>
+<text x="993" y="410" fill="#123044" font-size="16" font-weight="600" text-anchor="middle">6</text>
+<rect x="30.00" y="423" width="984.00" height="1" fill="#d0dcd7"/>
+<text x="30" y="452" fill="#123044" font-size="16" font-weight="400" text-anchor="start">Sequence PPO</text>
+<rect x="242.00" y="437" width="221.00" height="17" fill="#dfece6"/>
+<rect x="242.00" y="437" width="197.98" height="17" fill="#007965"/>
+<text x="532" y="452" fill="#123044" font-size="16" font-weight="600" text-anchor="end">89.6%</text>
+<rect x="579.00" y="437" width="137.19" height="17" fill="#8da9bd"/>
+<rect x="716.19" y="437" width="32.34" height="17" fill="#bc5821"/>
+<text x="915" y="452" fill="#123044" font-size="16" font-weight="600" text-anchor="end">9.05 s</text>
+<text x="993" y="452" fill="#123044" font-size="16" font-weight="600" text-anchor="middle">6</text>
+<text x="30" y="494" fill="#123044" font-size="16" font-weight="400" text-anchor="start">Sequence effect</text>
+<rect x="242.00" y="479" width="221.00" height="17" fill="#dfece6"/>
+<rect x="242.00" y="479" width="177.26" height="17" fill="#007965"/>
+<text x="532" y="494" fill="#123044" font-size="16" font-weight="600" text-anchor="end">80.2%</text>
+<rect x="579.00" y="479" width="152.13" height="17" fill="#8da9bd"/>
+<rect x="731.13" y="479" width="77.63" height="17" fill="#bc5821"/>
+<text x="915" y="494" fill="#123044" font-size="16" font-weight="600" text-anchor="end">12.27 s</text>
+<text x="993" y="494" fill="#123044" font-size="16" font-weight="600" text-anchor="middle">6</text>
+<text x="30" y="536" fill="#123044" font-size="16" font-weight="400" text-anchor="start">Sequence + sleep</text>
+<rect x="242.00" y="521" width="221.00" height="17" fill="#dfece6"/>
+<rect x="242.00" y="521" width="170.35" height="17" fill="#007965"/>
+<text x="532" y="536" fill="#123044" font-size="16" font-weight="600" text-anchor="end">77.1%</text>
+<rect x="579.00" y="521" width="141.81" height="17" fill="#8da9bd"/>
+<rect x="720.81" y="521" width="79.34" height="17" fill="#bc5821"/>
+<text x="915" y="536" fill="#123044" font-size="16" font-weight="600" text-anchor="end">11.81 s</text>
+<text x="993" y="536" fill="#123044" font-size="16" font-weight="600" text-anchor="middle">6</text>
+<text x="30" y="578" fill="#123044" font-size="16" font-weight="400" text-anchor="start">Seq. effect + sleep</text>
+<rect x="242.00" y="563" width="221.00" height="17" fill="#dfece6"/>
+<rect x="242.00" y="563" width="157.69" height="17" fill="#007965"/>
+<text x="532" y="578" fill="#123044" font-size="16" font-weight="600" text-anchor="end">71.4%</text>
+<rect x="579.00" y="563" width="156.60" height="17" fill="#8da9bd"/>
+<rect x="735.60" y="563" width="91.98" height="17" fill="#bc5821"/>
+<text x="915" y="578" fill="#123044" font-size="16" font-weight="600" text-anchor="end">13.28 s</text>
+<text x="993" y="578" fill="#123044" font-size="16" font-weight="600" text-anchor="middle">6</text>
+<rect x="30.00" y="591" width="984.00" height="1" fill="#d0dcd7"/>
+<text x="30" y="620" fill="#123044" font-size="16" font-weight="400" text-anchor="start">Mixed PPO</text>
+<rect x="242.00" y="605" width="221.00" height="17" fill="#dfece6"/>
+<rect x="242.00" y="605" width="173.81" height="17" fill="#007965"/>
+<text x="532" y="620" fill="#123044" font-size="16" font-weight="600" text-anchor="end">78.6%</text>
+<rect x="579.00" y="605" width="137.85" height="17" fill="#8da9bd"/>
+<rect x="716.85" y="605" width="52.85" height="17" fill="#bc5821"/>
+<text x="915" y="620" fill="#123044" font-size="16" font-weight="600" text-anchor="end">10.19 s</text>
+<text x="993" y="620" fill="#123044" font-size="16" font-weight="600" text-anchor="middle">6</text>
+<text x="30" y="664" fill="#506978" font-size="15" font-weight="400" text-anchor="start">Clock stops at the first validation pass or 96 updates. Compare pass counts alongside times.</text>
+<text x="30" y="688" fill="#506978" font-size="15" font-weight="400" text-anchor="start">Earlier time includes the control lessons. Setup, curriculum design and evaluation are separate.</text>
+</g></svg>
