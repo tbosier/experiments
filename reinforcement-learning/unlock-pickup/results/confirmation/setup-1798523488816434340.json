@@ -1,0 +1,27 @@
+{
+  "compile_s": 2.3503080800001044,
+  "warm_training_s": 0.5322223410184961,
+  "warm_eval_s": 0.05352550800307654,
+  "warm_actions": 786432,
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "jax": "0.11.2",
+  "params": 44695,
+  "maps": "0dd51c47f28291136fed385595e2c338a3855ef86d8d608bb86cb87fcc2214c4",
+  "columns": [
+    "success",
+    "length",
+    "key",
+    "open",
+    "free",
+    "doorway",
+    "far_room",
+    "empty_drops",
+    "early_drops",
+    "blocked_pickups",
+    "return"
+  ],
+  "block": 32,
+  "actions_per_update": 8192,
+  "updates": 512,
+  "preparation": 128
+}

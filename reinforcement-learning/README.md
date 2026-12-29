@@ -1,6 +1,8 @@
 # What can a reinforcement learning agent reuse?
 
-These ten studies follow one question from a shuffled maze to a pilot that learns two jobs. Pick any study. Each starts from saved inputs, so you can skip straight to the question you care about.
+These studies follow one question from a shuffled maze to a pilot that learns two jobs. Pick any study. Each starts from saved inputs, so you can skip straight to the question you care about.
+
+**[UnlockPickup](unlock-pickup/)** asks whether the agent can combine lessons that it practiced separately. Giving it a chance to free an occupied pocket helped it learn a locked-room task sooner. [Open the replay viewer locally](unlock-pickup/explorer.html) to inspect individual decisions.
 
 Start with **[Artificial Childhood](childhood/)** for ten new towns, a shorter curriculum and [how much sleep helps](childhood/PRACTICE.md). See [whether task ten is cheaper than task two](lifetime/), [how long scratch, transfer and sleep took](timing/) and [what happened when we froze two specialists](connections/).
 
@@ -40,6 +42,8 @@ It should say go for the first and change its decision to pause at site 533. Ope
 ## Reproduce a result
 
 Run these commands from this folder with the environment active. Each writes to a new directory in `runs/`. Supply `--out path` to choose a fresh folder. Published data stays in place.
+
+The [UnlockPickup training instructions](unlock-pickup/REPRODUCE.md) use a separate JAX and CUDA environment. Its tables and viewer rebuild with the shared `reports` command. The `all` training command covers the PyTorch studies.
 
 | Command | What runs |
 |---|---|

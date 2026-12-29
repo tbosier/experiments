@@ -1,0 +1,32 @@
+{
+  "compile_s": 21.815586799988523,
+  "warm_s": 0.07056846001069061,
+  "notes": 256,
+  "book_bytes": 15872,
+  "rows": [
+    {
+      "step": 64,
+      "seconds": 0.06614400999387726,
+      "eval_s": 0.04957991201081313,
+      "state": "state-064.msgpack",
+      "sha": "034d982d005e1cbf28f1dc9f55ee8975a35494f1001c8becda948700373eaa1d",
+      "net_sha": "a3879b5aa97b309a6fc4667f35401affcc4e40c1190126df5f8746cc188d9439"
+    },
+    {
+      "step": 256,
+      "seconds": 0.262362289999146,
+      "eval_s": 0.048935906001133844,
+      "state": "state-256.msgpack",
+      "sha": "b4303782d756f059a8dcf5c03dc39dc9b527bbe137dd70d9feacb6b66a71ce6d",
+      "net_sha": "4da52804ef8c691f7e211146106730332a95af264aa6f26fee737b8ec0590049"
+    },
+    {
+      "step": 512,
+      "seconds": 0.5246280170395039,
+      "eval_s": 0.048862226016353816,
+      "state": "state-512.msgpack",
+      "sha": "12cfe22b29072c169caf0a8754f47ba7e17e067e922d2a3d6a14cfc2fa7c1be4",
+      "net_sha": "60626aa3f807941be8b331ec026824a40cb2290ea80b973ef98b2b2c3f8aa579"
+    }
+  ]
+}

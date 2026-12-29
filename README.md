@@ -14,6 +14,8 @@ Did that practice help the model [learn *War and Peace*](llm-compression/book/)?
 
 Why should an agent start over every time the world changes?
 
+In **[UnlockPickup](reinforcement-learning/unlock-pickup/)** an agent must unlock a door, let go of the key and pick up an object. Practicing with an occupied pocket saved 26% of training actions compared with practicing only empty-handed pickup and unlocking. In 12 new runs, nine prepared agents passed. None of the agents trained from scratch passed within the same budget. [Watch the same agent with and without short-term memory](https://github.com/tbosier/experiments/releases/download/rl-unlock-v1/explorer.html).
+
 In **[Artificial Childhood](reinforcement-learning/childhood/)**, a short curriculum and offline rehearsal took 15,050 actions across ten towns that arrived one at a time. Starting a new agent in each town took 106,396. The final shared policy succeeded on 98.26% of test trips. [The sleep experiment](reinforcement-learning/childhood/PRACTICE.md) measures how much practice survived after each night.
 
 What if all ten towns are available from the beginning? [One 30 KB model trained on all ten together](reinforcement-learning/childhood/mixed/) reached 98.55% success in 0.344 seconds. A 302 KB version reached the initial target about twice as fast.

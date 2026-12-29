@@ -1,0 +1,27 @@
+{
+  "sha256": "0dd51c47f28291136fed385595e2c338a3855ef86d8d608bb86cb87fcc2214c4",
+  "seconds": 6.318473173014354,
+  "train": [
+    44,
+    8192,
+    8192,
+    8192,
+    32768
+  ],
+  "test": [
+    16,
+    512,
+    512,
+    512,
+    512
+  ],
+  "validation": 128,
+  "order": [
+    "navigate",
+    "unlock",
+    "collect",
+    "exchange",
+    "target"
+  ],
+  "device": "cuda:0"
+}

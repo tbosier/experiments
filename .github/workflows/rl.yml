@@ -49,6 +49,10 @@ jobs:
           for file in REPORT.md scores.csv differences.csv contents.csv checkpoints.csv comparison.svg explorer.html; do
             diff -u "lander/selection/$file" "runs/reports/lander/selection/$file"
           done
+          python unlock-pickup/archive.py
+          for file in REPORT.md trials.csv curve.csv sleep.csv history.csv differences.csv learning.svg explorer.html; do
+            diff -u "unlock-pickup/$file" "runs/reports/unlock-pickup/$file"
+          done
       - name: Check language-model compression and rebuild WikiText and novel reports
         working-directory: llm-compression
         run: |

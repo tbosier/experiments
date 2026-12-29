@@ -1,0 +1,37 @@
+{
+  "environment": "xminigrid",
+  "commit": "0d306d1414dcb6e451358d94e7d9a91879462ee1",
+  "pilot": 1009,
+  "paired_seeds": [
+    301,
+    302,
+    303,
+    304,
+    305,
+    306
+  ],
+  "steps": 512,
+  "prepare": 128,
+  "lanes": 128,
+  "horizon": 64,
+  "checkpoint_stride": 32,
+  "pass_rate": 0.8,
+  "consecutive": 2,
+  "score": "stochastic",
+  "validation_n": 128,
+  "test_n": 512,
+  "eval_random_keys": {
+    "val": 325066,
+    "test": 720053,
+    "lessons": 720054
+  },
+  "primary": "Full minus empty in validation success averaged over the 384 updates of target practice by trapezoidal integration, including the pre-switch point",
+  "cost": "First two consecutive 80% validation checks, counted at the confirming check. Report misses, including all seeds with a 512 update cap for total-cost summaries.",
+  "secondary": [
+    "full vs scratch",
+    "full vs joint",
+    "reset vs full"
+  ],
+  "interval": "10000 paired seed bootstrap, percentile 95%, key 7297",
+  "offline": "Same train-only recurrent inputs and expert scores for an experienced Full student and a new one, plus unchanged Full. Score frozen checkpoints. No teacher interaction during fitting."
+}

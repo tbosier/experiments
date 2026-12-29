@@ -1,0 +1,183 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 576" role="img" aria-labelledby="title desc">
+<title id="title">Success on the locked room as practice accumulates</title>
+<desc id="desc">Two comparisons at equal total training cost, with a marker at the switch from lessons to the target. Scores are seed means at 32-update intervals.</desc>
+<rect width="980" height="576" rx="16" fill="#f6f8fb"/><g font-family="system-ui,sans-serif">
+<text x="32" y="44" font-size="27" font-weight="720" fill="#152c43" text-anchor="start">Does practicing with full hands help?</text>
+<text x="32" y="73" font-size="17" font-weight="500" fill="#50647b" text-anchor="start">Success on 128 validation layouts. All groups have the same total action budget.</text>
+<path d="M34 109 L62 109" stroke="#007569" stroke-width="4"  />
+<text x="71" y="114" font-size="16" font-weight="650" fill="#007569" text-anchor="start">Full hand</text>
+<path d="M222 109 L250 109" stroke="#b7551e" stroke-width="4"  />
+<text x="259" y="114" font-size="16" font-weight="650" fill="#b7551e" text-anchor="start">Empty hand</text>
+<path d="M434 109 L462 109" stroke="#41577c" stroke-width="4"  />
+<text x="471" y="114" font-size="16" font-weight="650" fill="#41577c" text-anchor="start">Scratch</text>
+<path d="M614 109 L642 109" stroke="#9763ab" stroke-width="4" stroke-dasharray="5,4" />
+<text x="651" y="114" font-size="16" font-weight="650" fill="#9763ab" text-anchor="start">Restart scratch</text>
+<text x="76" y="158" font-size="19" font-weight="650" fill="#152c43" text-anchor="start">Initial study · 6 seeds</text>
+<rect x="76" y="198" width="96" height="260" fill="#dfeae9"/>
+<text x="124" y="186" font-size="14" font-weight="560" fill="#50647b" text-anchor="middle">Lessons</text>
+<text x="320" y="186" font-size="14" font-weight="560" fill="#50647b" text-anchor="middle">Final game</text>
+<path d="M76 458 L460 458" stroke="#cdd7e2" stroke-width="1"  />
+<text x="66" y="463" font-size="14" font-weight="460" fill="#50647b" text-anchor="end">0%</text>
+<text x="76" y="482" font-size="14" font-weight="460" fill="#50647b" text-anchor="middle">0</text>
+<path d="M76 393 L460 393" stroke="#cdd7e2" stroke-width="1"  />
+<text x="66" y="398" font-size="14" font-weight="460" fill="#50647b" text-anchor="end">25%</text>
+<text x="172" y="482" font-size="14" font-weight="460" fill="#50647b" text-anchor="middle">128</text>
+<path d="M76 328 L460 328" stroke="#cdd7e2" stroke-width="1"  />
+<text x="66" y="333" font-size="14" font-weight="460" fill="#50647b" text-anchor="end">50%</text>
+<text x="268" y="482" font-size="14" font-weight="460" fill="#50647b" text-anchor="middle">256</text>
+<path d="M76 263 L460 263" stroke="#cdd7e2" stroke-width="1"  />
+<text x="66" y="268" font-size="14" font-weight="460" fill="#50647b" text-anchor="end">75%</text>
+<text x="364" y="482" font-size="14" font-weight="460" fill="#50647b" text-anchor="middle">384</text>
+<path d="M76 198 L460 198" stroke="#cdd7e2" stroke-width="1"  />
+<text x="66" y="203" font-size="14" font-weight="460" fill="#50647b" text-anchor="end">100%</text>
+<text x="460" y="482" font-size="14" font-weight="460" fill="#50647b" text-anchor="middle">512</text>
+<path d="M172 198 L172 458" stroke="#88a2ab" stroke-width="1.5" stroke-dasharray="5,4" />
+<polyline points="76.0,457.3 100.0,456.3 124.0,455.6 148.0,456.6 172.0,457.7 196.0,456.0 220.0,456.0 244.0,455.6 268.0,455.3 292.0,457.3 316.0,457.0 340.0,455.0 364.0,455.6 388.0,458.0 412.0,458.0 436.0,457.3 460.0,458.0" stroke="#41577c" stroke-width="3.2" stroke-linejoin="round" fill="none" />
+<circle cx="76.0" cy="457.3" r="2.6" fill="#41577c"/>
+<circle cx="100.0" cy="456.3" r="2.6" fill="#41577c"/>
+<circle cx="124.0" cy="455.6" r="2.6" fill="#41577c"/>
+<circle cx="148.0" cy="456.6" r="2.6" fill="#41577c"/>
+<circle cx="172.0" cy="457.7" r="2.6" fill="#41577c"/>
+<circle cx="196.0" cy="456.0" r="2.6" fill="#41577c"/>
+<circle cx="220.0" cy="456.0" r="2.6" fill="#41577c"/>
+<circle cx="244.0" cy="455.6" r="2.6" fill="#41577c"/>
+<circle cx="268.0" cy="455.3" r="2.6" fill="#41577c"/>
+<circle cx="292.0" cy="457.3" r="2.6" fill="#41577c"/>
+<circle cx="316.0" cy="457.0" r="2.6" fill="#41577c"/>
+<circle cx="340.0" cy="455.0" r="2.6" fill="#41577c"/>
+<circle cx="364.0" cy="455.6" r="2.6" fill="#41577c"/>
+<circle cx="388.0" cy="458.0" r="2.6" fill="#41577c"/>
+<circle cx="412.0" cy="458.0" r="2.6" fill="#41577c"/>
+<circle cx="436.0" cy="457.3" r="2.6" fill="#41577c"/>
+<circle cx="460.0" cy="458.0" r="2.6" fill="#41577c"/>
+<polyline points="76.0,457.3 100.0,453.9 124.0,458.0 148.0,458.0 172.0,458.0 196.0,456.6 220.0,439.0 244.0,408.2 268.0,392.7 292.0,335.8 316.0,300.2 340.0,279.9 364.0,272.8 388.0,252.8 412.0,245.7 436.0,243.7 460.0,241.3" stroke="#b7551e" stroke-width="3.2" stroke-linejoin="round" fill="none" />
+<circle cx="76.0" cy="457.3" r="2.6" fill="#b7551e"/>
+<circle cx="100.0" cy="453.9" r="2.6" fill="#b7551e"/>
+<circle cx="124.0" cy="458.0" r="2.6" fill="#b7551e"/>
+<circle cx="148.0" cy="458.0" r="2.6" fill="#b7551e"/>
+<circle cx="172.0" cy="458.0" r="2.6" fill="#b7551e"/>
+<circle cx="196.0" cy="456.6" r="2.6" fill="#b7551e"/>
+<circle cx="220.0" cy="439.0" r="2.6" fill="#b7551e"/>
+<circle cx="244.0" cy="408.2" r="2.6" fill="#b7551e"/>
+<circle cx="268.0" cy="392.7" r="2.6" fill="#b7551e"/>
+<circle cx="292.0" cy="335.8" r="2.6" fill="#b7551e"/>
+<circle cx="316.0" cy="300.2" r="2.6" fill="#b7551e"/>
+<circle cx="340.0" cy="279.9" r="2.6" fill="#b7551e"/>
+<circle cx="364.0" cy="272.8" r="2.6" fill="#b7551e"/>
+<circle cx="388.0" cy="252.8" r="2.6" fill="#b7551e"/>
+<circle cx="412.0" cy="245.7" r="2.6" fill="#b7551e"/>
+<circle cx="436.0" cy="243.7" r="2.6" fill="#b7551e"/>
+<circle cx="460.0" cy="241.3" r="2.6" fill="#b7551e"/>
+<polyline points="76.0,457.3 100.0,413.7 124.0,368.3 148.0,396.7 172.0,405.9 196.0,275.5 220.0,246.4 244.0,241.7 268.0,241.3 292.0,241.3 316.0,241.3 340.0,241.3 364.0,241.3 388.0,241.3 412.0,241.3 436.0,241.3 460.0,241.3" stroke="#007569" stroke-width="3.2" stroke-linejoin="round" fill="none" />
+<circle cx="76.0" cy="457.3" r="2.6" fill="#007569"/>
+<circle cx="100.0" cy="413.7" r="2.6" fill="#007569"/>
+<circle cx="124.0" cy="368.3" r="2.6" fill="#007569"/>
+<circle cx="148.0" cy="396.7" r="2.6" fill="#007569"/>
+<circle cx="172.0" cy="405.9" r="2.6" fill="#007569"/>
+<circle cx="196.0" cy="275.5" r="2.6" fill="#007569"/>
+<circle cx="220.0" cy="246.4" r="2.6" fill="#007569"/>
+<circle cx="244.0" cy="241.7" r="2.6" fill="#007569"/>
+<circle cx="268.0" cy="241.3" r="2.6" fill="#007569"/>
+<circle cx="292.0" cy="241.3" r="2.6" fill="#007569"/>
+<circle cx="316.0" cy="241.3" r="2.6" fill="#007569"/>
+<circle cx="340.0" cy="241.3" r="2.6" fill="#007569"/>
+<circle cx="364.0" cy="241.3" r="2.6" fill="#007569"/>
+<circle cx="388.0" cy="241.3" r="2.6" fill="#007569"/>
+<circle cx="412.0" cy="241.3" r="2.6" fill="#007569"/>
+<circle cx="436.0" cy="241.3" r="2.6" fill="#007569"/>
+<circle cx="460.0" cy="241.3" r="2.6" fill="#007569"/>
+<text x="551" y="158" font-size="19" font-weight="650" fill="#152c43" text-anchor="start">Fresh maps · 12 new seeds</text>
+<rect x="551" y="198" width="96" height="260" fill="#dfeae9"/>
+<text x="599" y="186" font-size="14" font-weight="560" fill="#50647b" text-anchor="middle">Lessons</text>
+<text x="795" y="186" font-size="14" font-weight="560" fill="#50647b" text-anchor="middle">Final game</text>
+<path d="M551 458 L935 458" stroke="#cdd7e2" stroke-width="1"  />
+<text x="541" y="463" font-size="14" font-weight="460" fill="#50647b" text-anchor="end">0%</text>
+<text x="551" y="482" font-size="14" font-weight="460" fill="#50647b" text-anchor="middle">0</text>
+<path d="M551 393 L935 393" stroke="#cdd7e2" stroke-width="1"  />
+<text x="541" y="398" font-size="14" font-weight="460" fill="#50647b" text-anchor="end">25%</text>
+<text x="647" y="482" font-size="14" font-weight="460" fill="#50647b" text-anchor="middle">128</text>
+<path d="M551 328 L935 328" stroke="#cdd7e2" stroke-width="1"  />
+<text x="541" y="333" font-size="14" font-weight="460" fill="#50647b" text-anchor="end">50%</text>
+<text x="743" y="482" font-size="14" font-weight="460" fill="#50647b" text-anchor="middle">256</text>
+<path d="M551 263 L935 263" stroke="#cdd7e2" stroke-width="1"  />
+<text x="541" y="268" font-size="14" font-weight="460" fill="#50647b" text-anchor="end">75%</text>
+<text x="839" y="482" font-size="14" font-weight="460" fill="#50647b" text-anchor="middle">384</text>
+<path d="M551 198 L935 198" stroke="#cdd7e2" stroke-width="1"  />
+<text x="541" y="203" font-size="14" font-weight="460" fill="#50647b" text-anchor="end">100%</text>
+<text x="935" y="482" font-size="14" font-weight="460" fill="#50647b" text-anchor="middle">512</text>
+<path d="M647 198 L647 458" stroke="#88a2ab" stroke-width="1.5" stroke-dasharray="5,4" />
+<polyline points="551.0,455.8 575.0,456.5 599.0,454.4 623.0,457.5 647.0,454.4 671.0,453.4 695.0,457.0 719.0,457.0 743.0,456.6 767.0,457.0 791.0,457.8 815.0,456.6 839.0,457.3 863.0,457.5 887.0,458.0 911.0,458.0 935.0,458.0" stroke="#41577c" stroke-width="3.2" stroke-linejoin="round" fill="none" />
+<circle cx="551.0" cy="455.8" r="2.6" fill="#41577c"/>
+<circle cx="575.0" cy="456.5" r="2.6" fill="#41577c"/>
+<circle cx="599.0" cy="454.4" r="2.6" fill="#41577c"/>
+<circle cx="623.0" cy="457.5" r="2.6" fill="#41577c"/>
+<circle cx="647.0" cy="454.4" r="2.6" fill="#41577c"/>
+<circle cx="671.0" cy="453.4" r="2.6" fill="#41577c"/>
+<circle cx="695.0" cy="457.0" r="2.6" fill="#41577c"/>
+<circle cx="719.0" cy="457.0" r="2.6" fill="#41577c"/>
+<circle cx="743.0" cy="456.6" r="2.6" fill="#41577c"/>
+<circle cx="767.0" cy="457.0" r="2.6" fill="#41577c"/>
+<circle cx="791.0" cy="457.8" r="2.6" fill="#41577c"/>
+<circle cx="815.0" cy="456.6" r="2.6" fill="#41577c"/>
+<circle cx="839.0" cy="457.3" r="2.6" fill="#41577c"/>
+<circle cx="863.0" cy="457.5" r="2.6" fill="#41577c"/>
+<circle cx="887.0" cy="458.0" r="2.6" fill="#41577c"/>
+<circle cx="911.0" cy="458.0" r="2.6" fill="#41577c"/>
+<circle cx="935.0" cy="458.0" r="2.6" fill="#41577c"/>
+<polyline points="551.0,455.8 575.0,455.0 599.0,456.1 623.0,455.1 647.0,454.4 671.0,456.3 695.0,456.3 719.0,457.2 743.0,457.7 767.0,457.0 791.0,457.2 815.0,456.8 839.0,456.6 863.0,456.6 887.0,455.1 911.0,454.6 935.0,456.6" stroke="#9763ab" stroke-width="3.2" stroke-linejoin="round" fill="none" stroke-dasharray="5,5"/>
+<circle cx="551.0" cy="455.8" r="2.6" fill="#9763ab"/>
+<circle cx="575.0" cy="455.0" r="2.6" fill="#9763ab"/>
+<circle cx="599.0" cy="456.1" r="2.6" fill="#9763ab"/>
+<circle cx="623.0" cy="455.1" r="2.6" fill="#9763ab"/>
+<circle cx="647.0" cy="454.4" r="2.6" fill="#9763ab"/>
+<circle cx="671.0" cy="456.3" r="2.6" fill="#9763ab"/>
+<circle cx="695.0" cy="456.3" r="2.6" fill="#9763ab"/>
+<circle cx="719.0" cy="457.2" r="2.6" fill="#9763ab"/>
+<circle cx="743.0" cy="457.7" r="2.6" fill="#9763ab"/>
+<circle cx="767.0" cy="457.0" r="2.6" fill="#9763ab"/>
+<circle cx="791.0" cy="457.2" r="2.6" fill="#9763ab"/>
+<circle cx="815.0" cy="456.8" r="2.6" fill="#9763ab"/>
+<circle cx="839.0" cy="456.6" r="2.6" fill="#9763ab"/>
+<circle cx="863.0" cy="456.6" r="2.6" fill="#9763ab"/>
+<circle cx="887.0" cy="455.1" r="2.6" fill="#9763ab"/>
+<circle cx="911.0" cy="454.6" r="2.6" fill="#9763ab"/>
+<circle cx="935.0" cy="456.6" r="2.6" fill="#9763ab"/>
+<polyline points="551.0,455.8 575.0,456.0 599.0,457.7 623.0,458.0 647.0,458.0 671.0,456.3 695.0,429.7 719.0,410.9 743.0,383.2 767.0,368.8 791.0,356.8 815.0,343.1 839.0,321.7 863.0,312.9 887.0,307.0 911.0,306.7 935.0,306.2" stroke="#b7551e" stroke-width="3.2" stroke-linejoin="round" fill="none" />
+<circle cx="551.0" cy="455.8" r="2.6" fill="#b7551e"/>
+<circle cx="575.0" cy="456.0" r="2.6" fill="#b7551e"/>
+<circle cx="599.0" cy="457.7" r="2.6" fill="#b7551e"/>
+<circle cx="623.0" cy="458.0" r="2.6" fill="#b7551e"/>
+<circle cx="647.0" cy="458.0" r="2.6" fill="#b7551e"/>
+<circle cx="671.0" cy="456.3" r="2.6" fill="#b7551e"/>
+<circle cx="695.0" cy="429.7" r="2.6" fill="#b7551e"/>
+<circle cx="719.0" cy="410.9" r="2.6" fill="#b7551e"/>
+<circle cx="743.0" cy="383.2" r="2.6" fill="#b7551e"/>
+<circle cx="767.0" cy="368.8" r="2.6" fill="#b7551e"/>
+<circle cx="791.0" cy="356.8" r="2.6" fill="#b7551e"/>
+<circle cx="815.0" cy="343.1" r="2.6" fill="#b7551e"/>
+<circle cx="839.0" cy="321.7" r="2.6" fill="#b7551e"/>
+<circle cx="863.0" cy="312.9" r="2.6" fill="#b7551e"/>
+<circle cx="887.0" cy="307.0" r="2.6" fill="#b7551e"/>
+<circle cx="911.0" cy="306.7" r="2.6" fill="#b7551e"/>
+<circle cx="935.0" cy="306.2" r="2.6" fill="#b7551e"/>
+<polyline points="551.0,455.8 575.0,420.4 599.0,400.1 623.0,417.2 647.0,430.9 671.0,335.6 695.0,295.0 719.0,288.6 743.0,279.8 767.0,278.1 791.0,272.8 815.0,264.0 839.0,261.5 863.0,262.5 887.0,262.0 911.0,263.0 935.0,263.0" stroke="#007569" stroke-width="3.2" stroke-linejoin="round" fill="none" />
+<circle cx="551.0" cy="455.8" r="2.6" fill="#007569"/>
+<circle cx="575.0" cy="420.4" r="2.6" fill="#007569"/>
+<circle cx="599.0" cy="400.1" r="2.6" fill="#007569"/>
+<circle cx="623.0" cy="417.2" r="2.6" fill="#007569"/>
+<circle cx="647.0" cy="430.9" r="2.6" fill="#007569"/>
+<circle cx="671.0" cy="335.6" r="2.6" fill="#007569"/>
+<circle cx="695.0" cy="295.0" r="2.6" fill="#007569"/>
+<circle cx="719.0" cy="288.6" r="2.6" fill="#007569"/>
+<circle cx="743.0" cy="279.8" r="2.6" fill="#007569"/>
+<circle cx="767.0" cy="278.1" r="2.6" fill="#007569"/>
+<circle cx="791.0" cy="272.8" r="2.6" fill="#007569"/>
+<circle cx="815.0" cy="264.0" r="2.6" fill="#007569"/>
+<circle cx="839.0" cy="261.5" r="2.6" fill="#007569"/>
+<circle cx="863.0" cy="262.5" r="2.6" fill="#007569"/>
+<circle cx="887.0" cy="262.0" r="2.6" fill="#007569"/>
+<circle cx="911.0" cy="263.0" r="2.6" fill="#007569"/>
+<circle cx="935.0" cy="263.0" r="2.6" fill="#007569"/>
+<text x="490" y="518" font-size="16" font-weight="600" fill="#152c43" text-anchor="middle">Total PPO updates including lessons · 8,192 actions per update</text>
+<text x="490" y="550" font-size="15" font-weight="470" fill="#50647b" text-anchor="middle">Shading marks preparation for the two hand conditions. Both scratch groups play the final game throughout.</text>
+</g></svg>

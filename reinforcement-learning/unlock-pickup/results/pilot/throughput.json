@@ -1,0 +1,8 @@
+{
+  "group_size": 3,
+  "updates_per_timed_block": 32,
+  "initialization_seconds": 3.10932381398743,
+  "cold_train_compile_seconds": 34.88186559799942,
+  "training_seconds": [0.528789064992452, 0.5098193529993296],
+  "purpose": "Throughput benchmark only. No weights reused."
+}

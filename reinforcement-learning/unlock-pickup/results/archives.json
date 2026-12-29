@@ -1,0 +1,17 @@
+{
+  "unlock-policies.zip": {
+    "sha256": "5ae61388f6354c6507cec56b08d752ed4136a2fc02fc3ceac508edfd3f7e3243",
+    "bytes": 65022950,
+    "count": 121
+  },
+  "unlock-study.zip": {
+    "sha256": "96cbc345677bcb317ec394f886ec52b267fcfc866dc6839c7221f2af263f7cd4",
+    "bytes": 495598985,
+    "count": 283
+  },
+  "unlock-confirmation.zip": {
+    "sha256": "0cc6ed0d7fc7a5242f3bb0ccf070210962fcb9367d6bb931324b3ddc614c04ce",
+    "bytes": 481928670,
+    "count": 272
+  }
+}

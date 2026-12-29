@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One pocket · UnlockPickup replays</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#f1f4f6;color:#132d42;font:16px/1.5 system-ui,sans-serif}
+main{width:min(1100px,100%);margin:auto;padding:38px 26px 48px}
+small,label{font-size:14px;color:#4e6374}
+.tag{font:700 12px/1.5 ui-monospace,monospace;letter-spacing:.14em;color:#007569;text-transform:uppercase}
+h1{font-size:clamp(30px,4.4vw,46px);line-height:1.1;letter-spacing:-.04em;margin:.22em 0}
+h2{font-size:21px;margin:0;letter-spacing:-.02em}
+p{max-width:87ch;color:#445d70;margin:.6em 0 1em}
+nav,.row,.actions,.controls,.info{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+nav{margin:24px 0 16px}
+nav label{flex:1 1 125px;font-weight:600}
+nav label:last-child{flex-basis:265px}
+select,button{font:inherit;background:white;border:1px solid #b8c8d3;border-radius:8px;padding:9px 12px;color:#112d41;cursor:pointer}
+select{display:block;font-size:16px;width:100%;margin-top:5px}
+:focus-visible{outline:3px solid #de8841;outline-offset:2px}
+button:hover{border-color:#007569}
+section{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+article,footer{background:white;border:1px solid #d6e0e6;border-radius:14px;padding:20px}
+.row{justify-content:space-between}
+.status{font-weight:700;font-size:14px;border-radius:24px;background:#e9f0f6;color:#325777;padding:4px 11px}
+.win{background:#d8f2e8;color:#006355}.fail{background:#ffeddf;color:#904319}
+.board{margin:17px 0;width:100%;display:block}
+.info{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.info b{display:block;font-size:18px;line-height:1.35}
+.event{margin:15px 0 0;padding-top:13px;border-top:1px solid #dce4e7;color:#38546b;min-height:3.9em;font-size:15px}
+footer{margin-top:16px}
+.controls{flex-wrap:nowrap}
+#play{background:#007569;color:white;font-weight:650;min-width:76px;border:1px solid #006d62}
+input{flex:1;min-width:42px;accent-color:#007569}
+#at{font-variant-numeric:tabular-nums;font-size:14px;min-width:70px;text-align:right}
+.actions{margin-top:14px;gap:7px}.actions button{padding:5px 10px;font-size:14px}
+.legend{display:flex;flex-wrap:wrap;gap:16px;color:#496073;font-size:14px;margin:18px 0 12px}.legend span{display:flex;align-items:center;gap:6px}.legend svg{width:25px;height:25px}
+@media(max-width:730px){main{padding:20px 14px}section{grid-template-columns:1fr}article,footer{padding:13px}.controls{gap:6px}.controls button{padding:8px}#play{min-width:57px}#at{min-width:54px}.actions{gap:5px}.event{min-height:0}.board{max-height:228px;margin:11px auto}footer{position:sticky;bottom:0;box-shadow:0 -4px 10px #1638470d}h2{font-size:18px}}
+</style>
+<main>
+<div class="tag">UnlockPickup · recorded decisions</div>
+<h1>When does the agent let go of the key?</h1>
+<p>The same trained agent plays the same map twice. On the right we erase its recurrent memory before each decision. It has one pocket. To collect the object, it first needs to set the key down.</p>
+<nav>
+<label>Training seed<select id="seed"></select></label>
+<label>Test layout<select id="layout"></select></label>
+<label>Right panel<select id="mode"><option value="1">Clear recurrent memory</option><option value="2">Also hide the previous action</option></select></label>
+</nav>
+<section><article id="left"></article><article id="right"></article></section>
+<footer>
+<div class="controls"><button id="play">Play</button><button id="prev" aria-label="Previous step">←</button><button id="next" aria-label="Next step">→</button><input type="range" id="scrub" min="0" value="0" aria-label="Episode step"><span id="at"></span></div>
+<div class="actions" id="events"></div>
+</footer>
+<div class="legend" id="legend"></div>
+<p>Both policies use the same random draws to sample actions. You see the whole room. The policy gets a 7 × 7 local tile view with no pocket indicator. Each frame shows the state just before the named action. Completed episodes remain on their final state.</p>
+<small>These are the first six reserved layouts for each of the six original Full hand students. The <a href="REPORT.md">full study</a> scores 512 layouts per student and includes 12 further training seeds.</small>
+</main>
+<script>
+const D=/*TRACES*/{};
+const el=id=>document.getElementById(id),actions=['Forward','Turn right','Turn left','Pick up','Put down','Use door'];
+const colors=['none','#cb4142','#007567','#3e6bc2','#934ba2','#d1961c','#637686'];
+const key=c=>'<g stroke="'+c+'" stroke-width="4" fill="none"><circle cx="-6" cy="0" r="5"/><path d="M-1 0H11M6 -1V5M11 -1V5"/></g>';
+const agent='<circle r="14" fill="#136e86" stroke="#0e5266" stroke-width="1.5"/><path d="M0 -10L8 7 0 3 -8 7Z" fill="white"/>';
+const lock=c=>'<g fill="'+c+'"><rect x="-10" y="-2" width="20" height="15" rx="3"/><path d="M-6 0V-6A6 6 0 0 1 6 -6V0" fill="none" stroke="'+c+'" stroke-width="3"/><circle cy="5" r="2" fill="white"/></g>';
+const target=(t,c)=>'<g fill="'+c+'" stroke="#102e4250">'+({3:'<circle r="10"/>',4:'<rect x="-10" y="-10" width="20" height="20" rx="2"/>',5:'<path d="M0 -12L12 10H-12Z"/>',11:'<path d="M-12 0L-6 -10H6L12 0 6 10H-6Z"/>',12:'<path d="M0 -13 4 -4 13 -4 6 2 8 12 0 7 -8 12 -6 2 -13 -4 -4 -4Z"/>'})[t]+'</g>';
+let pair,grid,step=0,timer=null,limit=0;
+function draw(id,q,title){
+  const finished=step>=q.frames.length,won=finished&&q.win;
+  const [pos,dir,held,where,door,act]=q.frames[Math.min(step,q.frames.length-1)];
+  const status=finished?(won?'Collected':'Timed out'):'Move '+(step+1);
+  let svg='<svg class="board" viewBox="0 0 440 240" role="img" aria-label="Recorded state of the two rooms">';
+  for(let n=0;n<66;n++){
+    const [t,color]=grid[n],c=colors[color],x=n%11*40+20,y=Math.floor(n/11)*40+20;
+    svg+='<g transform="translate('+x+' '+y+')"><rect x="-19" y="-19" width="38" height="38" rx="4" fill="'+(t===2?'#304b60':t===8?(door===10?'#c8eee1':'#f4e4d8'):'#eff3f5')+'"/>';
+    if(t===8)svg+=door===10?'<path d="M-17 -16H17M-17 16H17" stroke="#08795d" stroke-width="4"/>':door===8?lock(c):'<path d="M0 -17V17" stroke="'+c+'" stroke-width="6"/>';
+    if(where===n&&n!==0)svg+=key(colors[grid.find(v=>v[0]===7)[1]]);
+    if([3,4,5,11,12].includes(t)&&!won)svg+=target(t,c);
+    if(n===pos)svg+='<g transform="rotate('+(90*dir)+')">'+agent+'</g>';
+    svg+='</g>';
+  }
+  const note=finished?(won?'Object collected in '+q.frames.length+' moves.':'Reached the 288-move limit.'):(act===3&&held===7?'The key still occupies the only pocket.':act===4&&held===0?'The pocket is already empty.':door===10&&held===7?'Door open. The agent still has the key.':door===10?'Door open. The pocket is free.':held===7?'The agent can now unlock the door.':door===9?'The unlocked door is closed.':'The door is locked.');
+  el(id).innerHTML='<div class="row"><h2>'+title+'</h2><span class="status '+(finished?(won?'win':'fail'):'')+'">'+status+'</span></div>'+svg+'</svg><div class="info"><div><small>Pocket</small><b>'+(won?'Target':held===7?'Key':'Empty')+'</b></div><div><small>Next action</small><b>'+(finished?'Finished':actions[act])+'</b></div></div><div class="event">'+note+'</div>';
+}
+function render(){
+  el('scrub').value=step;el('at').textContent=step+' / '+limit;
+  draw('left',pair[0],'Intact memory');draw('right',pair[1],pair[1].mode===1?'Memory cleared':'No action history');
+}
+function stop(){clearInterval(timer);timer=null;el('play').textContent='Play'}
+function seek(s){stop();step=Math.max(0,Math.min(limit,s));render()}
+function change(){
+  const s=Number(el('seed').value),m=el('layout').selectedIndex;
+  grid=D.maps[m].flat();
+  pair=[0,Number(el('mode').value)].map(mode=>D.cases.find(c=>c.seed===s&&c.layout===m&&c.mode===mode));
+  limit=Math.max(...pair.map(q=>q.frames.length));el('scrub').max=limit;
+  const a=pair[0], frames=a.frames;
+  const jumps=[['Start',0],['Key held',frames.findIndex(f=>f[2]===7)],['Door open',frames.findIndex(f=>f[4]===10)],['Pocket full',frames.findIndex(f=>f[2]===7&&f[4]===10&&f[5]===3)],['Put down',frames.findIndex(f=>f[4]===10&&f[2]===7&&f[5]===4)],['Left finishes',frames.length]];
+  el('events').innerHTML='<small>Jump on left</small>';
+  for(const [label,index] of jumps)if(index>=0){const b=document.createElement('button');b.textContent=label;b.onclick=()=>seek(index);el('events').appendChild(b)}
+  const g=grid.find(v=>[3,4,5,11,12].includes(v[0])),c=colors[grid.find(v=>v[0]===7)[1]];
+  el('legend').innerHTML=[[agent,'Agent'],[key(c),'Key'],[lock(c),'Locked door'],[target(g[0],colors[g[1]]),'Target']].map(([shape,text])=>'<span><svg viewBox="-17 -17 34 34">'+shape+'</svg>'+text+'</span>').join('');
+  seek(0)
+}
+el('seed').innerHTML=[...new Set(D.cases.map(c=>c.seed))].map(i=>'<option>'+i+'</option>').join('');
+el('layout').innerHTML=D.maps.map((_,i)=>'<option>Map '+(i+1)+'</option>').join('');
+for(const id of ['seed','layout','mode'])el(id).onchange=change;
+el('scrub').oninput=()=>seek(Number(el('scrub').value));el('prev').onclick=()=>seek(step-1);el('next').onclick=()=>seek(step+1);
+el('play').onclick=()=>{if(timer){stop();return}if(step===limit)step=0;el('play').textContent='Pause';timer=setInterval(()=>{step++;render();if(step===limit)stop()},210)};
+change();
+</script></html>

@@ -1,0 +1,3 @@
+results/**/*.msgpack
+results/**/policy-*.safetensors
+!results/main/full-*/policy-*.safetensors

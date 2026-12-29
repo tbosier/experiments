@@ -45,6 +45,7 @@ def script(name, *args):
 
 
 def report_copy(out):
+    execute("unlock-pickup/report.py", "--out", out / "unlock-pickup")
     for name, program in zip(STUDIES, REPORTS, strict=True):
         folder = out / name
         shutil.copytree(ROOT / name, folder)
