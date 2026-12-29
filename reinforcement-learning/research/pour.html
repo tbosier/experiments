@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When is a test pour worth it?</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f2f5f0;color:#153535;font:16px/1.5 system-ui,sans-serif}main{width:min(980px,94%);margin:auto;padding:4vh 0}header{font-size:12px;letter-spacing:1.8px;text-transform:uppercase;border-bottom:1px solid #b3cac1;padding-bottom:13px;font-weight:700}h1{font-size:clamp(30px,4.7vw,50px);line-height:1.12;letter-spacing:-.05em;margin:24px 0 10px}p{max-width:760px;color:#415c59;margin:0 0 20px}
+article{display:grid;grid-template-columns:36% 64%;overflow:hidden;border:1px solid #c6d6ce;border-radius:18px;background:white}section{padding:24px}section:first-child{background:#e6eeea}label{display:block;font-size:14px;font-weight:650}output{float:right;color:#096c64;font-variant-numeric:tabular-nums}input{display:block;accent-color:#14786d;width:100%;margin:16px 0 25px;cursor:pointer}button{background:#fff;color:inherit;border:1px solid #b3cac1;font:600 13px system-ui;border-radius:20px;padding:8px 13px;margin:2px 2px 2px 0;cursor:pointer}button:hover{background:#d8e7e2}
+h2{font-size:18px;margin:0 0 10px}h3{font-size:23px;letter-spacing:-.02em;margin:18px 0 6px}
+.band{background:#f1f2ee;height:13px;position:relative;border-radius:8px;margin:7px 0 16px}.band div{position:absolute;height:100%;border-radius:7px;background:#0c8478}#barB{background:#dc683c}.legend{display:flex;justify-content:space-between;gap:8px;font-size:14px}.axis{display:flex;justify-content:space-between;font-size:12px;color:#4b6360;margin-top:-12px}.result{border-top:1px solid #d4ddd6;margin-top:17px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:8px}.cards div{border-radius:10px;background:#edf4ef;padding:10px;font-size:13px}.cards b{display:block;font-size:23px}small{display:block;font-size:13px;color:#445d58;margin-top:18px;max-width:850px}#why{min-height:70px;font-size:15px}#decision{color:#076c63}
+@media(max-width:710px){article{grid-template-columns:1fr}section{padding:16px}input{margin:9px 0 14px}h1{margin-top:18px}#why{min-height:0}}
+</style>
+<main>
+<header>Experiments &nbsp; / &nbsp; A decision under uncertainty</header>
+<h1>When is a test pour worth it?</h1>
+<p>A robot wants 200 ± 5 mL in a 250 mL cup. Two valves look identical until the robot lets go. One adds 5 mL after release. How much might the other add?</p>
+<article>
+<section>
+<label>Second valve <output id="extra"></output><input type="range" min="5" max="40" value="25" id="tail"></label>
+<label>Chance of second valve <output id="chance"></output><input type="range" min="0" max="100" value="50" id="prob"></label>
+<label>Extra stop cost <output id="fee"></output><input type="range" min="0" max="60" value="10" id="cost"></label>
+<p style="font-size:14px">Each miss costs 100 points. Lower costs are better.</p>
+<button data-set="25,50,10">Unfamiliar</button>
+<button data-set="25,95,10">Familiar</button>
+<button data-set="12,50,10">Similar valves</button>
+</section>
+<section aria-live="polite">
+<h2>Stop readings that work</h2>
+<div class="legend"><span>First valve</span><b>190–200 mL</b></div>
+<div class="band"><div id="barA"></div></div>
+<div class="legend"><span>Second valve</span><b id="rangeB"></b></div>
+<div class="band"><div id="barB"></div></div>
+<div class="axis"><span>150 mL</span><span>175 mL</span><span>200 mL</span></div>
+<div class="result">
+<h3 id="decision"></h3>
+<p id="why"></p>
+<div class="cards"><div>Best single stop<b id="single"></b>expected cost</div><div>Test and top up<b id="double"></b>expected cost</div></div>
+</div>
+</section>
+</article>
+<small>This exact model assumes perfect volume readings and the same extra flow after every release from a valve. A test stops at 100 mL and measures the residual before resuming. Both methods can hit their chosen stop readings exactly. Ties favor one stop. Real water can behave differently.</small>
+</main>
+<script>
+const el=id=>document.getElementById(id);
+function band(id,left){el(id).style.left=2*(left-150)+'%';el(id).style.width='20%'}
+function update(){
+ const t=+el('tail').value,p=+el('prob').value,c=+el('cost').value;
+ el('extra').textContent=t+' mL';el('chance').textContent=p+'%';el('fee').textContent=c+' points';
+ el('rangeB').textContent=(195-t)+'–'+(205-t)+' mL';band('barA',190);band('barB',195-t);
+ const overlap=t<=15,miss=overlap?0:Math.min(p,100-p);
+ const stop=overlap?Math.floor((190+205-t)/2):(p>50?200-t:195);
+ el('single').textContent=miss+' points';el('double').textContent=c+' points';
+ el('decision').textContent=c<miss?'Test at 100 mL':'Stop once at '+stop+' mL';
+ el('why').textContent=overlap?'The ranges overlap. A single stopping point works for both valves, even if the robot has no idea which it is using.':c<miss?'One stop misses '+miss+'% of the time at best. After a test, the robot can stop again at 195 mL for the first valve or '+(200-t)+' mL for the second.':'Accept a '+miss+'% chance of a miss. The extra stop costs '+c+' points, and the expected loss from one stop is '+miss+'.';
+}
+document.querySelectorAll('input').forEach(node=>node.oninput=update);
+document.querySelectorAll('button').forEach(node=>node.onclick=()=>{
+ const values=node.dataset.set.split(',');['tail','prob','cost'].forEach((key,i)=>el(key).value=values[i]);update()
+})
+update();
+</script>
+</html>

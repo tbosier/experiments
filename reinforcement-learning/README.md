@@ -2,6 +2,8 @@
 
 These studies follow one question from a shuffled maze to a pilot that learns two jobs. Pick any study. Each starts from saved inputs, so you can skip straight to the question you care about.
 
+**[Research plan](research/)** asks whether a robot can learn when to trust experience, when to test an unfamiliar situation and which lessons to keep. [Try the dispenser example](https://github.com/tbosier/experiments/releases/download/rl-research-plan-v1/pour.html) or [compare robot kits and simulation options](research/HARDWARE.md).
+
 **[Walking with a failed knee](quadruped/)** tests how much earlier practice is worth. Across six new seeds a short lesson on varied ground brought total training from 4.87 s to 2.90 s. A separate two-command knee check let a left-knee specialist switch sides mid-stride. [Replay the same failure with and without using the response](https://github.com/tbosier/experiments/releases/download/rl-walking-v1/walk.html).
 
 **[LunarLander in wind](lander/reliability/)** compares six frozen pilots across 54,656 development and test flights. Accounting for drift and rotation improved landings in wind from 52.6% to 64.8%. [See the impacts, exits, timeouts and costs](lander/reliability/REPORT.md).

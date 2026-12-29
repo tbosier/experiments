@@ -12,7 +12,7 @@ Did that practice help the model [learn *War and Peace*](llm-compression/book/)?
 
 ## [Reinforcement learning](reinforcement-learning/)
 
-Why should an agent start over every time the world changes?
+Why should an agent start over every time the world changes? [Our research plan](reinforcement-learning/research/) follows that question from a single dispenser button to a two-legged robot bringing someone water.
 
 **[Walking with a failed knee](reinforcement-learning/quadruped/)** tests how much earlier practice is worth. Across six new seeds a short lesson on varied ground brought total training from 4.87 s to 2.90 s. A separate two-command knee check let a left-knee specialist switch sides mid-stride. [Replay the same failure with and without using the response](https://github.com/tbosier/experiments/releases/download/rl-walking-v1/walk.html).
 
