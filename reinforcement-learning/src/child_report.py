@@ -8,6 +8,8 @@ from pathlib import Path
 import matplotlib
 import numpy as np
 
+from child_mixed_report import report as mixed_report
+
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
@@ -620,6 +622,8 @@ def report(out):
     main_series(out, rows, table)
     joint(out, rows)
     repetition(out)
+    if (out / "mixed").is_dir():
+        mixed_report(out / "mixed")
     csv_out(out / "scores.csv", table)
     (out / "REPORT.md").write_text("\n".join(rows).rstrip() + "\n")
 

@@ -11,6 +11,7 @@ from safetensors.torch import load_file
 import child_agent as ca
 import child_confirm
 import child_joint
+import child_mixed
 import child_practice
 from child_world import (
     CACHE,
@@ -146,6 +147,40 @@ class ChildhoodTests(unittest.TestCase):
             self.assertTrue((xor.labels[a + b] == (k in (1, 2))).all())
         self.assertTrue(torch.equal(both.x, xor.x))
         torch.testing.assert_close(both.weights.sum(0), torch.ones(4))
+
+    def test_same_town_trips_and_action_budget(self):
+        lengths = np.array([7 + int(4 in panels) for panels in child_mixed.TOWNS])
+        for seed in (1201, 1224, 1301):
+            towns, mixed, grouped, order = child_mixed.schedule(seed)
+            self.assertEqual(len(mixed), child_mixed.EXTRA)
+            for batch in mixed:
+                self.assertEqual(set(towns[batch]), set(range(N)))
+                np.testing.assert_array_equal(towns[batch[::2]], towns[batch[1::2]])
+                np.testing.assert_array_equal(batch[::2] % 2, 0)
+            for i, batch in enumerate(grouped):
+                self.assertEqual(len(batch), ca.LANES)
+                np.testing.assert_array_equal(towns[batch], order[i // 2])
+            shared = np.concatenate(mixed[: child_mixed.SHARED])
+            np.testing.assert_array_equal(shared, np.sort(np.concatenate(grouped)))
+            np.testing.assert_array_equal(np.bincount(towns[shared]), 192)
+            self.assertEqual(lengths[towns[shared]].sum(), 14592)
+            full = np.concatenate(mixed[: child_mixed.MATCH])
+            self.assertEqual(lengths[towns[full]].sum(), 19200)
+            self.assertEqual(14592 + child_mixed.LESSONS * 288, child_mixed.BUDGET)
+
+    def test_mixed_actor_sizes_and_saved_costs(self):
+        large = ca.initial([1], self.w.device, child_mixed.WIDE)
+        self.assertEqual(ca.bytes_per_agent(large), 301804)
+        self.assertEqual(ca.bytes_per_agent(self.base), 30224)
+        self.assertEqual(self.w.x.size(0) * 4 * 4, 7856)
+        with np.load(ROOT / "mixed" / "1201.npz") as trial:
+            for m in child_mixed.METHODS:
+                size = ca.bytes_per_agent(large if m == "wide" else self.base)
+                self.assertEqual(trial[m + "_parameters"] * 4, size)
+                step = trial[m + "_steps"].item()
+                self.assertEqual(trial[m + "_actions"][step - 1], child_mixed.BUDGET)
+                self.assertEqual(trial[m + "_test"].shape, (N,))
+                self.assertEqual(trial[m + "_offline"], 160 if m == "sleep" else 0)
 
     def test_saved_student_needs_no_library(self):
         out = ROOT / "confirm"

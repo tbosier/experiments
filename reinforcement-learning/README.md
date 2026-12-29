@@ -4,6 +4,8 @@ These ten studies follow one question from a shuffled maze to a pilot that learn
 
 Start with **[Artificial Childhood](childhood/)** for ten new towns, a shorter curriculum and [how much sleep helps](childhood/PRACTICE.md). See [whether task ten is cheaper than task two](lifetime/), [how long scratch, transfer and sleep took](timing/) and [what happened when we froze two specialists](connections/).
 
+With all ten towns available at once, [one joint model](childhood/mixed/) needed only 30 KB of weights to reach 98.55% success. A 302 KB version reached the initial target faster.
+
 ## Quick start
 
 The tested setup is Linux x86-64 and Python 3.12. Run from a terminal with Git and Python installed.

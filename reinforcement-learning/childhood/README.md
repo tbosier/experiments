@@ -4,7 +4,9 @@ Why should a reinforcement learning agent relearn how to move every time it ente
 
 I built ten little ferry towns. An agent needs to walk to the landing, handle three challenges and work out which boat runs at each tide. Every town has new rules. Six short childhood lessons let the agent practice the familiar parts before its first trip.
 
-**Across ten towns, a short childhood with replay used 15,050 training actions, including the lessons. Starting over used 106,396.** The final shared policy still completed 98.26% of trips across all ten towns.
+**When towns arrive one at a time**, a short childhood with replay used 15,050 training actions, including the lessons. Starting a fresh network in each town used 106,396. The final shared policy still completed 98.26% of trips across all ten towns.
+
+**When all ten are available from day one**, [one jointly trained network](mixed/) reached 98.55% in 0.344 seconds with 19,200 training actions. Its weights took exactly the same 30,224 bytes as the childhood policy. A larger network reached the 80% target sooner. The comparison includes both time to target and scores after equal practice.
 
 [Design](DESIGN.md) · [Full results](REPORT.md) · [Practice and sleep](PRACTICE.md) · [Results by position](scores.csv) · [Run it](#reproduce)
 

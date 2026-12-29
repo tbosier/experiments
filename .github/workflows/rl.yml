@@ -35,6 +35,9 @@ jobs:
             diff -u "$study/REPORT.md" "runs/reports/$study/REPORT.md"
           done
           diff -u childhood/PRACTICE.md runs/reports/childhood/PRACTICE.md
+          for file in REPORT.md scores.csv stop/scores.csv; do
+            diff -u "childhood/mixed/$file" "runs/reports/childhood/mixed/$file"
+          done
       - name: Check language-model compression and rebuild WikiText and novel reports
         working-directory: llm-compression
         run: |

@@ -23,10 +23,10 @@ TEST = 512
 VALID = 256
 
 
-def initial(seeds, device):
+def initial(seeds, device, width=WIDTH):
     gens = [torch.Generator().manual_seed(s) for s in seeds]
     result = {}
-    for i, (d, h) in enumerate(((DIM, WIDTH), (WIDTH, WIDTH), (WIDTH, 4))):
+    for i, (d, h) in enumerate(((DIM, width), (width, width), (width, 4))):
         scale = (0.12 if i == 2 else 1.35) / math.sqrt(d)
         result[f"w{i}"] = (
             torch.stack([torch.randn(d, h, generator=g) for g in gens]) * scale
@@ -126,8 +126,8 @@ def lesson_tasks(n, device, walk=False):
     return torch.tensor(ids, device=device).expand(n, -1)
 
 
-def childhood(world, base, rules, walk=False, steps=PRACTICE):
-    rng = world.generator(580314)
+def childhood(world, base, rules, walk=False, steps=PRACTICE, seed=580314):
+    rng = world.generator(seed)
     tasks = lesson_tasks(len(rules), world.device, walk)
     agent = Learner(base, world)
     for _ in range(steps):

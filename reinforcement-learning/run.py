@@ -50,6 +50,9 @@ def report_copy(out):
         shutil.copytree(ROOT / name, folder)
         for old in ("REPORT.md", "comparison.png", "learning.png", "sleep.png"):
             (folder / old).unlink(missing_ok=True)
+        if name == "childhood":
+            for old in ("REPORT.md", "scores.csv", "stop/scores.csv"):
+                (folder / "mixed" / old).unlink(missing_ok=True)
         script(program, folder)
         if not (folder / "REPORT.md").is_file():
             raise RuntimeError(f"Report missing for {name}")
@@ -116,6 +119,9 @@ def study(name, out, opts):
         script("child_budget", out / "budget", *device)
         script("child_confirm", out / "confirm", *device)
         script("child_joint", out / "combined", *device)
+        script("child_mixed", out / "mixed", *device)
+        script("child_mixed", out / "mixed/stop", *device, "--first-pass")
+        shutil.copyfile(ROOT / name / "mixed/README.md", out / "mixed/README.md")
         shutil.copyfile(ROOT / name / "README.md", out / "README.md")
     elif name == "lifetime":
         script("lifetime", out, "--workers", opts.workers)
