@@ -43,6 +43,9 @@ jobs:
           for file in REPORT.md scores.csv checkpoints.csv; do
             diff -u "childhood/eleven/$file" "runs/reports/childhood/eleven/$file"
           done
+          for file in REPORT.md comparison.svg trials.csv curves.csv drills.csv drill_curves.csv responses.csv differences.csv holdout.csv holdout_differences.csv; do
+            diff -u "lander/causal/$file" "runs/reports/lander/causal/$file"
+          done
           for file in REPORT.md scores.csv checkpoints.csv comparison.svg; do
             diff -u "lander/return/$file" "runs/reports/lander/return/$file"
           done

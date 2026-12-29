@@ -2,6 +2,8 @@
 
 These studies follow one question from a shuffled maze to a pilot that learns two jobs. Pick any study. Each starts from saved inputs, so you can skip straight to the question you care about.
 
+**[LunarLander control lessons](lander/causal/)** tests whether estimating the effect of each engine helps a pilot learn faster. Across six seeds, ordinary PPO with lessons used 60.8% fewer total actions than scratch PPO. The version with estimated engine effects saved 58.8%. [See the results](lander/causal/REPORT.md) or [reproduce the GPU experiment](lander/causal/REPRODUCE.md).
+
 **[Inventory transfer](inventory-transfer/)** measures how much prior practice it takes to manage 30 warehouses. New training took 0.064 s versus 0.152 s from scratch. Adding the lesson brought the total to 0.136 s. [Explore results by training seed](https://github.com/tbosier/experiments/releases/download/rl-inventory-v1/explorer.html) or [reproduce the GPU experiment](inventory-transfer/REPRODUCE.md).
 
 **[Dispatch maze](dispatch-maze/)** tests whether a reader from the previous game can help a courier learn an eight-stop route. With one agent at a time on a warm GPU, training took 1.69 s from scratch or 1.40 s including the reading lesson. [Watch paired trips](https://github.com/tbosier/experiments/releases/download/rl-dispatch-v1/explorer.html) or [reproduce the experiment](dispatch-maze/REPRODUCE.md).

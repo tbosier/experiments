@@ -4,6 +4,8 @@ I split the controls into steering and throttle. A planner designed two simplifi
 
 **The curriculum used 150,187 training actions versus 270,336 from scratch**, counting both lessons. That’s 44.4% fewer over 12 paired seeds. The one-time planner call cost more wall time than it saved on a single run. Both approaches ended at similar scores.
 
+We also [estimated what each engine does](causal/) from the randomized actions the pilot already takes. We tested the adjustment during the two lessons, during LunarLander and in both phases. The clearest saving came from taking the lessons. [Compare time, actions and landings](causal/REPORT.md).
+
 In [the return to LunarLander](return/), we tested each lesson separately, let pilots pass before the first update and measured what survived a second game. A pilot that had forgotten how to land could recover from 6 KiB of saved examples.
 
 We then [gave those same examples to a newcomer](selection/) and tested whether a pilot could choose useful reminders from its own gameplay.

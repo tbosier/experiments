@@ -1,0 +1,18 @@
+{
+  "seed": 45,
+  "arm": "plain",
+  "times": {
+    "steering": 0.6354880870494526,
+    "throttle": 0.588332385988906,
+    "merge": 0.0003527060034684837
+  },
+  "files": {
+    "combined.safetensors": "96aec8679522ebf67c2e9498aaed21243e32707d9d5ffd9a8e1b932f4dad1629",
+    "half.safetensors": "f3ad666952973394044b7293cd64ee6b1bb1b0456acf54cf501e88f3828f11a8",
+    "steering.npz": "440d2596caae9ecbdc3531fec8eedb3c1b76c07afa97436dbcbb78b3aaf60805",
+    "steering.safetensors": "18694fb75d4725a1a84b03e3e3feaaeb51fdf7e0bd57acf6bae3abcd6c0110a9",
+    "throttle.npz": "b106d319e648608637db2afae8dd76ae783ff3a405e5796f68fadc767316437d",
+    "throttle.safetensors": "d0fd2d754ffe54e000896fa1f36ab94530df68fbf0f0494e76ddfbe706449e9c"
+  },
+  "capture_s": 4.209065828996245
+}

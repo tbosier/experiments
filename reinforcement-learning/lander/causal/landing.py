@@ -65,7 +65,7 @@ def run(root, worlds, seed, arm):
         origin = folder.parent / ("drill_" + base) / "combined.safetensors"
         actor.load_state_dict(load_file(origin, device="cuda"))
     else:
-        origin = d.ROOT.parent / "return" / f"scratch-{seed}" / "actor-0.safetensors"
+        origin = d.baseline(root) / f"scratch-{seed}" / "actor-0.safetensors"
         saved = load_file(origin, device="cuda")
         assert all(torch.equal(v, saved[k]) for k, v in actor.state_dict().items())
     agent = back.Pilot(actor, critic, seed, DEV)

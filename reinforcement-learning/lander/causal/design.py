@@ -22,6 +22,12 @@ SHORT = 2048
 LEARNERS = ("plain", "effect")
 
 
+def baseline(root):
+    """Use a fresh, local comparison when the reproducer trained one."""
+    source = root / "baseline"
+    return source if source.is_dir() else ROOT.parent / "return"
+
+
 def read(file):
     return json.loads(file.read_text())
 

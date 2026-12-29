@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" role="img">
+<title>LunarLander from scratch and after control practice</title>
+<desc>Total training times for four methods and held-out landing rates after half and full control practice.</desc>
+<rect width="1000" height="490" rx="14" fill="#f5f7f4"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="30" y="45" fill="#142e3c" text-anchor="start" font-size="29" font-weight="700">Does modeling the engines help a pilot learn?</text>
+<text x="30" y="79" fill="#526975" text-anchor="start" font-size="17" font-weight="400">LunarLander-v3</text>
+<rect x="500" y="66.00" width="17.00" height="14.00" fill="#00715f" rx="3"/>
+<text x="525" y="79" fill="#142e3c" text-anchor="start" font-size="16" font-weight="400">Ordinary PPO</text>
+<rect x="692" y="66.00" width="17.00" height="14.00" fill="#b44e24" rx="3"/>
+<text x="717" y="79" fill="#142e3c" text-anchor="start" font-size="16" font-weight="400">PPO with engine effects</text>
+<text x="30" y="136" fill="#142e3c" text-anchor="start" font-size="20" font-weight="700">Training time through first pass or cap</text>
+<text x="30" y="164" fill="#526975" text-anchor="start" font-size="14" font-weight="400">Six matched seeds. Includes both lessons when used.</text>
+<text x="553" y="136" fill="#142e3c" text-anchor="start" font-size="20" font-weight="700">Landing with no further practice</text>
+<text x="553" y="164" fill="#526975" text-anchor="start" font-size="14" font-weight="400">16 new pairs, tested directly after the lessons.</text>
+<text x="30" y="207" fill="#142e3c" text-anchor="start" font-size="15" font-weight="400">Scratch PPO</text>
+<rect x="158" y="191.00" width="262.00" height="19.00" fill="#00715f" rx="3"/>
+<text x="430.00" y="207" fill="#142e3c" text-anchor="start" font-size="15" font-weight="600">28.18 s</text>
+<text x="30" y="258" fill="#142e3c" text-anchor="start" font-size="15" font-weight="400">Scratch effect</text>
+<rect x="158" y="242.00" width="224.53" height="19.00" fill="#b44e24" rx="3"/>
+<text x="392.53" y="258" fill="#142e3c" text-anchor="start" font-size="15" font-weight="600">24.15 s</text>
+<text x="30" y="309" fill="#142e3c" text-anchor="start" font-size="15" font-weight="400">PPO lessons</text>
+<rect x="158" y="293.00" width="21.17" height="19.00" fill="#00715f" rx="3"/>
+<text x="189.17" y="309" fill="#142e3c" text-anchor="start" font-size="15" font-weight="600">2.28 s</text>
+<text x="30" y="360" fill="#142e3c" text-anchor="start" font-size="15" font-weight="400">Effect lessons</text>
+<rect x="158" y="344.00" width="27.55" height="19.00" fill="#b44e24" rx="3"/>
+<text x="195.55" y="360" fill="#142e3c" text-anchor="start" font-size="15" font-weight="600">2.96 s</text>
+<text x="600" y="383.0" fill="#526975" text-anchor="end" font-size="13" font-weight="400">0%</text>
+<path d="M610 378.0h350" stroke="#c1d1cc"/>
+<text x="600" y="296.0" fill="#526975" text-anchor="end" font-size="13" font-weight="400">50%</text>
+<path d="M610 291.0h350" stroke="#c1d1cc"/>
+<text x="600" y="209.0" fill="#526975" text-anchor="end" font-size="13" font-weight="400">100%</text>
+<path d="M610 204.0h350" stroke="#c1d1cc"/>
+<rect x="634" y="276.43" width="60.00" height="101.57" fill="#00715f" rx="3"/>
+<text x="664" y="268.4" fill="#142e3c" text-anchor="middle" font-size="15" font-weight="600">58.4%</text>
+<rect x="699" y="263.81" width="60.00" height="114.19" fill="#b44e24" rx="3"/>
+<text x="729" y="255.8" fill="#142e3c" text-anchor="middle" font-size="15" font-weight="600">65.6%</text>
+<text x="696" y="401" fill="#142e3c" text-anchor="middle" font-size="15" font-weight="400">12 updates</text>
+<rect x="809" y="249.46" width="60.00" height="128.54" fill="#00715f" rx="3"/>
+<text x="839" y="241.5" fill="#142e3c" text-anchor="middle" font-size="15" font-weight="600">73.9%</text>
+<rect x="874" y="240.32" width="60.00" height="137.68" fill="#b44e24" rx="3"/>
+<text x="904" y="232.3" fill="#142e3c" text-anchor="middle" font-size="15" font-weight="600">79.1%</text>
+<text x="871" y="401" fill="#142e3c" text-anchor="middle" font-size="15" font-weight="400">24 updates</text>
+<text x="30" y="441" fill="#526975" text-anchor="start" font-size="15" font-weight="400">The left panel includes full-task training. The right panel fixes the number of updates per specialist.</text>
+<text x="30" y="466" fill="#526975" text-anchor="start" font-size="15" font-weight="400">Timings exclude setup and validation. See the report for the scratch baseline and uncertainty intervals.</text>
+</g></svg>

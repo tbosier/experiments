@@ -62,6 +62,20 @@ def report_copy(out):
                 (folder / "eleven" / old).unlink(missing_ok=True)
             script("eleven_report", folder / "eleven")
         if name == "lander":
+            for old in (
+                "REPORT.md",
+                "comparison.svg",
+                "trials.csv",
+                "curves.csv",
+                "drills.csv",
+                "drill_curves.csv",
+                "responses.csv",
+                "differences.csv",
+                "holdout.csv",
+                "holdout_differences.csv",
+            ):
+                (folder / "causal" / old).unlink(missing_ok=True)
+            execute("lander/causal/report.py", "--out", folder / "causal")
             for old in ("REPORT.md", "scores.csv", "checkpoints.csv", "comparison.svg"):
                 (folder / "return" / old).unlink(missing_ok=True)
             script("return_report", folder / "return")
