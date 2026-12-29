@@ -79,3 +79,25 @@ def stopping(panels, limit):
         "hit": bool(passed.any()),
         "qualified": bool(good.any()),
     }
+# Exploratory service comparison. Select using only the original validation panels.
+BUDGETS = (1.,1.02,1.05)
+FRESH = 871033
+
+def covered(raw):
+    q=stats(raw)
+    return (q["fill"]>=d.FILL)&(q["on_time"]>=d.ONTIME)
+
+
+def coverage_choice(panels,hits,limit,eligible=None):
+    costs=pooled(panels)["cost"]
+    ok=service(panels)
+    if eligible is not None:
+        ok &= eligible
+    picks=[]
+    for factor in BUDGETS:
+        accept=np.flatnonzero(ok & (costs<=factor*limit))
+        if not len(accept):
+            picks.append(-1)
+        else:
+            picks.append(int(accept[np.lexsort((costs[accept],-hits[accept].astype(int)))[0]]))
+    return picks
