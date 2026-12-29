@@ -1,0 +1,14 @@
+{
+  "params": 1730,
+  "first_calls_s": {
+    "first_train_30": 1.1043937210051809,
+    "first_train_6": 0.8258133680210449,
+    "first_train_1": 0.8240384439995978,
+    "first_eval_val": 1.6941917699878104,
+    "first_eval_test": 1.7124056439788546,
+    "first_eval_6": 1.8413161039934494,
+    "first_eval_1": 1.7353137070022058
+  },
+  "device": "NVIDIA GeForce RTX 5090",
+  "jax": "0.11.2"
+}

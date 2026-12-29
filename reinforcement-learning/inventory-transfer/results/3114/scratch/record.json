@@ -1,0 +1,25 @@
+{
+  "seed": 3114,
+  "arm": "scratch",
+  "lesson_s": 0.0,
+  "rules": "47364ffa61c05ff7be71a509458d1db6e00ab505b6b2bf2f87874a9c692f6530",
+  "selected": {
+    "zero": 0,
+    "stop": 12,
+    "best": 18,
+    "equal": 32,
+    "end": 32
+  },
+  "stopping": {
+    "service": 2,
+    "stop": 12,
+    "best": 18,
+    "hit": true,
+    "qualified": true
+  },
+  "files": {
+    "raw.npz": "60d283efdf66705a22a5f2a96b66737c7ab6abf4c17469ca0292f561d92d4025",
+    "path.safetensors": "1d9111855174ef0dbb43e4c0bbf9cb4c03a08fa8018b8f7d578394d71fe74ffc",
+    "end.msgpack": "c69e5c03bf3826aa7acce9a0f5eaa9072edaf52a4ec6e7858660241efe2e0e1b"
+  }
+}

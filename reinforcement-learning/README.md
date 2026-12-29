@@ -2,6 +2,8 @@
 
 These studies follow one question from a shuffled maze to a pilot that learns two jobs. Pick any study. Each starts from saved inputs, so you can skip straight to the question you care about.
 
+**[Inventory transfer](inventory-transfer/)** measures how much prior practice it takes to manage 30 warehouses. New training took 0.064 s versus 0.152 s from scratch. Adding the lesson brought the total to 0.136 s. [Explore results by training seed](https://github.com/tbosier/experiments/releases/download/rl-inventory-v1/explorer.html) or [reproduce the GPU experiment](inventory-transfer/REPRODUCE.md).
+
 **[Dispatch maze](dispatch-maze/)** tests whether a reader from the previous game can help a courier learn an eight-stop route. With one agent at a time on a warm GPU, training took 1.69 s from scratch or 1.40 s including the reading lesson. [Watch paired trips](https://github.com/tbosier/experiments/releases/download/rl-dispatch-v1/explorer.html) or [reproduce the experiment](dispatch-maze/REPRODUCE.md).
 
 **[Delayed recall](delayed-recall/)** asks whether a Transformer can recall a customer code after 100 road decisions. We also gave the agent four bytes of persistent storage and trained it to choose what to save. [Inspect the actual bytes](https://github.com/tbosier/experiments/releases/download/rl-recall-v1/explorer.html) or [reproduce the experiment](delayed-recall/REPRODUCE.md).

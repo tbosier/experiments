@@ -49,6 +49,9 @@ jobs:
           for file in REPORT.md scores.csv differences.csv contents.csv checkpoints.csv comparison.svg explorer.html; do
             diff -u "lander/selection/$file" "runs/reports/lander/selection/$file"
           done
+          for file in REPORT.md trials.csv curve.csv scores.csv differences.csv service.csv retention.csv comparison.svg explorer.html; do
+            diff -u "inventory-transfer/$file" "runs/reports/inventory-transfer/$file"
+          done
           python dispatch-maze/archive.py
           for file in REPORT.md trials.csv solo.csv curve.csv summary.csv differences.csv comparison.svg explorer.html; do
             diff -u "dispatch-maze/$file" "runs/reports/dispatch-maze/$file"

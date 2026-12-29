@@ -1,0 +1,26 @@
+{
+  "seed": 3110,
+  "arm": "mixed",
+  "lesson_s": 0.07252713598427363,
+  "rules": "47364ffa61c05ff7be71a509458d1db6e00ab505b6b2bf2f87874a9c692f6530",
+  "selected": {
+    "zero": 0,
+    "stop": 9,
+    "best": 20,
+    "equal": 24,
+    "end": 32
+  },
+  "stopping": {
+    "service": 0,
+    "stop": 9,
+    "best": 20,
+    "hit": true,
+    "qualified": true
+  },
+  "files": {
+    "lesson.msgpack": "d2939a3990b3a5a12e572bb420e67065701cd0c071fdac30a4a0be67de4f76e9",
+    "raw.npz": "ba5e81779d5cf8cddebf80a3b24bbbf63552e8294379e52681fda4892ea24b6f",
+    "path.safetensors": "00693e3e1048a99a91d1565ebb04958bdf4d749ee9d27ac362673bfe73991833",
+    "end.msgpack": "5749db887248e127015d2e085b382b3a98573fa2dbf190ec7772047f6164a88c"
+  }
+}

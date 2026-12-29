@@ -1,0 +1,11 @@
+{
+  "chosen": {
+    "standard": 912,
+    "adaptive": 942
+  },
+  "compile_s": 0.6463950870092958,
+  "time_s": 5.696921511989785,
+  "sha": "47364ffa61c05ff7be71a509458d1db6e00ab505b6b2bf2f87874a9c692f6530",
+  "device": "NVIDIA GeForce RTX 5090",
+  "jax": "0.11.2"
+}

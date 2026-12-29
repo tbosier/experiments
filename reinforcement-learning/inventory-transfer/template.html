@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Inventory transfer · Learning to run 30 warehouses</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f6f1;color:#14333e;font:16px/1.5 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1050px;padding:28px;margin:auto}header,.row{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:12px}
+header{border-bottom:1px solid #c9d8d4;padding-bottom:13px}
+small{letter-spacing:1.7px;font-size:12px;text-transform:uppercase;font-weight:720;color:#007768}
+a{color:#006a5a}h1,h2{line-height:1.14;letter-spacing:-.035em;margin:12px 0}
+h1{font-size:clamp(30px,4.5vw,46px);margin-top:24px}h2{font-size:24px;margin:0}
+p{color:#46636c;max-width:85ch;margin:10px 0}section{background:white;padding:24px;margin-top:20px;border:1px solid #d6e1dc;border-radius:14px}
+label{font-size:14px;font-weight:600}select{padding:8px 10px;border-radius:7px;background:white;color:inherit;font:inherit;border:1px solid #b1c6c3}
+#seed{margin-left:6px}#budget{width:auto}article{display:grid;grid-template-columns:162px minmax(150px,1fr) 90px 145px;gap:14px;align-items:center;margin:15px 0}
+.track{display:flex;height:18px;border-radius:4px;overflow:hidden;background:#ebf1ed}
+.track b{background:#c57a28}.track i{background:#007768}
+.desc{display:flex;gap:23px;color:#46636c;font-size:14px;margin:17px 0 20px}
+.desc span:before{display:inline-block;content:"";background:#c57a28;border-radius:3px;height:12px;width:12px;margin-right:6px}
+.desc span:last-child:before{background:#007768}
+article span{font-size:14px;text-align:right}article strong{text-align:right}
+#numbers{background:#edf6f2;color:#175647;padding:12px 16px;border-radius:8px;font-size:15px}
+table{border-collapse:collapse;text-align:right;width:100%;font-size:14px}
+td,th{padding:12px 8px;border-bottom:1px solid #dfebe7;white-space:nowrap}th{color:#46636c;font-size:13px}
+td:first-child,th:first-child{text-align:left;font-weight:650;padding-left:0}td:last-child{font-weight:bold}
+.bar{width:100%;height:6px;border-radius:3px;background:#dcebe7;margin-top:4px}
+.bar div{height:6px;background:#007768;border-radius:3px}
+.scroll{overflow-x:auto;margin:8px 0}
+#note,footer{font-size:14px;color:#46636c}footer{margin:14px 4px}
+@media(max-width:720px){main{padding:15px}section{padding:15px}
+article{grid-template-columns:1fr 1fr;gap:6px;margin-bottom:19px}article .track{grid-row:3;grid-column:1/3}article span{text-align:left;font-size:13px;grid-column:1/3}article strong{grid-row:1;grid-column:2}
+.desc{gap:12px;font-size:12px}.row{gap:10px}.scroll{padding-bottom:6px}}
+</style></head>
+<body><main>
+<header><small>Reinforcement learning · Inventory</small><a href="https://github.com/tbosier/experiments/tree/main/reinforcement-learning/inventory-transfer">Study &amp; data</a></header>
+<div class="row"><h1>Learning to run 30 warehouses</h1><label>Training seed<select id="seed"><option value="-1">Mean of 16</option></select></label></div>
+<p>One supplier, one hub, three products. Each day the agent buys stock and directs transfers. If a warehouse runs out, a backup may cover the order or miss its delivery deadline.</p>
+<section>
+<h2>How long did learning take?</h2>
+<p>Warm RTX 5090, with validation. Meet both service targets and match the conventional rule’s operating cost. Each update covers 64 networks for 42 days.</p>
+<div class="desc"><span>Earlier practice</span><span>30-warehouse training and checks</span></div>
+<div id="time"></div>
+<div id="numbers"></div>
+</section>
+<section>
+<div class="row"><h2>How many businesses hit both targets?</h2>
+<label>Spending limit <select id="budget"><option value="0">Same budget</option><option value="1">2% extra</option><option value="2">5% extra</option></select></label></div>
+<p>Each business needs 99% of requested units filled and 98% delivered on time. The table shows 2,048 new networks. Expenses are per delivered unit.</p>
+<div class="scroll">
+<table><thead><tr><th>Earlier practice or rule</th><th>Fill</th><th>On time</th><th>Buying</th><th>Storage</th><th>Freight</th><th>Total</th><th>Passing networks</th></tr></thead><tbody id="results"></tbody></table>
+</div>
+<p id="note">This separate test chooses the checkpoint serving the most validation businesses within the selected budget. It searches all 128 updates. Realized spending can differ from the validation limit. The backup-aware rule can adjust for the fallback warehouse’s ability to deliver on time.</p>
+</section>
+<footer>All data are synthetic. A business represents one simulated network over 84 days, with the first 14 days excluded from scoring. <a href="https://github.com/tbosier/experiments/blob/main/reinforcement-learning/inventory-transfer/REPORT.md">All measures and uncertainty</a></footer>
+</main>
+<script>
+const [trials,coverage]=/*REPORT*/;
+const el=k=>document.getElementById(k);
+for(let i=0;i<16;i++)el("seed").add(new Option(3101+i,i));
+function average(rows){
+ const idx=Number(el("seed").value);if(idx>=0)return rows[rows.length===1?0:idx];
+ return Object.fromEntries(Object.keys(rows[0]).map(k=>[k,rows.reduce((v,r)=>v+r[k],0)/rows.length]));
+}
+const ms=n=>(n*1000).toFixed(1);
+const pct=n=>(n*100).toFixed(2)+'%';
+function render(){
+ const rows=Object.entries(trials).map(([label,records])=>[label,average(records)]);
+ const max=Math.max(...rows.map(([,r])=>r.seconds+r.prior_s));
+ el('time').innerHTML=rows.map(([name,r])=>
+ '<article><b>'+name+'</b><div class="track"><b style="width:'+100*r.prior_s/max+'%"></b><i style="width:'+100*r.seconds/max+'%"></i></div><strong>'+ms(r.seconds+r.prior_s)+' ms</strong><span>'+r.prior_updates+' + '+r.updates.toFixed(2)+' updates</span></article>').join('');
+ const x=rows[0][1],y=rows[2][1];
+ el('numbers').textContent='Mixed-size practice took '+ms(y.prior_s)+' ms. Learning on 30 warehouses then took '+ms(y.seconds)+' ms versus '+ms(x.seconds)+' ms from scratch. The combined path used '+(y.prior_updates+y.updates).toFixed(2)+' updates versus '+x.updates.toFixed(2)+'.';
+ el('results').innerHTML=coverage.map(arm=>{
+ const r=average(arm.budgets[Number(el('budget').value)]);
+ return '<tr><td>'+arm.label+'</td><td>'+pct(r.fill)+'</td><td>'+pct(r.on_time)+'</td>'+['purchase','storage','freight','cost'].map(k=>'<td>'+r[k].toFixed(3)+'</td>').join('')+'<td>'+pct(r.network_pass)+'<div class="bar"><div style="width:'+100*r.network_pass+'%"></div></div></td></tr>'
+ }).join('');
+}
+el("budget").onchange=render;el("seed").onchange=render;render();
+</script></body></html>

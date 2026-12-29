@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="455" viewBox="0 0 1000 455" role="img">
+<title>Warm training time and the share of 30-warehouse networks clearing both service targets</title>
+<rect width="1000" height="455" fill="#f4f7f3" rx="14"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="26" y="42" font-size="26" fill="#14333e" font-weight="700">Does small-scale practice help with 30 warehouses?</text>
+<text x="26" y="73" font-size="16" fill="#46636c" font-weight="400">16 paired seeds on one RTX 5090. Each method has 1,730 learned parameters or uses a fixed rule.</text>
+<text x="26" y="127" font-size="19" fill="#14333e" font-weight="700">Time to meet service and cost targets</text>
+<text x="523" y="127" font-size="19" fill="#14333e" font-weight="700">Businesses meeting both service targets</text>
+<rect x="26.00" y="151" width="14.00" height="14" fill="#c57a28" rx="3"/>
+<text x="46" y="163" font-size="14" fill="#46636c" font-weight="400">Earlier lesson</text>
+<rect x="183.00" y="151" width="14.00" height="14" fill="#007768" rx="3"/>
+<text x="203" y="163" font-size="14" fill="#46636c" font-weight="400">New training and validation</text>
+<text x="523" y="163" font-size="15" fill="#46636c" font-weight="400">Equal validation budget, new test businesses</text>
+<text x="26" y="205" font-size="15" fill="#14333e" font-weight="600">Scratch</text>
+<rect x="26.00" y="214" width="0.00" height="19" fill="#c57a28" rx="3"/>
+<rect x="26.00" y="214" width="319.84" height="19" fill="#007768" rx="3"/>
+<text x="355.8407824447713" y="229" font-size="15" fill="#14333e" font-weight="400">152.3 ms</text>
+<text x="26" y="272" font-size="15" fill="#14333e" font-weight="600">One warehouse</text>
+<rect x="26.00" y="281" width="127.30" height="19" fill="#c57a28" rx="3"/>
+<rect x="153.30" y="281" width="163.04" height="19" fill="#007768" rx="3"/>
+<text x="326.33465357206296" y="296" font-size="15" fill="#14333e" font-weight="400">138.3 ms</text>
+<text x="26" y="339" font-size="15" fill="#14333e" font-weight="600">Two, four or six</text>
+<rect x="26.00" y="348" width="151.39" height="19" fill="#c57a28" rx="3"/>
+<rect x="177.39" y="348" width="134.87" height="19" fill="#007768" rx="3"/>
+<text x="322.259099317067" y="363" font-size="15" fill="#14333e" font-weight="400">136.3 ms</text>
+<text x="523" y="209" font-size="14" fill="#14333e" font-weight="400">Base stock</text>
+<rect x="690.00" y="195" width="214.00" height="17" fill="#e1e9e5" rx="3"/>
+<rect x="690.00" y="195" width="113.17" height="17" fill="#60788a" rx="3"/>
+<text x="913" y="209" font-size="15" fill="#14333e" font-weight="600">52.9%</text>
+<text x="523" y="246" font-size="14" fill="#14333e" font-weight="400">Backup-aware rule</text>
+<rect x="690.00" y="232" width="214.00" height="17" fill="#e1e9e5" rx="3"/>
+<rect x="690.00" y="232" width="155.59" height="17" fill="#60788a" rx="3"/>
+<text x="913" y="246" font-size="15" fill="#14333e" font-weight="600">72.7%</text>
+<text x="523" y="283" font-size="14" fill="#14333e" font-weight="400">Scratch</text>
+<rect x="690.00" y="269" width="214.00" height="17" fill="#e1e9e5" rx="3"/>
+<rect x="690.00" y="269" width="197.18" height="17" fill="#007768" rx="3"/>
+<text x="913" y="283" font-size="15" fill="#14333e" font-weight="600">92.1%</text>
+<text x="523" y="320" font-size="14" fill="#14333e" font-weight="400">One warehouse</text>
+<rect x="690.00" y="306" width="214.00" height="17" fill="#e1e9e5" rx="3"/>
+<rect x="690.00" y="306" width="199.48" height="17" fill="#007768" rx="3"/>
+<text x="913" y="320" font-size="15" fill="#14333e" font-weight="600">93.2%</text>
+<text x="523" y="357" font-size="14" fill="#14333e" font-weight="400">Two, four or six</text>
+<rect x="690.00" y="343" width="214.00" height="17" fill="#e1e9e5" rx="3"/>
+<rect x="690.00" y="343" width="199.38" height="17" fill="#007768" rx="3"/>
+<text x="913" y="357" font-size="15" fill="#14333e" font-weight="600">93.2%</text>
+<text x="26" y="407" font-size="15" fill="#46636c" font-weight="400">Timing uses the first qualifying checkpoint. The separate service test selects from all checkpoints.</text>
+<text x="26" y="431" font-size="15" fill="#46636c" font-weight="400">Each network must fill 99% of units and deliver 98% on time. Each test uses 2,048 networks.</text>
+</g></svg>
