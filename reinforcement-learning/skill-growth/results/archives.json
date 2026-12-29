@@ -1,0 +1,12 @@
+{
+  "growth-policies.zip": {
+    "sha256": "ecb4bc93a306e79d9c914543df409671c6aa410dea3ed7a08fd7e47c8f76ab72",
+    "bytes": 159064816,
+    "count": 296
+  },
+  "growth-optimizer.zip": {
+    "sha256": "4ca179c6619ee731f1a4b2aa38361d68e1c8f1d58fe3e2698421262d24e998c9",
+    "bytes": 287403054,
+    "count": 162
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "903/full",
+  "seeds": [
+    903,
+    904,
+    905
+  ],
+  "parent": "95dcd5fb48082b7dc3a59162dfc3bdcc5738a745fa1cf736914403c76d51cb3f",
+  "stage": 4,
+  "targets": null,
+  "history": null,
+  "repeat": false,
+  "streams": [
+    104,
+    104,
+    104
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 192,
+  "block": 16,
+  "init_s": 0.0011379019997548312,
+  "train_s": 3.0728832959139254,
+  "run_s": 3.08699616897502,
+  "save_s": 0.009675752982730046,
+  "hashes": {
+    "data.npz": "93fca244cf948cb498b3364a520cb131b9fa9b32c2a6ffcab25008a67e6228e6",
+    "policy.safetensors": "cd35e80a97fcbe2d911d58ae03037c24b8f93ee8ed7b4c84ce34898d286c1d3c",
+    "resume.msgpack": "930cf5bbde186a8c8b8ecf8b67cdc8064d081bb43d5925bbf20452d8c9397675"
+  }
+}

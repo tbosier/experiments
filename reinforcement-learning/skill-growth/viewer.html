@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The next game · Skill growth</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f6f2;color:#192f39;font:16px/1.48 system-ui,sans-serif;font-variant-numeric:tabular-nums}
+main{max-width:1020px;padding:36px 24px 80px;margin:auto}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;letter-spacing:-.04em;margin:10px 0}
+h2{font-size:20px;margin:0 0 8px}p{max-width:75ch;color:#536675;margin:8px 0 20px}
+small{font-weight:700;letter-spacing:.14em;color:#00765f}section{padding:24px;margin:18px 0;border:1px solid #d5dfdf;border-radius:18px;background:white}
+header,.row{display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+header{margin:30px 0 12px}.row{justify-content:space-between}
+select{display:block;margin-top:4px;padding:9px;font:inherit;font-weight:500;background:white;color:inherit;border:1px solid #9fb2bc;border-radius:7px}
+label,output{font-weight:650}input{width:100%;accent-color:#00765f;margin:16px 0}#track{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+.unit{font-size:14px;min-width:0}strong{font-size:20px;display:block}.line{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px}
+table{width:100%;border-collapse:collapse;font-size:15px;white-space:nowrap}th,td{text-align:right;padding:10px;border-bottom:1px solid #eceded}
+td:first-child,th:first-child{text-align:left;padding-left:0}.scroll{overflow:auto}.note{font-size:14px;line-height:1.5;margin:14px 0 0}
+svg{width:100%;display:block;overflow:visible}svg text{fill:#526876;font:15px system-ui,sans-serif}
+#history{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;gap:6px}
+.bar{height:100px;display:flex;align-items:flex-end;background:#edf3ef;border-radius:4px;overflow:hidden;margin:6px 0}
+.bar i{width:100%;background:#087563}#history b{font-size:15px}#history span{font-size:14px}
+@media(max-width:700px){main{padding:22px 12px}section{padding:14px}header{gap:10px}select{font-size:14px}#track{grid-template-columns:repeat(3,1fr);gap:10px}#history b,#history span{font-size:12px}
+svg text{font-size:20px}.unit{font-size:13px}td,th{padding:8px}#history{gap:3px}}
+</style>
+<main>
+<small>RECURRENT PPO &nbsp; / &nbsp; 24 DRILLS + 9 GAMES</small>
+<h1>How much practice does the next game need?</h1>
+<p>Choose a game and move through training. Each line starts from a different education. The first six exercises repeated four times cost the same as the full set of 24.</p>
+<header><label>Game<select id="game"><option value="0">All nine games</option></select></label>
+<label>Student<select id="seed"><option value="0">All six seeds</option></select></label></header>
+<section>
+<div class="row"><h2>Success during practice</h2><output for="step" id="read"></output></div>
+<svg viewBox="0 0 820 294" id="plot" role="img" aria-label="Validation success versus game updates for each preparation"></svg>
+<input type="range" aria-label="PPO updates on this game" id="step" min="0" max="160" value="32" step="16">
+<div id="track" aria-live="polite"></div>
+<p class="note">Each point tests 96 validation layouts. The dashed line is the 80% pass threshold. Two consecutive checks must clear it. A student already over the line needs at least 16 updates to confirm.</p>
+</section>
+<section>
+<h2>What did the training cost?</h2>
+<div class="scroll"><table><thead><tr><th>Practice</th><th>Before</th><th>Passes</th><th>Game updates</th><th>Game time</th><th>At 160</th><th>Prep + games</th></tr></thead><tbody id="cost"></tbody></table></div>
+<p class="note">Before and final scores use separate test maps. Game updates and seconds are averages, capped at 160 updates even for misses. The last column pays for preparation once plus each selected game, in actions per student. Independent copies learn each new game. Three students train in parallel on an RTX 5090.</p>
+</section>
+<section>
+<h2>How much history helps?</h2>
+<p>The same students after 24 drills, before practice. We limited how many observations the network could recall. The previous action stays visible. This diagnostic averages all six seeds for the selected game.</p>
+<div id="history"></div>
+<p class="note">The numbers below the bars count observations. Full memory lasts until success or the 160-move timeout. No student was retrained with a shortened memory.</p>
+</section>
+</main>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id),pct=v=>(100*v).toFixed(1)+'%',num=v=>Math.round(v).toLocaleString('en-US');
+for(const [id,name] of Object.entries(data.games))el('game').add(new Option(name,id));
+for(const s of data.seeds)el('seed').add(new Option('Seed '+s,s));
+function draw(){
+ const game=+el('game').value,seed=+el('seed').value,step=+el('step').value;
+ const sel=data.rows.filter(r=>(!game||r[0]===game)&&(!seed||r[1]===seed));
+ const x=i=>61+73*i,y=f=>248-226*f;
+ let svg='',track='',cost='';
+ el('read').textContent=step+' updates · '+num(step*8192)+' actions';
+ for(const p of [0,.2,.4,.6,.8,1]){
+ svg+='<path d="M61 '+y(p)+'H791" stroke="'+(p===.8?'#9e603a" stroke-dasharray="5 6':'#dce3e3')+'"/><text x="53" y="'+(y(p)+5)+'" text-anchor="end">'+Math.round(p*100)+'%</text>';
+ }
+ for(let i=0;i<=10;i+=2)svg+='<text x="'+x(i)+'" y="279" text-anchor="middle">'+16*i+'</text>';
+ svg+='<path d="M'+x(step/16)+' 20V248" stroke="#232f39" opacity=".55"/>';
+ data.labels.forEach((name,id)=>{
+   const rows=sel.filter(r=>r[2]===id),mean=f=>rows.reduce((a,r)=>a+f(r),0)/rows.length;
+   const color=data.colors[id],line='<span class="line" style="background:'+color+'"></span>'+name;
+   const series=Array.from({length:11},(_,i)=>mean(r=>r[9][i]));
+   svg+='<polyline points="'+series.map((v,i)=>x(i)+','+y(v)).join(' ')+'" stroke="'+color+'" stroke-width="3.2" stroke-linejoin="round" fill="none" '+(id===5?'stroke-dasharray="9 4"':'')+'/>';
+   svg+='<circle cx="'+x(step/16)+'" cy="'+y(series[step/16])+'" r="5" fill="'+color+'" stroke="white"/>';
+   track+='<div class="unit">'+line+'<strong>'+pct(series[step/16])+'</strong></div>';
+   const values=[line,pct(mean(r=>r[3])),rows.filter(r=>r[4]).length+'/'+rows.length,mean(r=>r[5]).toFixed(1),mean(r=>r[6]).toFixed(2)+' s',pct(mean(r=>r[7])),num(8192*(mean(r=>r[8])+mean(r=>r[5])*(game?1:9)))];
+   cost+='<tr>'+values.map(v=>'<td>'+v+'</td>').join('')+'</tr>';
+ });
+ el('plot').innerHTML=svg;el('track').innerHTML=track;el('cost').innerHTML=cost;
+ el('history').innerHTML=data.windows[game].map((v,i)=>'<div><b>'+pct(v)+'</b><div class="bar"><i style="height:'+v*100+'%"></i></div><span>'+[1,2,4,8,16,32,'Full'][i]+'</span></div>').join('');
+}
+for(const id of ['step','seed','game'])el(id).addEventListener('input',draw);
+draw();
+</script></html>

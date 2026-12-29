@@ -1,0 +1,3601 @@
+seed,arm,stage,position,lesson,name,taught,success,mastered
+701,six,1,0,0,Reach a marker,1,1.0,1
+701,six,1,0,1,Pick up a parcel,1,1.0,1
+701,six,1,0,2,Open a shutter,1,1.0,1
+701,six,1,0,3,Press a switch,1,1.0,1
+701,six,1,0,4,Deposit carried cargo,1,1.0,1
+701,six,1,0,5,Clear a passage,1,1.0,1
+701,six,1,0,6,Detour around pillars,0,0.796875,0
+701,six,1,0,7,Exchange an unwanted item,0,0.0,0
+701,six,1,0,8,Unlock with a carried key,0,1.0,1
+701,six,1,0,9,Activate both switches,0,1.0,1
+701,six,1,0,10,Collect and deposit cargo,0,0.21875,0
+701,six,1,0,11,Clear passage and navigate,0,0.46875,0
+701,six,1,0,12,Walk through an arch,0,0.078125,0
+701,six,1,0,13,Pick the parcel among decoys,0,0.453125,0
+701,six,1,0,14,Find a key and unlock,0,0.703125,0
+701,six,1,0,15,Find a switch beyond an arch,0,0.046875,0
+701,six,1,0,16,Exchange then deliver cargo,0,0.0,0
+701,six,1,0,17,Clear passage and exchange,0,0.0,0
+701,six,1,0,18,Open shutter and navigate,0,0.1875,0
+701,six,1,0,19,Fetch a parcel beyond an arch,0,0.15625,0
+701,six,1,0,20,Free a pocket and find the key,0,0.0,0
+701,six,1,0,21,Activate switches in both rooms,0,0.0625,0
+701,six,1,0,22,Carry cargo through an arch,0,0.125,0
+701,six,1,0,23,Clear the front of a shutter,0,1.0,1
+702,six,1,0,0,Reach a marker,1,1.0,1
+702,six,1,0,1,Pick up a parcel,1,1.0,1
+702,six,1,0,2,Open a shutter,1,1.0,1
+702,six,1,0,3,Press a switch,1,1.0,1
+702,six,1,0,4,Deposit carried cargo,1,1.0,1
+702,six,1,0,5,Clear a passage,1,1.0,1
+702,six,1,0,6,Detour around pillars,0,0.8125,1
+702,six,1,0,7,Exchange an unwanted item,0,0.0,0
+702,six,1,0,8,Unlock with a carried key,0,0.875,1
+702,six,1,0,9,Activate both switches,0,1.0,1
+702,six,1,0,10,Collect and deposit cargo,0,0.203125,0
+702,six,1,0,11,Clear passage and navigate,0,0.3125,0
+702,six,1,0,12,Walk through an arch,0,0.09375,0
+702,six,1,0,13,Pick the parcel among decoys,0,0.421875,0
+702,six,1,0,14,Find a key and unlock,0,0.84375,1
+702,six,1,0,15,Find a switch beyond an arch,0,0.109375,0
+702,six,1,0,16,Exchange then deliver cargo,0,0.0,0
+702,six,1,0,17,Clear passage and exchange,0,0.0,0
+702,six,1,0,18,Open shutter and navigate,0,0.171875,0
+702,six,1,0,19,Fetch a parcel beyond an arch,0,0.171875,0
+702,six,1,0,20,Free a pocket and find the key,0,0.0,0
+702,six,1,0,21,Activate switches in both rooms,0,0.09375,0
+702,six,1,0,22,Carry cargo through an arch,0,0.125,0
+702,six,1,0,23,Clear the front of a shutter,0,1.0,1
+703,six,1,0,0,Reach a marker,1,1.0,1
+703,six,1,0,1,Pick up a parcel,1,1.0,1
+703,six,1,0,2,Open a shutter,1,1.0,1
+703,six,1,0,3,Press a switch,1,1.0,1
+703,six,1,0,4,Deposit carried cargo,1,1.0,1
+703,six,1,0,5,Clear a passage,1,1.0,1
+703,six,1,0,6,Detour around pillars,0,0.796875,0
+703,six,1,0,7,Exchange an unwanted item,0,0.0,0
+703,six,1,0,8,Unlock with a carried key,0,0.109375,0
+703,six,1,0,9,Activate both switches,0,0.921875,1
+703,six,1,0,10,Collect and deposit cargo,0,0.40625,0
+703,six,1,0,11,Clear passage and navigate,0,0.21875,0
+703,six,1,0,12,Walk through an arch,0,0.09375,0
+703,six,1,0,13,Pick the parcel among decoys,0,0.515625,0
+703,six,1,0,14,Find a key and unlock,0,0.078125,0
+703,six,1,0,15,Find a switch beyond an arch,0,0.125,0
+703,six,1,0,16,Exchange then deliver cargo,0,0.0,0
+703,six,1,0,17,Clear passage and exchange,0,0.0,0
+703,six,1,0,18,Open shutter and navigate,0,0.21875,0
+703,six,1,0,19,Fetch a parcel beyond an arch,0,0.15625,0
+703,six,1,0,20,Free a pocket and find the key,0,0.0,0
+703,six,1,0,21,Activate switches in both rooms,0,0.125,0
+703,six,1,0,22,Carry cargo through an arch,0,0.046875,0
+703,six,1,0,23,Clear the front of a shutter,0,0.96875,1
+701,twelve,2,0,0,Reach a marker,1,1.0,1
+701,twelve,2,0,1,Pick up a parcel,1,1.0,1
+701,twelve,2,0,2,Open a shutter,1,1.0,1
+701,twelve,2,0,3,Press a switch,1,1.0,1
+701,twelve,2,0,4,Deposit carried cargo,1,1.0,1
+701,twelve,2,0,5,Clear a passage,1,1.0,1
+701,twelve,2,0,6,Detour around pillars,1,1.0,1
+701,twelve,2,0,7,Exchange an unwanted item,1,0.015625,0
+701,twelve,2,0,8,Unlock with a carried key,1,1.0,1
+701,twelve,2,0,9,Activate both switches,1,1.0,1
+701,twelve,2,0,10,Collect and deposit cargo,1,1.0,1
+701,twelve,2,0,11,Clear passage and navigate,1,0.671875,0
+701,twelve,2,0,12,Walk through an arch,0,0.171875,0
+701,twelve,2,0,13,Pick the parcel among decoys,0,0.46875,0
+701,twelve,2,0,14,Find a key and unlock,0,0.859375,1
+701,twelve,2,0,15,Find a switch beyond an arch,0,0.09375,0
+701,twelve,2,0,16,Exchange then deliver cargo,0,0.0,0
+701,twelve,2,0,17,Clear passage and exchange,0,0.0,0
+701,twelve,2,0,18,Open shutter and navigate,0,0.375,0
+701,twelve,2,0,19,Fetch a parcel beyond an arch,0,0.125,0
+701,twelve,2,0,20,Free a pocket and find the key,0,0.0,0
+701,twelve,2,0,21,Activate switches in both rooms,0,0.125,0
+701,twelve,2,0,22,Carry cargo through an arch,0,0.078125,0
+701,twelve,2,0,23,Clear the front of a shutter,0,1.0,1
+702,twelve,2,0,0,Reach a marker,1,1.0,1
+702,twelve,2,0,1,Pick up a parcel,1,1.0,1
+702,twelve,2,0,2,Open a shutter,1,1.0,1
+702,twelve,2,0,3,Press a switch,1,1.0,1
+702,twelve,2,0,4,Deposit carried cargo,1,1.0,1
+702,twelve,2,0,5,Clear a passage,1,1.0,1
+702,twelve,2,0,6,Detour around pillars,1,1.0,1
+702,twelve,2,0,7,Exchange an unwanted item,1,0.8125,1
+702,twelve,2,0,8,Unlock with a carried key,1,1.0,1
+702,twelve,2,0,9,Activate both switches,1,1.0,1
+702,twelve,2,0,10,Collect and deposit cargo,1,0.9375,1
+702,twelve,2,0,11,Clear passage and navigate,1,0.765625,0
+702,twelve,2,0,12,Walk through an arch,0,0.359375,0
+702,twelve,2,0,13,Pick the parcel among decoys,0,0.875,1
+702,twelve,2,0,14,Find a key and unlock,0,0.9375,1
+702,twelve,2,0,15,Find a switch beyond an arch,0,0.21875,0
+702,twelve,2,0,16,Exchange then deliver cargo,0,0.109375,0
+702,twelve,2,0,17,Clear passage and exchange,0,0.578125,0
+702,twelve,2,0,18,Open shutter and navigate,0,0.40625,0
+702,twelve,2,0,19,Fetch a parcel beyond an arch,0,0.4375,0
+702,twelve,2,0,20,Free a pocket and find the key,0,0.046875,0
+702,twelve,2,0,21,Activate switches in both rooms,0,0.203125,0
+702,twelve,2,0,22,Carry cargo through an arch,0,0.078125,0
+702,twelve,2,0,23,Clear the front of a shutter,0,1.0,1
+703,twelve,2,0,0,Reach a marker,1,1.0,1
+703,twelve,2,0,1,Pick up a parcel,1,1.0,1
+703,twelve,2,0,2,Open a shutter,1,1.0,1
+703,twelve,2,0,3,Press a switch,1,1.0,1
+703,twelve,2,0,4,Deposit carried cargo,1,1.0,1
+703,twelve,2,0,5,Clear a passage,1,1.0,1
+703,twelve,2,0,6,Detour around pillars,0,0.9375,1
+703,twelve,2,0,7,Exchange an unwanted item,0,1.0,1
+703,twelve,2,0,8,Unlock with a carried key,0,1.0,1
+703,twelve,2,0,9,Activate both switches,0,0.984375,1
+703,twelve,2,0,10,Collect and deposit cargo,0,0.453125,0
+703,twelve,2,0,11,Clear passage and navigate,0,1.0,1
+703,twelve,2,0,12,Walk through an arch,1,1.0,1
+703,twelve,2,0,13,Pick the parcel among decoys,1,1.0,1
+703,twelve,2,0,14,Find a key and unlock,1,1.0,1
+703,twelve,2,0,15,Find a switch beyond an arch,1,1.0,1
+703,twelve,2,0,16,Exchange then deliver cargo,1,0.265625,0
+703,twelve,2,0,17,Clear passage and exchange,1,1.0,1
+703,twelve,2,0,18,Open shutter and navigate,0,0.90625,1
+703,twelve,2,0,19,Fetch a parcel beyond an arch,0,0.953125,1
+703,twelve,2,0,20,Free a pocket and find the key,0,0.578125,0
+703,twelve,2,0,21,Activate switches in both rooms,0,1.0,1
+703,twelve,2,0,22,Carry cargo through an arch,0,1.0,1
+703,twelve,2,0,23,Clear the front of a shutter,0,1.0,1
+701,eighteen,3,0,0,Reach a marker,1,1.0,1
+701,eighteen,3,0,1,Pick up a parcel,1,1.0,1
+701,eighteen,3,0,2,Open a shutter,1,1.0,1
+701,eighteen,3,0,3,Press a switch,1,1.0,1
+701,eighteen,3,0,4,Deposit carried cargo,1,1.0,1
+701,eighteen,3,0,5,Clear a passage,1,1.0,1
+701,eighteen,3,0,6,Detour around pillars,1,1.0,1
+701,eighteen,3,0,7,Exchange an unwanted item,1,1.0,1
+701,eighteen,3,0,8,Unlock with a carried key,1,1.0,1
+701,eighteen,3,0,9,Activate both switches,1,1.0,1
+701,eighteen,3,0,10,Collect and deposit cargo,1,1.0,1
+701,eighteen,3,0,11,Clear passage and navigate,1,1.0,1
+701,eighteen,3,0,12,Walk through an arch,1,1.0,1
+701,eighteen,3,0,13,Pick the parcel among decoys,1,1.0,1
+701,eighteen,3,0,14,Find a key and unlock,1,1.0,1
+701,eighteen,3,0,15,Find a switch beyond an arch,1,1.0,1
+701,eighteen,3,0,16,Exchange then deliver cargo,1,0.90625,1
+701,eighteen,3,0,17,Clear passage and exchange,1,0.984375,1
+701,eighteen,3,0,18,Open shutter and navigate,0,0.9375,1
+701,eighteen,3,0,19,Fetch a parcel beyond an arch,0,1.0,1
+701,eighteen,3,0,20,Free a pocket and find the key,0,0.890625,1
+701,eighteen,3,0,21,Activate switches in both rooms,0,1.0,1
+701,eighteen,3,0,22,Carry cargo through an arch,0,1.0,1
+701,eighteen,3,0,23,Clear the front of a shutter,0,0.671875,0
+702,eighteen,3,0,0,Reach a marker,1,1.0,1
+702,eighteen,3,0,1,Pick up a parcel,1,1.0,1
+702,eighteen,3,0,2,Open a shutter,1,1.0,1
+702,eighteen,3,0,3,Press a switch,1,1.0,1
+702,eighteen,3,0,4,Deposit carried cargo,1,1.0,1
+702,eighteen,3,0,5,Clear a passage,1,1.0,1
+702,eighteen,3,0,6,Detour around pillars,1,1.0,1
+702,eighteen,3,0,7,Exchange an unwanted item,1,1.0,1
+702,eighteen,3,0,8,Unlock with a carried key,1,1.0,1
+702,eighteen,3,0,9,Activate both switches,1,1.0,1
+702,eighteen,3,0,10,Collect and deposit cargo,1,0.9375,1
+702,eighteen,3,0,11,Clear passage and navigate,1,1.0,1
+702,eighteen,3,0,12,Walk through an arch,0,1.0,1
+702,eighteen,3,0,13,Pick the parcel among decoys,0,1.0,1
+702,eighteen,3,0,14,Find a key and unlock,0,1.0,1
+702,eighteen,3,0,15,Find a switch beyond an arch,0,1.0,1
+702,eighteen,3,0,16,Exchange then deliver cargo,0,0.84375,1
+702,eighteen,3,0,17,Clear passage and exchange,0,0.9375,1
+702,eighteen,3,0,18,Open shutter and navigate,1,1.0,1
+702,eighteen,3,0,19,Fetch a parcel beyond an arch,1,1.0,1
+702,eighteen,3,0,20,Free a pocket and find the key,1,0.953125,1
+702,eighteen,3,0,21,Activate switches in both rooms,1,1.0,1
+702,eighteen,3,0,22,Carry cargo through an arch,1,1.0,1
+702,eighteen,3,0,23,Clear the front of a shutter,1,1.0,1
+703,eighteen,3,0,0,Reach a marker,1,1.0,1
+703,eighteen,3,0,1,Pick up a parcel,1,1.0,1
+703,eighteen,3,0,2,Open a shutter,1,1.0,1
+703,eighteen,3,0,3,Press a switch,1,1.0,1
+703,eighteen,3,0,4,Deposit carried cargo,1,1.0,1
+703,eighteen,3,0,5,Clear a passage,1,1.0,1
+703,eighteen,3,0,6,Detour around pillars,1,1.0,1
+703,eighteen,3,0,7,Exchange an unwanted item,1,1.0,1
+703,eighteen,3,0,8,Unlock with a carried key,1,1.0,1
+703,eighteen,3,0,9,Activate both switches,1,1.0,1
+703,eighteen,3,0,10,Collect and deposit cargo,1,1.0,1
+703,eighteen,3,0,11,Clear passage and navigate,1,1.0,1
+703,eighteen,3,0,12,Walk through an arch,1,1.0,1
+703,eighteen,3,0,13,Pick the parcel among decoys,1,1.0,1
+703,eighteen,3,0,14,Find a key and unlock,1,1.0,1
+703,eighteen,3,0,15,Find a switch beyond an arch,1,1.0,1
+703,eighteen,3,0,16,Exchange then deliver cargo,1,1.0,1
+703,eighteen,3,0,17,Clear passage and exchange,1,1.0,1
+703,eighteen,3,0,18,Open shutter and navigate,0,0.78125,0
+703,eighteen,3,0,19,Fetch a parcel beyond an arch,0,0.984375,1
+703,eighteen,3,0,20,Free a pocket and find the key,0,0.96875,1
+703,eighteen,3,0,21,Activate switches in both rooms,0,1.0,1
+703,eighteen,3,0,22,Carry cargo through an arch,0,1.0,1
+703,eighteen,3,0,23,Clear the front of a shutter,0,1.0,1
+701,full,4,0,0,Reach a marker,1,1.0,1
+701,full,4,0,1,Pick up a parcel,1,1.0,1
+701,full,4,0,2,Open a shutter,1,1.0,1
+701,full,4,0,3,Press a switch,1,1.0,1
+701,full,4,0,4,Deposit carried cargo,1,1.0,1
+701,full,4,0,5,Clear a passage,1,1.0,1
+701,full,4,0,6,Detour around pillars,1,1.0,1
+701,full,4,0,7,Exchange an unwanted item,1,1.0,1
+701,full,4,0,8,Unlock with a carried key,1,1.0,1
+701,full,4,0,9,Activate both switches,1,1.0,1
+701,full,4,0,10,Collect and deposit cargo,1,1.0,1
+701,full,4,0,11,Clear passage and navigate,1,1.0,1
+701,full,4,0,12,Walk through an arch,1,1.0,1
+701,full,4,0,13,Pick the parcel among decoys,1,1.0,1
+701,full,4,0,14,Find a key and unlock,1,1.0,1
+701,full,4,0,15,Find a switch beyond an arch,1,1.0,1
+701,full,4,0,16,Exchange then deliver cargo,1,0.984375,1
+701,full,4,0,17,Clear passage and exchange,1,1.0,1
+701,full,4,0,18,Open shutter and navigate,1,1.0,1
+701,full,4,0,19,Fetch a parcel beyond an arch,1,1.0,1
+701,full,4,0,20,Free a pocket and find the key,1,0.984375,1
+701,full,4,0,21,Activate switches in both rooms,1,1.0,1
+701,full,4,0,22,Carry cargo through an arch,1,1.0,1
+701,full,4,0,23,Clear the front of a shutter,1,1.0,1
+702,full,4,0,0,Reach a marker,1,1.0,1
+702,full,4,0,1,Pick up a parcel,1,1.0,1
+702,full,4,0,2,Open a shutter,1,1.0,1
+702,full,4,0,3,Press a switch,1,1.0,1
+702,full,4,0,4,Deposit carried cargo,1,1.0,1
+702,full,4,0,5,Clear a passage,1,1.0,1
+702,full,4,0,6,Detour around pillars,1,1.0,1
+702,full,4,0,7,Exchange an unwanted item,1,1.0,1
+702,full,4,0,8,Unlock with a carried key,1,1.0,1
+702,full,4,0,9,Activate both switches,1,1.0,1
+702,full,4,0,10,Collect and deposit cargo,1,1.0,1
+702,full,4,0,11,Clear passage and navigate,1,1.0,1
+702,full,4,0,12,Walk through an arch,1,1.0,1
+702,full,4,0,13,Pick the parcel among decoys,1,1.0,1
+702,full,4,0,14,Find a key and unlock,1,1.0,1
+702,full,4,0,15,Find a switch beyond an arch,1,1.0,1
+702,full,4,0,16,Exchange then deliver cargo,1,1.0,1
+702,full,4,0,17,Clear passage and exchange,1,1.0,1
+702,full,4,0,18,Open shutter and navigate,1,1.0,1
+702,full,4,0,19,Fetch a parcel beyond an arch,1,1.0,1
+702,full,4,0,20,Free a pocket and find the key,1,0.984375,1
+702,full,4,0,21,Activate switches in both rooms,1,1.0,1
+702,full,4,0,22,Carry cargo through an arch,1,1.0,1
+702,full,4,0,23,Clear the front of a shutter,1,1.0,1
+703,full,4,0,0,Reach a marker,1,1.0,1
+703,full,4,0,1,Pick up a parcel,1,1.0,1
+703,full,4,0,2,Open a shutter,1,1.0,1
+703,full,4,0,3,Press a switch,1,1.0,1
+703,full,4,0,4,Deposit carried cargo,1,1.0,1
+703,full,4,0,5,Clear a passage,1,1.0,1
+703,full,4,0,6,Detour around pillars,1,1.0,1
+703,full,4,0,7,Exchange an unwanted item,1,1.0,1
+703,full,4,0,8,Unlock with a carried key,1,1.0,1
+703,full,4,0,9,Activate both switches,1,1.0,1
+703,full,4,0,10,Collect and deposit cargo,1,1.0,1
+703,full,4,0,11,Clear passage and navigate,1,1.0,1
+703,full,4,0,12,Walk through an arch,1,1.0,1
+703,full,4,0,13,Pick the parcel among decoys,1,1.0,1
+703,full,4,0,14,Find a key and unlock,1,1.0,1
+703,full,4,0,15,Find a switch beyond an arch,1,1.0,1
+703,full,4,0,16,Exchange then deliver cargo,1,1.0,1
+703,full,4,0,17,Clear passage and exchange,1,1.0,1
+703,full,4,0,18,Open shutter and navigate,1,1.0,1
+703,full,4,0,19,Fetch a parcel beyond an arch,1,1.0,1
+703,full,4,0,20,Free a pocket and find the key,1,0.984375,1
+703,full,4,0,21,Activate switches in both rooms,1,1.0,1
+703,full,4,0,22,Carry cargo through an arch,1,1.0,1
+703,full,4,0,23,Clear the front of a shutter,1,1.0,1
+701,repeat2,2,0,0,Reach a marker,1,1.0,1
+701,repeat2,2,0,1,Pick up a parcel,1,1.0,1
+701,repeat2,2,0,2,Open a shutter,1,1.0,1
+701,repeat2,2,0,3,Press a switch,1,1.0,1
+701,repeat2,2,0,4,Deposit carried cargo,1,1.0,1
+701,repeat2,2,0,5,Clear a passage,1,1.0,1
+701,repeat2,2,0,6,Detour around pillars,0,0.8125,1
+701,repeat2,2,0,7,Exchange an unwanted item,0,0.0,0
+701,repeat2,2,0,8,Unlock with a carried key,0,1.0,1
+701,repeat2,2,0,9,Activate both switches,0,0.9375,1
+701,repeat2,2,0,10,Collect and deposit cargo,0,0.140625,0
+701,repeat2,2,0,11,Clear passage and navigate,0,0.359375,0
+701,repeat2,2,0,12,Walk through an arch,0,0.09375,0
+701,repeat2,2,0,13,Pick the parcel among decoys,0,0.453125,0
+701,repeat2,2,0,14,Find a key and unlock,0,0.453125,0
+701,repeat2,2,0,15,Find a switch beyond an arch,0,0.046875,0
+701,repeat2,2,0,16,Exchange then deliver cargo,0,0.0,0
+701,repeat2,2,0,17,Clear passage and exchange,0,0.0,0
+701,repeat2,2,0,18,Open shutter and navigate,0,0.078125,0
+701,repeat2,2,0,19,Fetch a parcel beyond an arch,0,0.140625,0
+701,repeat2,2,0,20,Free a pocket and find the key,0,0.0,0
+701,repeat2,2,0,21,Activate switches in both rooms,0,0.078125,0
+701,repeat2,2,0,22,Carry cargo through an arch,0,0.125,0
+701,repeat2,2,0,23,Clear the front of a shutter,0,0.75,0
+702,repeat2,2,0,0,Reach a marker,1,1.0,1
+702,repeat2,2,0,1,Pick up a parcel,1,1.0,1
+702,repeat2,2,0,2,Open a shutter,1,1.0,1
+702,repeat2,2,0,3,Press a switch,1,1.0,1
+702,repeat2,2,0,4,Deposit carried cargo,1,1.0,1
+702,repeat2,2,0,5,Clear a passage,1,1.0,1
+702,repeat2,2,0,6,Detour around pillars,0,0.8125,1
+702,repeat2,2,0,7,Exchange an unwanted item,0,0.0,0
+702,repeat2,2,0,8,Unlock with a carried key,0,0.90625,1
+702,repeat2,2,0,9,Activate both switches,0,0.96875,1
+702,repeat2,2,0,10,Collect and deposit cargo,0,0.171875,0
+702,repeat2,2,0,11,Clear passage and navigate,0,0.359375,0
+702,repeat2,2,0,12,Walk through an arch,0,0.078125,0
+702,repeat2,2,0,13,Pick the parcel among decoys,0,0.546875,0
+702,repeat2,2,0,14,Find a key and unlock,0,0.734375,0
+702,repeat2,2,0,15,Find a switch beyond an arch,0,0.09375,0
+702,repeat2,2,0,16,Exchange then deliver cargo,0,0.0,0
+702,repeat2,2,0,17,Clear passage and exchange,0,0.0,0
+702,repeat2,2,0,18,Open shutter and navigate,0,0.15625,0
+702,repeat2,2,0,19,Fetch a parcel beyond an arch,0,0.109375,0
+702,repeat2,2,0,20,Free a pocket and find the key,0,0.0,0
+702,repeat2,2,0,21,Activate switches in both rooms,0,0.125,0
+702,repeat2,2,0,22,Carry cargo through an arch,0,0.109375,0
+702,repeat2,2,0,23,Clear the front of a shutter,0,0.859375,1
+703,repeat2,2,0,0,Reach a marker,1,1.0,1
+703,repeat2,2,0,1,Pick up a parcel,1,1.0,1
+703,repeat2,2,0,2,Open a shutter,1,1.0,1
+703,repeat2,2,0,3,Press a switch,1,1.0,1
+703,repeat2,2,0,4,Deposit carried cargo,1,1.0,1
+703,repeat2,2,0,5,Clear a passage,1,1.0,1
+703,repeat2,2,0,6,Detour around pillars,0,0.796875,0
+703,repeat2,2,0,7,Exchange an unwanted item,0,0.0,0
+703,repeat2,2,0,8,Unlock with a carried key,0,0.0625,0
+703,repeat2,2,0,9,Activate both switches,0,0.921875,1
+703,repeat2,2,0,10,Collect and deposit cargo,0,0.625,0
+703,repeat2,2,0,11,Clear passage and navigate,0,0.15625,0
+703,repeat2,2,0,12,Walk through an arch,0,0.109375,0
+703,repeat2,2,0,13,Pick the parcel among decoys,0,0.5625,0
+703,repeat2,2,0,14,Find a key and unlock,0,0.0625,0
+703,repeat2,2,0,15,Find a switch beyond an arch,0,0.109375,0
+703,repeat2,2,0,16,Exchange then deliver cargo,0,0.0,0
+703,repeat2,2,0,17,Clear passage and exchange,0,0.0,0
+703,repeat2,2,0,18,Open shutter and navigate,0,0.21875,0
+703,repeat2,2,0,19,Fetch a parcel beyond an arch,0,0.140625,0
+703,repeat2,2,0,20,Free a pocket and find the key,0,0.0,0
+703,repeat2,2,0,21,Activate switches in both rooms,0,0.09375,0
+703,repeat2,2,0,22,Carry cargo through an arch,0,0.078125,0
+703,repeat2,2,0,23,Clear the front of a shutter,0,0.984375,1
+701,repeat3,3,0,0,Reach a marker,1,1.0,1
+701,repeat3,3,0,1,Pick up a parcel,1,1.0,1
+701,repeat3,3,0,2,Open a shutter,1,1.0,1
+701,repeat3,3,0,3,Press a switch,1,1.0,1
+701,repeat3,3,0,4,Deposit carried cargo,1,1.0,1
+701,repeat3,3,0,5,Clear a passage,1,1.0,1
+701,repeat3,3,0,6,Detour around pillars,0,0.8125,1
+701,repeat3,3,0,7,Exchange an unwanted item,0,0.0,0
+701,repeat3,3,0,8,Unlock with a carried key,0,0.984375,1
+701,repeat3,3,0,9,Activate both switches,0,0.953125,1
+701,repeat3,3,0,10,Collect and deposit cargo,0,0.125,0
+701,repeat3,3,0,11,Clear passage and navigate,0,0.5,0
+701,repeat3,3,0,12,Walk through an arch,0,0.109375,0
+701,repeat3,3,0,13,Pick the parcel among decoys,0,0.453125,0
+701,repeat3,3,0,14,Find a key and unlock,0,0.5625,0
+701,repeat3,3,0,15,Find a switch beyond an arch,0,0.046875,0
+701,repeat3,3,0,16,Exchange then deliver cargo,0,0.0,0
+701,repeat3,3,0,17,Clear passage and exchange,0,0.0,0
+701,repeat3,3,0,18,Open shutter and navigate,0,0.09375,0
+701,repeat3,3,0,19,Fetch a parcel beyond an arch,0,0.15625,0
+701,repeat3,3,0,20,Free a pocket and find the key,0,0.0,0
+701,repeat3,3,0,21,Activate switches in both rooms,0,0.0625,0
+701,repeat3,3,0,22,Carry cargo through an arch,0,0.140625,0
+701,repeat3,3,0,23,Clear the front of a shutter,0,0.875,1
+702,repeat3,3,0,0,Reach a marker,1,1.0,1
+702,repeat3,3,0,1,Pick up a parcel,1,1.0,1
+702,repeat3,3,0,2,Open a shutter,1,1.0,1
+702,repeat3,3,0,3,Press a switch,1,1.0,1
+702,repeat3,3,0,4,Deposit carried cargo,1,1.0,1
+702,repeat3,3,0,5,Clear a passage,1,1.0,1
+702,repeat3,3,0,6,Detour around pillars,0,0.8125,1
+702,repeat3,3,0,7,Exchange an unwanted item,0,0.0,0
+702,repeat3,3,0,8,Unlock with a carried key,0,0.796875,0
+702,repeat3,3,0,9,Activate both switches,0,0.765625,0
+702,repeat3,3,0,10,Collect and deposit cargo,0,0.203125,0
+702,repeat3,3,0,11,Clear passage and navigate,0,0.3125,0
+702,repeat3,3,0,12,Walk through an arch,0,0.0625,0
+702,repeat3,3,0,13,Pick the parcel among decoys,0,0.515625,0
+702,repeat3,3,0,14,Find a key and unlock,0,0.703125,0
+702,repeat3,3,0,15,Find a switch beyond an arch,0,0.078125,0
+702,repeat3,3,0,16,Exchange then deliver cargo,0,0.0,0
+702,repeat3,3,0,17,Clear passage and exchange,0,0.0,0
+702,repeat3,3,0,18,Open shutter and navigate,0,0.125,0
+702,repeat3,3,0,19,Fetch a parcel beyond an arch,0,0.109375,0
+702,repeat3,3,0,20,Free a pocket and find the key,0,0.0,0
+702,repeat3,3,0,21,Activate switches in both rooms,0,0.078125,0
+702,repeat3,3,0,22,Carry cargo through an arch,0,0.109375,0
+702,repeat3,3,0,23,Clear the front of a shutter,0,0.796875,0
+703,repeat3,3,0,0,Reach a marker,1,1.0,1
+703,repeat3,3,0,1,Pick up a parcel,1,1.0,1
+703,repeat3,3,0,2,Open a shutter,1,1.0,1
+703,repeat3,3,0,3,Press a switch,1,1.0,1
+703,repeat3,3,0,4,Deposit carried cargo,1,1.0,1
+703,repeat3,3,0,5,Clear a passage,1,1.0,1
+703,repeat3,3,0,6,Detour around pillars,0,0.828125,1
+703,repeat3,3,0,7,Exchange an unwanted item,0,0.0,0
+703,repeat3,3,0,8,Unlock with a carried key,0,0.03125,0
+703,repeat3,3,0,9,Activate both switches,0,0.828125,1
+703,repeat3,3,0,10,Collect and deposit cargo,0,0.484375,0
+703,repeat3,3,0,11,Clear passage and navigate,0,0.15625,0
+703,repeat3,3,0,12,Walk through an arch,0,0.09375,0
+703,repeat3,3,0,13,Pick the parcel among decoys,0,0.546875,0
+703,repeat3,3,0,14,Find a key and unlock,0,0.0,0
+703,repeat3,3,0,15,Find a switch beyond an arch,0,0.09375,0
+703,repeat3,3,0,16,Exchange then deliver cargo,0,0.0,0
+703,repeat3,3,0,17,Clear passage and exchange,0,0.0,0
+703,repeat3,3,0,18,Open shutter and navigate,0,0.203125,0
+703,repeat3,3,0,19,Fetch a parcel beyond an arch,0,0.09375,0
+703,repeat3,3,0,20,Free a pocket and find the key,0,0.0,0
+703,repeat3,3,0,21,Activate switches in both rooms,0,0.109375,0
+703,repeat3,3,0,22,Carry cargo through an arch,0,0.03125,0
+703,repeat3,3,0,23,Clear the front of a shutter,0,0.921875,1
+701,repeat4,4,0,0,Reach a marker,1,1.0,1
+701,repeat4,4,0,1,Pick up a parcel,1,1.0,1
+701,repeat4,4,0,2,Open a shutter,1,1.0,1
+701,repeat4,4,0,3,Press a switch,1,1.0,1
+701,repeat4,4,0,4,Deposit carried cargo,1,1.0,1
+701,repeat4,4,0,5,Clear a passage,1,1.0,1
+701,repeat4,4,0,6,Detour around pillars,0,0.8125,1
+701,repeat4,4,0,7,Exchange an unwanted item,0,0.0,0
+701,repeat4,4,0,8,Unlock with a carried key,0,0.96875,1
+701,repeat4,4,0,9,Activate both switches,0,0.890625,1
+701,repeat4,4,0,10,Collect and deposit cargo,0,0.09375,0
+701,repeat4,4,0,11,Clear passage and navigate,0,0.390625,0
+701,repeat4,4,0,12,Walk through an arch,0,0.078125,0
+701,repeat4,4,0,13,Pick the parcel among decoys,0,0.375,0
+701,repeat4,4,0,14,Find a key and unlock,0,0.515625,0
+701,repeat4,4,0,15,Find a switch beyond an arch,0,0.0625,0
+701,repeat4,4,0,16,Exchange then deliver cargo,0,0.0,0
+701,repeat4,4,0,17,Clear passage and exchange,0,0.0,0
+701,repeat4,4,0,18,Open shutter and navigate,0,0.125,0
+701,repeat4,4,0,19,Fetch a parcel beyond an arch,0,0.09375,0
+701,repeat4,4,0,20,Free a pocket and find the key,0,0.0,0
+701,repeat4,4,0,21,Activate switches in both rooms,0,0.0625,0
+701,repeat4,4,0,22,Carry cargo through an arch,0,0.140625,0
+701,repeat4,4,0,23,Clear the front of a shutter,0,0.46875,0
+702,repeat4,4,0,0,Reach a marker,1,1.0,1
+702,repeat4,4,0,1,Pick up a parcel,1,1.0,1
+702,repeat4,4,0,2,Open a shutter,1,1.0,1
+702,repeat4,4,0,3,Press a switch,1,1.0,1
+702,repeat4,4,0,4,Deposit carried cargo,1,1.0,1
+702,repeat4,4,0,5,Clear a passage,1,1.0,1
+702,repeat4,4,0,6,Detour around pillars,0,0.8125,1
+702,repeat4,4,0,7,Exchange an unwanted item,0,0.0,0
+702,repeat4,4,0,8,Unlock with a carried key,0,0.734375,0
+702,repeat4,4,0,9,Activate both switches,0,0.796875,0
+702,repeat4,4,0,10,Collect and deposit cargo,0,0.109375,0
+702,repeat4,4,0,11,Clear passage and navigate,0,0.21875,0
+702,repeat4,4,0,12,Walk through an arch,0,0.078125,0
+702,repeat4,4,0,13,Pick the parcel among decoys,0,0.5,0
+702,repeat4,4,0,14,Find a key and unlock,0,0.671875,0
+702,repeat4,4,0,15,Find a switch beyond an arch,0,0.078125,0
+702,repeat4,4,0,16,Exchange then deliver cargo,0,0.0,0
+702,repeat4,4,0,17,Clear passage and exchange,0,0.0,0
+702,repeat4,4,0,18,Open shutter and navigate,0,0.140625,0
+702,repeat4,4,0,19,Fetch a parcel beyond an arch,0,0.125,0
+702,repeat4,4,0,20,Free a pocket and find the key,0,0.0,0
+702,repeat4,4,0,21,Activate switches in both rooms,0,0.109375,0
+702,repeat4,4,0,22,Carry cargo through an arch,0,0.140625,0
+702,repeat4,4,0,23,Clear the front of a shutter,0,0.59375,0
+703,repeat4,4,0,0,Reach a marker,1,1.0,1
+703,repeat4,4,0,1,Pick up a parcel,1,1.0,1
+703,repeat4,4,0,2,Open a shutter,1,1.0,1
+703,repeat4,4,0,3,Press a switch,1,1.0,1
+703,repeat4,4,0,4,Deposit carried cargo,1,1.0,1
+703,repeat4,4,0,5,Clear a passage,1,1.0,1
+703,repeat4,4,0,6,Detour around pillars,0,0.828125,1
+703,repeat4,4,0,7,Exchange an unwanted item,0,0.0,0
+703,repeat4,4,0,8,Unlock with a carried key,0,0.078125,0
+703,repeat4,4,0,9,Activate both switches,0,0.84375,1
+703,repeat4,4,0,10,Collect and deposit cargo,0,0.453125,0
+703,repeat4,4,0,11,Clear passage and navigate,0,0.140625,0
+703,repeat4,4,0,12,Walk through an arch,0,0.09375,0
+703,repeat4,4,0,13,Pick the parcel among decoys,0,0.546875,0
+703,repeat4,4,0,14,Find a key and unlock,0,0.046875,0
+703,repeat4,4,0,15,Find a switch beyond an arch,0,0.09375,0
+703,repeat4,4,0,16,Exchange then deliver cargo,0,0.0,0
+703,repeat4,4,0,17,Clear passage and exchange,0,0.0,0
+703,repeat4,4,0,18,Open shutter and navigate,0,0.15625,0
+703,repeat4,4,0,19,Fetch a parcel beyond an arch,0,0.109375,0
+703,repeat4,4,0,20,Free a pocket and find the key,0,0.0,0
+703,repeat4,4,0,21,Activate switches in both rooms,0,0.078125,0
+703,repeat4,4,0,22,Carry cargo through an arch,0,0.078125,0
+703,repeat4,4,0,23,Clear the front of a shutter,0,0.953125,1
+701,increasing,4,1,0,Reach a marker,1,1.0,1
+701,increasing,4,1,1,Pick up a parcel,1,1.0,1
+701,increasing,4,1,2,Open a shutter,1,1.0,1
+701,increasing,4,1,3,Press a switch,1,1.0,1
+701,increasing,4,1,4,Deposit carried cargo,1,1.0,1
+701,increasing,4,1,5,Clear a passage,1,1.0,1
+701,increasing,4,1,6,Detour around pillars,1,1.0,1
+701,increasing,4,1,7,Exchange an unwanted item,1,1.0,1
+701,increasing,4,1,8,Unlock with a carried key,1,1.0,1
+701,increasing,4,1,9,Activate both switches,1,1.0,1
+701,increasing,4,1,10,Collect and deposit cargo,1,0.984375,1
+701,increasing,4,1,11,Clear passage and navigate,1,1.0,1
+701,increasing,4,1,12,Walk through an arch,1,0.921875,1
+701,increasing,4,1,13,Pick the parcel among decoys,1,1.0,1
+701,increasing,4,1,14,Find a key and unlock,1,1.0,1
+701,increasing,4,1,15,Find a switch beyond an arch,1,0.84375,1
+701,increasing,4,1,16,Exchange then deliver cargo,1,0.984375,1
+701,increasing,4,1,17,Clear passage and exchange,1,0.96875,1
+701,increasing,4,1,18,Open shutter and navigate,1,1.0,1
+701,increasing,4,1,19,Fetch a parcel beyond an arch,1,0.859375,1
+701,increasing,4,1,20,Free a pocket and find the key,1,0.984375,1
+701,increasing,4,1,21,Activate switches in both rooms,1,0.828125,1
+701,increasing,4,1,22,Carry cargo through an arch,1,0.875,1
+701,increasing,4,1,23,Clear the front of a shutter,1,1.0,1
+702,increasing,4,1,0,Reach a marker,1,1.0,1
+702,increasing,4,1,1,Pick up a parcel,1,1.0,1
+702,increasing,4,1,2,Open a shutter,1,1.0,1
+702,increasing,4,1,3,Press a switch,1,1.0,1
+702,increasing,4,1,4,Deposit carried cargo,1,1.0,1
+702,increasing,4,1,5,Clear a passage,1,0.734375,0
+702,increasing,4,1,6,Detour around pillars,1,1.0,1
+702,increasing,4,1,7,Exchange an unwanted item,1,1.0,1
+702,increasing,4,1,8,Unlock with a carried key,1,1.0,1
+702,increasing,4,1,9,Activate both switches,1,1.0,1
+702,increasing,4,1,10,Collect and deposit cargo,1,0.984375,1
+702,increasing,4,1,11,Clear passage and navigate,1,0.84375,1
+702,increasing,4,1,12,Walk through an arch,1,0.9375,1
+702,increasing,4,1,13,Pick the parcel among decoys,1,1.0,1
+702,increasing,4,1,14,Find a key and unlock,1,1.0,1
+702,increasing,4,1,15,Find a switch beyond an arch,1,0.96875,1
+702,increasing,4,1,16,Exchange then deliver cargo,1,1.0,1
+702,increasing,4,1,17,Clear passage and exchange,1,0.953125,1
+702,increasing,4,1,18,Open shutter and navigate,1,1.0,1
+702,increasing,4,1,19,Fetch a parcel beyond an arch,1,0.9375,1
+702,increasing,4,1,20,Free a pocket and find the key,1,0.953125,1
+702,increasing,4,1,21,Activate switches in both rooms,1,0.984375,1
+702,increasing,4,1,22,Carry cargo through an arch,1,0.984375,1
+702,increasing,4,1,23,Clear the front of a shutter,1,1.0,1
+703,increasing,4,1,0,Reach a marker,1,1.0,1
+703,increasing,4,1,1,Pick up a parcel,1,1.0,1
+703,increasing,4,1,2,Open a shutter,1,1.0,1
+703,increasing,4,1,3,Press a switch,1,1.0,1
+703,increasing,4,1,4,Deposit carried cargo,1,1.0,1
+703,increasing,4,1,5,Clear a passage,1,1.0,1
+703,increasing,4,1,6,Detour around pillars,1,1.0,1
+703,increasing,4,1,7,Exchange an unwanted item,1,1.0,1
+703,increasing,4,1,8,Unlock with a carried key,1,1.0,1
+703,increasing,4,1,9,Activate both switches,1,1.0,1
+703,increasing,4,1,10,Collect and deposit cargo,1,0.9375,1
+703,increasing,4,1,11,Clear passage and navigate,1,1.0,1
+703,increasing,4,1,12,Walk through an arch,1,1.0,1
+703,increasing,4,1,13,Pick the parcel among decoys,1,1.0,1
+703,increasing,4,1,14,Find a key and unlock,1,1.0,1
+703,increasing,4,1,15,Find a switch beyond an arch,1,1.0,1
+703,increasing,4,1,16,Exchange then deliver cargo,1,0.96875,1
+703,increasing,4,1,17,Clear passage and exchange,1,1.0,1
+703,increasing,4,1,18,Open shutter and navigate,1,1.0,1
+703,increasing,4,1,19,Fetch a parcel beyond an arch,1,1.0,1
+703,increasing,4,1,20,Free a pocket and find the key,1,0.9375,1
+703,increasing,4,1,21,Activate switches in both rooms,1,1.0,1
+703,increasing,4,1,22,Carry cargo through an arch,1,1.0,1
+703,increasing,4,1,23,Clear the front of a shutter,1,1.0,1
+701,increasing,4,2,0,Reach a marker,1,1.0,1
+701,increasing,4,2,1,Pick up a parcel,1,1.0,1
+701,increasing,4,2,2,Open a shutter,1,1.0,1
+701,increasing,4,2,3,Press a switch,1,1.0,1
+701,increasing,4,2,4,Deposit carried cargo,1,1.0,1
+701,increasing,4,2,5,Clear a passage,1,1.0,1
+701,increasing,4,2,6,Detour around pillars,1,1.0,1
+701,increasing,4,2,7,Exchange an unwanted item,1,1.0,1
+701,increasing,4,2,8,Unlock with a carried key,1,1.0,1
+701,increasing,4,2,9,Activate both switches,1,1.0,1
+701,increasing,4,2,10,Collect and deposit cargo,1,0.953125,1
+701,increasing,4,2,11,Clear passage and navigate,1,1.0,1
+701,increasing,4,2,12,Walk through an arch,1,0.78125,0
+701,increasing,4,2,13,Pick the parcel among decoys,1,1.0,1
+701,increasing,4,2,14,Find a key and unlock,1,1.0,1
+701,increasing,4,2,15,Find a switch beyond an arch,1,0.734375,0
+701,increasing,4,2,16,Exchange then deliver cargo,1,0.90625,1
+701,increasing,4,2,17,Clear passage and exchange,1,0.96875,1
+701,increasing,4,2,18,Open shutter and navigate,1,1.0,1
+701,increasing,4,2,19,Fetch a parcel beyond an arch,1,0.734375,0
+701,increasing,4,2,20,Free a pocket and find the key,1,0.921875,1
+701,increasing,4,2,21,Activate switches in both rooms,1,0.8125,1
+701,increasing,4,2,22,Carry cargo through an arch,1,0.625,0
+701,increasing,4,2,23,Clear the front of a shutter,1,1.0,1
+702,increasing,4,2,0,Reach a marker,1,1.0,1
+702,increasing,4,2,1,Pick up a parcel,1,1.0,1
+702,increasing,4,2,2,Open a shutter,1,1.0,1
+702,increasing,4,2,3,Press a switch,1,1.0,1
+702,increasing,4,2,4,Deposit carried cargo,1,1.0,1
+702,increasing,4,2,5,Clear a passage,1,0.609375,0
+702,increasing,4,2,6,Detour around pillars,1,1.0,1
+702,increasing,4,2,7,Exchange an unwanted item,1,1.0,1
+702,increasing,4,2,8,Unlock with a carried key,1,1.0,1
+702,increasing,4,2,9,Activate both switches,1,1.0,1
+702,increasing,4,2,10,Collect and deposit cargo,1,0.96875,1
+702,increasing,4,2,11,Clear passage and navigate,1,0.765625,0
+702,increasing,4,2,12,Walk through an arch,1,0.90625,1
+702,increasing,4,2,13,Pick the parcel among decoys,1,1.0,1
+702,increasing,4,2,14,Find a key and unlock,1,1.0,1
+702,increasing,4,2,15,Find a switch beyond an arch,1,0.890625,1
+702,increasing,4,2,16,Exchange then deliver cargo,1,0.9375,1
+702,increasing,4,2,17,Clear passage and exchange,1,0.90625,1
+702,increasing,4,2,18,Open shutter and navigate,1,1.0,1
+702,increasing,4,2,19,Fetch a parcel beyond an arch,1,0.921875,1
+702,increasing,4,2,20,Free a pocket and find the key,1,0.953125,1
+702,increasing,4,2,21,Activate switches in both rooms,1,0.953125,1
+702,increasing,4,2,22,Carry cargo through an arch,1,0.84375,1
+702,increasing,4,2,23,Clear the front of a shutter,1,1.0,1
+703,increasing,4,2,0,Reach a marker,1,1.0,1
+703,increasing,4,2,1,Pick up a parcel,1,1.0,1
+703,increasing,4,2,2,Open a shutter,1,1.0,1
+703,increasing,4,2,3,Press a switch,1,1.0,1
+703,increasing,4,2,4,Deposit carried cargo,1,1.0,1
+703,increasing,4,2,5,Clear a passage,1,0.21875,0
+703,increasing,4,2,6,Detour around pillars,1,1.0,1
+703,increasing,4,2,7,Exchange an unwanted item,1,1.0,1
+703,increasing,4,2,8,Unlock with a carried key,1,0.953125,1
+703,increasing,4,2,9,Activate both switches,1,1.0,1
+703,increasing,4,2,10,Collect and deposit cargo,1,0.984375,1
+703,increasing,4,2,11,Clear passage and navigate,1,0.453125,0
+703,increasing,4,2,12,Walk through an arch,1,0.9375,1
+703,increasing,4,2,13,Pick the parcel among decoys,1,1.0,1
+703,increasing,4,2,14,Find a key and unlock,1,0.90625,1
+703,increasing,4,2,15,Find a switch beyond an arch,1,0.875,1
+703,increasing,4,2,16,Exchange then deliver cargo,1,0.859375,1
+703,increasing,4,2,17,Clear passage and exchange,1,0.40625,0
+703,increasing,4,2,18,Open shutter and navigate,1,1.0,1
+703,increasing,4,2,19,Fetch a parcel beyond an arch,1,0.953125,1
+703,increasing,4,2,20,Free a pocket and find the key,1,0.671875,0
+703,increasing,4,2,21,Activate switches in both rooms,1,0.90625,1
+703,increasing,4,2,22,Carry cargo through an arch,1,0.78125,0
+703,increasing,4,2,23,Clear the front of a shutter,1,1.0,1
+701,increasing,4,3,0,Reach a marker,1,1.0,1
+701,increasing,4,3,1,Pick up a parcel,1,1.0,1
+701,increasing,4,3,2,Open a shutter,1,1.0,1
+701,increasing,4,3,3,Press a switch,1,1.0,1
+701,increasing,4,3,4,Deposit carried cargo,1,1.0,1
+701,increasing,4,3,5,Clear a passage,1,0.453125,0
+701,increasing,4,3,6,Detour around pillars,1,1.0,1
+701,increasing,4,3,7,Exchange an unwanted item,1,0.96875,1
+701,increasing,4,3,8,Unlock with a carried key,1,1.0,1
+701,increasing,4,3,9,Activate both switches,1,1.0,1
+701,increasing,4,3,10,Collect and deposit cargo,1,0.875,1
+701,increasing,4,3,11,Clear passage and navigate,1,0.890625,1
+701,increasing,4,3,12,Walk through an arch,1,0.4375,0
+701,increasing,4,3,13,Pick the parcel among decoys,1,1.0,1
+701,increasing,4,3,14,Find a key and unlock,1,1.0,1
+701,increasing,4,3,15,Find a switch beyond an arch,1,0.3125,0
+701,increasing,4,3,16,Exchange then deliver cargo,1,0.78125,0
+701,increasing,4,3,17,Clear passage and exchange,1,0.796875,0
+701,increasing,4,3,18,Open shutter and navigate,1,1.0,1
+701,increasing,4,3,19,Fetch a parcel beyond an arch,1,0.421875,0
+701,increasing,4,3,20,Free a pocket and find the key,1,0.8125,1
+701,increasing,4,3,21,Activate switches in both rooms,1,0.265625,0
+701,increasing,4,3,22,Carry cargo through an arch,1,0.296875,0
+701,increasing,4,3,23,Clear the front of a shutter,1,0.9375,1
+702,increasing,4,3,0,Reach a marker,1,1.0,1
+702,increasing,4,3,1,Pick up a parcel,1,1.0,1
+702,increasing,4,3,2,Open a shutter,1,1.0,1
+702,increasing,4,3,3,Press a switch,1,1.0,1
+702,increasing,4,3,4,Deposit carried cargo,1,1.0,1
+702,increasing,4,3,5,Clear a passage,1,0.515625,0
+702,increasing,4,3,6,Detour around pillars,1,1.0,1
+702,increasing,4,3,7,Exchange an unwanted item,1,1.0,1
+702,increasing,4,3,8,Unlock with a carried key,1,0.875,1
+702,increasing,4,3,9,Activate both switches,1,1.0,1
+702,increasing,4,3,10,Collect and deposit cargo,1,0.984375,1
+702,increasing,4,3,11,Clear passage and navigate,1,0.40625,0
+702,increasing,4,3,12,Walk through an arch,1,0.8125,1
+702,increasing,4,3,13,Pick the parcel among decoys,1,1.0,1
+702,increasing,4,3,14,Find a key and unlock,1,0.875,1
+702,increasing,4,3,15,Find a switch beyond an arch,1,0.71875,0
+702,increasing,4,3,16,Exchange then deliver cargo,1,0.90625,1
+702,increasing,4,3,17,Clear passage and exchange,1,0.546875,0
+702,increasing,4,3,18,Open shutter and navigate,1,1.0,1
+702,increasing,4,3,19,Fetch a parcel beyond an arch,1,0.859375,1
+702,increasing,4,3,20,Free a pocket and find the key,1,0.875,1
+702,increasing,4,3,21,Activate switches in both rooms,1,0.828125,1
+702,increasing,4,3,22,Carry cargo through an arch,1,0.796875,0
+702,increasing,4,3,23,Clear the front of a shutter,1,1.0,1
+703,increasing,4,3,0,Reach a marker,1,1.0,1
+703,increasing,4,3,1,Pick up a parcel,1,1.0,1
+703,increasing,4,3,2,Open a shutter,1,1.0,1
+703,increasing,4,3,3,Press a switch,1,1.0,1
+703,increasing,4,3,4,Deposit carried cargo,1,1.0,1
+703,increasing,4,3,5,Clear a passage,1,0.296875,0
+703,increasing,4,3,6,Detour around pillars,1,1.0,1
+703,increasing,4,3,7,Exchange an unwanted item,1,1.0,1
+703,increasing,4,3,8,Unlock with a carried key,1,0.9375,1
+703,increasing,4,3,9,Activate both switches,1,1.0,1
+703,increasing,4,3,10,Collect and deposit cargo,1,0.9375,1
+703,increasing,4,3,11,Clear passage and navigate,1,0.484375,0
+703,increasing,4,3,12,Walk through an arch,1,0.890625,1
+703,increasing,4,3,13,Pick the parcel among decoys,1,1.0,1
+703,increasing,4,3,14,Find a key and unlock,1,0.828125,1
+703,increasing,4,3,15,Find a switch beyond an arch,1,0.828125,1
+703,increasing,4,3,16,Exchange then deliver cargo,1,0.921875,1
+703,increasing,4,3,17,Clear passage and exchange,1,0.59375,0
+703,increasing,4,3,18,Open shutter and navigate,1,1.0,1
+703,increasing,4,3,19,Fetch a parcel beyond an arch,1,0.90625,1
+703,increasing,4,3,20,Free a pocket and find the key,1,0.609375,0
+703,increasing,4,3,21,Activate switches in both rooms,1,0.765625,0
+703,increasing,4,3,22,Carry cargo through an arch,1,0.875,1
+703,increasing,4,3,23,Clear the front of a shutter,1,1.0,1
+701,increasing,4,4,0,Reach a marker,1,1.0,1
+701,increasing,4,4,1,Pick up a parcel,1,1.0,1
+701,increasing,4,4,2,Open a shutter,1,1.0,1
+701,increasing,4,4,3,Press a switch,1,1.0,1
+701,increasing,4,4,4,Deposit carried cargo,1,1.0,1
+701,increasing,4,4,5,Clear a passage,1,0.765625,0
+701,increasing,4,4,6,Detour around pillars,1,0.921875,1
+701,increasing,4,4,7,Exchange an unwanted item,1,0.921875,1
+701,increasing,4,4,8,Unlock with a carried key,1,1.0,1
+701,increasing,4,4,9,Activate both switches,1,1.0,1
+701,increasing,4,4,10,Collect and deposit cargo,1,0.96875,1
+701,increasing,4,4,11,Clear passage and navigate,1,0.71875,0
+701,increasing,4,4,12,Walk through an arch,1,0.265625,0
+701,increasing,4,4,13,Pick the parcel among decoys,1,1.0,1
+701,increasing,4,4,14,Find a key and unlock,1,1.0,1
+701,increasing,4,4,15,Find a switch beyond an arch,1,0.078125,0
+701,increasing,4,4,16,Exchange then deliver cargo,1,0.640625,0
+701,increasing,4,4,17,Clear passage and exchange,1,0.375,0
+701,increasing,4,4,18,Open shutter and navigate,1,0.984375,1
+701,increasing,4,4,19,Fetch a parcel beyond an arch,1,0.375,0
+701,increasing,4,4,20,Free a pocket and find the key,1,0.6875,0
+701,increasing,4,4,21,Activate switches in both rooms,1,0.171875,0
+701,increasing,4,4,22,Carry cargo through an arch,1,0.296875,0
+701,increasing,4,4,23,Clear the front of a shutter,1,1.0,1
+702,increasing,4,4,0,Reach a marker,1,1.0,1
+702,increasing,4,4,1,Pick up a parcel,1,1.0,1
+702,increasing,4,4,2,Open a shutter,1,1.0,1
+702,increasing,4,4,3,Press a switch,1,1.0,1
+702,increasing,4,4,4,Deposit carried cargo,1,1.0,1
+702,increasing,4,4,5,Clear a passage,1,0.3125,0
+702,increasing,4,4,6,Detour around pillars,1,0.984375,1
+702,increasing,4,4,7,Exchange an unwanted item,1,1.0,1
+702,increasing,4,4,8,Unlock with a carried key,1,1.0,1
+702,increasing,4,4,9,Activate both switches,1,1.0,1
+702,increasing,4,4,10,Collect and deposit cargo,1,0.953125,1
+702,increasing,4,4,11,Clear passage and navigate,1,0.6875,0
+702,increasing,4,4,12,Walk through an arch,1,0.40625,0
+702,increasing,4,4,13,Pick the parcel among decoys,1,1.0,1
+702,increasing,4,4,14,Find a key and unlock,1,1.0,1
+702,increasing,4,4,15,Find a switch beyond an arch,1,0.0625,0
+702,increasing,4,4,16,Exchange then deliver cargo,1,0.671875,0
+702,increasing,4,4,17,Clear passage and exchange,1,0.796875,0
+702,increasing,4,4,18,Open shutter and navigate,1,1.0,1
+702,increasing,4,4,19,Fetch a parcel beyond an arch,1,0.546875,0
+702,increasing,4,4,20,Free a pocket and find the key,1,0.875,1
+702,increasing,4,4,21,Activate switches in both rooms,1,0.3125,0
+702,increasing,4,4,22,Carry cargo through an arch,1,0.390625,0
+702,increasing,4,4,23,Clear the front of a shutter,1,1.0,1
+703,increasing,4,4,0,Reach a marker,1,1.0,1
+703,increasing,4,4,1,Pick up a parcel,1,1.0,1
+703,increasing,4,4,2,Open a shutter,1,1.0,1
+703,increasing,4,4,3,Press a switch,1,1.0,1
+703,increasing,4,4,4,Deposit carried cargo,1,1.0,1
+703,increasing,4,4,5,Clear a passage,1,0.03125,0
+703,increasing,4,4,6,Detour around pillars,1,1.0,1
+703,increasing,4,4,7,Exchange an unwanted item,1,0.671875,0
+703,increasing,4,4,8,Unlock with a carried key,1,1.0,1
+703,increasing,4,4,9,Activate both switches,1,1.0,1
+703,increasing,4,4,10,Collect and deposit cargo,1,0.84375,1
+703,increasing,4,4,11,Clear passage and navigate,1,0.109375,0
+703,increasing,4,4,12,Walk through an arch,1,1.0,1
+703,increasing,4,4,13,Pick the parcel among decoys,1,0.96875,1
+703,increasing,4,4,14,Find a key and unlock,1,0.984375,1
+703,increasing,4,4,15,Find a switch beyond an arch,1,0.984375,1
+703,increasing,4,4,16,Exchange then deliver cargo,1,0.609375,0
+703,increasing,4,4,17,Clear passage and exchange,1,0.078125,0
+703,increasing,4,4,18,Open shutter and navigate,1,1.0,1
+703,increasing,4,4,19,Fetch a parcel beyond an arch,1,0.953125,1
+703,increasing,4,4,20,Free a pocket and find the key,1,0.671875,0
+703,increasing,4,4,21,Activate switches in both rooms,1,0.984375,1
+703,increasing,4,4,22,Carry cargo through an arch,1,1.0,1
+703,increasing,4,4,23,Clear the front of a shutter,1,0.96875,1
+701,increasing,4,5,0,Reach a marker,1,1.0,1
+701,increasing,4,5,1,Pick up a parcel,1,1.0,1
+701,increasing,4,5,2,Open a shutter,1,1.0,1
+701,increasing,4,5,3,Press a switch,1,1.0,1
+701,increasing,4,5,4,Deposit carried cargo,1,1.0,1
+701,increasing,4,5,5,Clear a passage,1,0.84375,1
+701,increasing,4,5,6,Detour around pillars,1,1.0,1
+701,increasing,4,5,7,Exchange an unwanted item,1,0.65625,0
+701,increasing,4,5,8,Unlock with a carried key,1,0.640625,0
+701,increasing,4,5,9,Activate both switches,1,1.0,1
+701,increasing,4,5,10,Collect and deposit cargo,1,0.875,1
+701,increasing,4,5,11,Clear passage and navigate,1,0.8125,1
+701,increasing,4,5,12,Walk through an arch,1,0.484375,0
+701,increasing,4,5,13,Pick the parcel among decoys,1,0.984375,1
+701,increasing,4,5,14,Find a key and unlock,1,1.0,1
+701,increasing,4,5,15,Find a switch beyond an arch,1,0.40625,0
+701,increasing,4,5,16,Exchange then deliver cargo,1,0.1875,0
+701,increasing,4,5,17,Clear passage and exchange,1,0.34375,0
+701,increasing,4,5,18,Open shutter and navigate,1,0.984375,1
+701,increasing,4,5,19,Fetch a parcel beyond an arch,1,0.78125,0
+701,increasing,4,5,20,Free a pocket and find the key,1,0.453125,0
+701,increasing,4,5,21,Activate switches in both rooms,1,1.0,1
+701,increasing,4,5,22,Carry cargo through an arch,1,0.484375,0
+701,increasing,4,5,23,Clear the front of a shutter,1,1.0,1
+702,increasing,4,5,0,Reach a marker,1,1.0,1
+702,increasing,4,5,1,Pick up a parcel,1,1.0,1
+702,increasing,4,5,2,Open a shutter,1,1.0,1
+702,increasing,4,5,3,Press a switch,1,1.0,1
+702,increasing,4,5,4,Deposit carried cargo,1,1.0,1
+702,increasing,4,5,5,Clear a passage,1,0.421875,0
+702,increasing,4,5,6,Detour around pillars,1,0.984375,1
+702,increasing,4,5,7,Exchange an unwanted item,1,0.984375,1
+702,increasing,4,5,8,Unlock with a carried key,1,0.78125,0
+702,increasing,4,5,9,Activate both switches,1,1.0,1
+702,increasing,4,5,10,Collect and deposit cargo,1,0.9375,1
+702,increasing,4,5,11,Clear passage and navigate,1,0.515625,0
+702,increasing,4,5,12,Walk through an arch,1,0.34375,0
+702,increasing,4,5,13,Pick the parcel among decoys,1,1.0,1
+702,increasing,4,5,14,Find a key and unlock,1,0.875,1
+702,increasing,4,5,15,Find a switch beyond an arch,1,0.28125,0
+702,increasing,4,5,16,Exchange then deliver cargo,1,0.359375,0
+702,increasing,4,5,17,Clear passage and exchange,1,0.671875,0
+702,increasing,4,5,18,Open shutter and navigate,1,1.0,1
+702,increasing,4,5,19,Fetch a parcel beyond an arch,1,0.515625,0
+702,increasing,4,5,20,Free a pocket and find the key,1,0.453125,0
+702,increasing,4,5,21,Activate switches in both rooms,1,0.34375,0
+702,increasing,4,5,22,Carry cargo through an arch,1,0.484375,0
+702,increasing,4,5,23,Clear the front of a shutter,1,1.0,1
+703,increasing,4,5,0,Reach a marker,1,1.0,1
+703,increasing,4,5,1,Pick up a parcel,1,1.0,1
+703,increasing,4,5,2,Open a shutter,1,1.0,1
+703,increasing,4,5,3,Press a switch,1,1.0,1
+703,increasing,4,5,4,Deposit carried cargo,1,1.0,1
+703,increasing,4,5,5,Clear a passage,1,0.25,0
+703,increasing,4,5,6,Detour around pillars,1,0.984375,1
+703,increasing,4,5,7,Exchange an unwanted item,1,0.03125,0
+703,increasing,4,5,8,Unlock with a carried key,1,1.0,1
+703,increasing,4,5,9,Activate both switches,1,1.0,1
+703,increasing,4,5,10,Collect and deposit cargo,1,0.890625,1
+703,increasing,4,5,11,Clear passage and navigate,1,0.484375,0
+703,increasing,4,5,12,Walk through an arch,1,0.625,0
+703,increasing,4,5,13,Pick the parcel among decoys,1,0.921875,1
+703,increasing,4,5,14,Find a key and unlock,1,1.0,1
+703,increasing,4,5,15,Find a switch beyond an arch,1,0.546875,0
+703,increasing,4,5,16,Exchange then deliver cargo,1,0.0,0
+703,increasing,4,5,17,Clear passage and exchange,1,0.0,0
+703,increasing,4,5,18,Open shutter and navigate,1,1.0,1
+703,increasing,4,5,19,Fetch a parcel beyond an arch,1,0.875,1
+703,increasing,4,5,20,Free a pocket and find the key,1,0.0,0
+703,increasing,4,5,21,Activate switches in both rooms,1,0.984375,1
+703,increasing,4,5,22,Carry cargo through an arch,1,0.5625,0
+703,increasing,4,5,23,Clear the front of a shutter,1,0.984375,1
+701,increasing,4,6,0,Reach a marker,1,1.0,1
+701,increasing,4,6,1,Pick up a parcel,1,1.0,1
+701,increasing,4,6,2,Open a shutter,1,1.0,1
+701,increasing,4,6,3,Press a switch,1,1.0,1
+701,increasing,4,6,4,Deposit carried cargo,1,1.0,1
+701,increasing,4,6,5,Clear a passage,1,1.0,1
+701,increasing,4,6,6,Detour around pillars,1,0.984375,1
+701,increasing,4,6,7,Exchange an unwanted item,1,0.46875,0
+701,increasing,4,6,8,Unlock with a carried key,1,1.0,1
+701,increasing,4,6,9,Activate both switches,1,1.0,1
+701,increasing,4,6,10,Collect and deposit cargo,1,0.84375,1
+701,increasing,4,6,11,Clear passage and navigate,1,1.0,1
+701,increasing,4,6,12,Walk through an arch,1,0.96875,1
+701,increasing,4,6,13,Pick the parcel among decoys,1,0.9375,1
+701,increasing,4,6,14,Find a key and unlock,1,1.0,1
+701,increasing,4,6,15,Find a switch beyond an arch,1,0.890625,1
+701,increasing,4,6,16,Exchange then deliver cargo,1,0.203125,0
+701,increasing,4,6,17,Clear passage and exchange,1,0.328125,0
+701,increasing,4,6,18,Open shutter and navigate,1,1.0,1
+701,increasing,4,6,19,Fetch a parcel beyond an arch,1,0.953125,1
+701,increasing,4,6,20,Free a pocket and find the key,1,0.453125,0
+701,increasing,4,6,21,Activate switches in both rooms,1,1.0,1
+701,increasing,4,6,22,Carry cargo through an arch,1,0.984375,1
+701,increasing,4,6,23,Clear the front of a shutter,1,1.0,1
+702,increasing,4,6,0,Reach a marker,1,1.0,1
+702,increasing,4,6,1,Pick up a parcel,1,1.0,1
+702,increasing,4,6,2,Open a shutter,1,1.0,1
+702,increasing,4,6,3,Press a switch,1,1.0,1
+702,increasing,4,6,4,Deposit carried cargo,1,1.0,1
+702,increasing,4,6,5,Clear a passage,1,1.0,1
+702,increasing,4,6,6,Detour around pillars,1,1.0,1
+702,increasing,4,6,7,Exchange an unwanted item,1,0.875,1
+702,increasing,4,6,8,Unlock with a carried key,1,1.0,1
+702,increasing,4,6,9,Activate both switches,1,1.0,1
+702,increasing,4,6,10,Collect and deposit cargo,1,0.890625,1
+702,increasing,4,6,11,Clear passage and navigate,1,0.96875,1
+702,increasing,4,6,12,Walk through an arch,1,0.9375,1
+702,increasing,4,6,13,Pick the parcel among decoys,1,0.96875,1
+702,increasing,4,6,14,Find a key and unlock,1,0.984375,1
+702,increasing,4,6,15,Find a switch beyond an arch,1,0.890625,1
+702,increasing,4,6,16,Exchange then deliver cargo,1,0.375,0
+702,increasing,4,6,17,Clear passage and exchange,1,0.796875,0
+702,increasing,4,6,18,Open shutter and navigate,1,1.0,1
+702,increasing,4,6,19,Fetch a parcel beyond an arch,1,0.890625,1
+702,increasing,4,6,20,Free a pocket and find the key,1,0.59375,0
+702,increasing,4,6,21,Activate switches in both rooms,1,0.890625,1
+702,increasing,4,6,22,Carry cargo through an arch,1,0.921875,1
+702,increasing,4,6,23,Clear the front of a shutter,1,1.0,1
+703,increasing,4,6,0,Reach a marker,1,1.0,1
+703,increasing,4,6,1,Pick up a parcel,1,1.0,1
+703,increasing,4,6,2,Open a shutter,1,1.0,1
+703,increasing,4,6,3,Press a switch,1,1.0,1
+703,increasing,4,6,4,Deposit carried cargo,1,1.0,1
+703,increasing,4,6,5,Clear a passage,1,1.0,1
+703,increasing,4,6,6,Detour around pillars,1,1.0,1
+703,increasing,4,6,7,Exchange an unwanted item,1,0.015625,0
+703,increasing,4,6,8,Unlock with a carried key,1,1.0,1
+703,increasing,4,6,9,Activate both switches,1,1.0,1
+703,increasing,4,6,10,Collect and deposit cargo,1,0.890625,1
+703,increasing,4,6,11,Clear passage and navigate,1,1.0,1
+703,increasing,4,6,12,Walk through an arch,1,0.84375,1
+703,increasing,4,6,13,Pick the parcel among decoys,1,0.890625,1
+703,increasing,4,6,14,Find a key and unlock,1,1.0,1
+703,increasing,4,6,15,Find a switch beyond an arch,1,0.59375,0
+703,increasing,4,6,16,Exchange then deliver cargo,1,0.0,0
+703,increasing,4,6,17,Clear passage and exchange,1,0.0,0
+703,increasing,4,6,18,Open shutter and navigate,1,1.0,1
+703,increasing,4,6,19,Fetch a parcel beyond an arch,1,0.890625,1
+703,increasing,4,6,20,Free a pocket and find the key,1,0.0,0
+703,increasing,4,6,21,Activate switches in both rooms,1,0.953125,1
+703,increasing,4,6,22,Carry cargo through an arch,1,0.71875,0
+703,increasing,4,6,23,Clear the front of a shutter,1,1.0,1
+701,increasing,4,7,0,Reach a marker,1,1.0,1
+701,increasing,4,7,1,Pick up a parcel,1,1.0,1
+701,increasing,4,7,2,Open a shutter,1,1.0,1
+701,increasing,4,7,3,Press a switch,1,0.96875,1
+701,increasing,4,7,4,Deposit carried cargo,1,1.0,1
+701,increasing,4,7,5,Clear a passage,1,0.921875,1
+701,increasing,4,7,6,Detour around pillars,1,1.0,1
+701,increasing,4,7,7,Exchange an unwanted item,1,1.0,1
+701,increasing,4,7,8,Unlock with a carried key,1,1.0,1
+701,increasing,4,7,9,Activate both switches,1,1.0,1
+701,increasing,4,7,10,Collect and deposit cargo,1,0.953125,1
+701,increasing,4,7,11,Clear passage and navigate,1,0.796875,0
+701,increasing,4,7,12,Walk through an arch,1,0.09375,0
+701,increasing,4,7,13,Pick the parcel among decoys,1,1.0,1
+701,increasing,4,7,14,Find a key and unlock,1,1.0,1
+701,increasing,4,7,15,Find a switch beyond an arch,1,0.046875,0
+701,increasing,4,7,16,Exchange then deliver cargo,1,0.734375,0
+701,increasing,4,7,17,Clear passage and exchange,1,0.90625,1
+701,increasing,4,7,18,Open shutter and navigate,1,0.984375,1
+701,increasing,4,7,19,Fetch a parcel beyond an arch,1,0.40625,0
+701,increasing,4,7,20,Free a pocket and find the key,1,0.765625,0
+701,increasing,4,7,21,Activate switches in both rooms,1,0.53125,0
+701,increasing,4,7,22,Carry cargo through an arch,1,0.296875,0
+701,increasing,4,7,23,Clear the front of a shutter,1,1.0,1
+702,increasing,4,7,0,Reach a marker,1,1.0,1
+702,increasing,4,7,1,Pick up a parcel,1,1.0,1
+702,increasing,4,7,2,Open a shutter,1,1.0,1
+702,increasing,4,7,3,Press a switch,1,1.0,1
+702,increasing,4,7,4,Deposit carried cargo,1,1.0,1
+702,increasing,4,7,5,Clear a passage,1,0.984375,1
+702,increasing,4,7,6,Detour around pillars,1,1.0,1
+702,increasing,4,7,7,Exchange an unwanted item,1,1.0,1
+702,increasing,4,7,8,Unlock with a carried key,1,1.0,1
+702,increasing,4,7,9,Activate both switches,1,1.0,1
+702,increasing,4,7,10,Collect and deposit cargo,1,0.9375,1
+702,increasing,4,7,11,Clear passage and navigate,1,0.953125,1
+702,increasing,4,7,12,Walk through an arch,1,0.71875,0
+702,increasing,4,7,13,Pick the parcel among decoys,1,1.0,1
+702,increasing,4,7,14,Find a key and unlock,1,1.0,1
+702,increasing,4,7,15,Find a switch beyond an arch,1,0.671875,0
+702,increasing,4,7,16,Exchange then deliver cargo,1,0.671875,0
+702,increasing,4,7,17,Clear passage and exchange,1,0.96875,1
+702,increasing,4,7,18,Open shutter and navigate,1,1.0,1
+702,increasing,4,7,19,Fetch a parcel beyond an arch,1,0.84375,1
+702,increasing,4,7,20,Free a pocket and find the key,1,0.9375,1
+702,increasing,4,7,21,Activate switches in both rooms,1,0.921875,1
+702,increasing,4,7,22,Carry cargo through an arch,1,0.71875,0
+702,increasing,4,7,23,Clear the front of a shutter,1,1.0,1
+703,increasing,4,7,0,Reach a marker,1,1.0,1
+703,increasing,4,7,1,Pick up a parcel,1,1.0,1
+703,increasing,4,7,2,Open a shutter,1,1.0,1
+703,increasing,4,7,3,Press a switch,1,1.0,1
+703,increasing,4,7,4,Deposit carried cargo,1,1.0,1
+703,increasing,4,7,5,Clear a passage,1,1.0,1
+703,increasing,4,7,6,Detour around pillars,1,1.0,1
+703,increasing,4,7,7,Exchange an unwanted item,1,1.0,1
+703,increasing,4,7,8,Unlock with a carried key,1,1.0,1
+703,increasing,4,7,9,Activate both switches,1,1.0,1
+703,increasing,4,7,10,Collect and deposit cargo,1,0.890625,1
+703,increasing,4,7,11,Clear passage and navigate,1,1.0,1
+703,increasing,4,7,12,Walk through an arch,1,0.890625,1
+703,increasing,4,7,13,Pick the parcel among decoys,1,1.0,1
+703,increasing,4,7,14,Find a key and unlock,1,1.0,1
+703,increasing,4,7,15,Find a switch beyond an arch,1,0.796875,0
+703,increasing,4,7,16,Exchange then deliver cargo,1,0.71875,0
+703,increasing,4,7,17,Clear passage and exchange,1,1.0,1
+703,increasing,4,7,18,Open shutter and navigate,1,1.0,1
+703,increasing,4,7,19,Fetch a parcel beyond an arch,1,0.96875,1
+703,increasing,4,7,20,Free a pocket and find the key,1,0.703125,0
+703,increasing,4,7,21,Activate switches in both rooms,1,0.96875,1
+703,increasing,4,7,22,Carry cargo through an arch,1,0.734375,0
+703,increasing,4,7,23,Clear the front of a shutter,1,1.0,1
+701,increasing,4,8,0,Reach a marker,1,1.0,1
+701,increasing,4,8,1,Pick up a parcel,1,1.0,1
+701,increasing,4,8,2,Open a shutter,1,1.0,1
+701,increasing,4,8,3,Press a switch,1,1.0,1
+701,increasing,4,8,4,Deposit carried cargo,1,1.0,1
+701,increasing,4,8,5,Clear a passage,1,1.0,1
+701,increasing,4,8,6,Detour around pillars,1,1.0,1
+701,increasing,4,8,7,Exchange an unwanted item,1,1.0,1
+701,increasing,4,8,8,Unlock with a carried key,1,1.0,1
+701,increasing,4,8,9,Activate both switches,1,1.0,1
+701,increasing,4,8,10,Collect and deposit cargo,1,0.875,1
+701,increasing,4,8,11,Clear passage and navigate,1,1.0,1
+701,increasing,4,8,12,Walk through an arch,1,0.96875,1
+701,increasing,4,8,13,Pick the parcel among decoys,1,1.0,1
+701,increasing,4,8,14,Find a key and unlock,1,1.0,1
+701,increasing,4,8,15,Find a switch beyond an arch,1,0.890625,1
+701,increasing,4,8,16,Exchange then deliver cargo,1,0.65625,0
+701,increasing,4,8,17,Clear passage and exchange,1,1.0,1
+701,increasing,4,8,18,Open shutter and navigate,1,1.0,1
+701,increasing,4,8,19,Fetch a parcel beyond an arch,1,0.96875,1
+701,increasing,4,8,20,Free a pocket and find the key,1,0.828125,1
+701,increasing,4,8,21,Activate switches in both rooms,1,0.96875,1
+701,increasing,4,8,22,Carry cargo through an arch,1,0.90625,1
+701,increasing,4,8,23,Clear the front of a shutter,1,1.0,1
+702,increasing,4,8,0,Reach a marker,1,1.0,1
+702,increasing,4,8,1,Pick up a parcel,1,1.0,1
+702,increasing,4,8,2,Open a shutter,1,1.0,1
+702,increasing,4,8,3,Press a switch,1,0.9375,1
+702,increasing,4,8,4,Deposit carried cargo,1,1.0,1
+702,increasing,4,8,5,Clear a passage,1,0.671875,0
+702,increasing,4,8,6,Detour around pillars,1,1.0,1
+702,increasing,4,8,7,Exchange an unwanted item,1,1.0,1
+702,increasing,4,8,8,Unlock with a carried key,1,1.0,1
+702,increasing,4,8,9,Activate both switches,1,0.9375,1
+702,increasing,4,8,10,Collect and deposit cargo,1,1.0,1
+702,increasing,4,8,11,Clear passage and navigate,1,0.515625,0
+702,increasing,4,8,12,Walk through an arch,1,0.390625,0
+702,increasing,4,8,13,Pick the parcel among decoys,1,1.0,1
+702,increasing,4,8,14,Find a key and unlock,1,1.0,1
+702,increasing,4,8,15,Find a switch beyond an arch,1,0.375,0
+702,increasing,4,8,16,Exchange then deliver cargo,1,1.0,1
+702,increasing,4,8,17,Clear passage and exchange,1,0.734375,0
+702,increasing,4,8,18,Open shutter and navigate,1,0.984375,1
+702,increasing,4,8,19,Fetch a parcel beyond an arch,1,0.5,0
+702,increasing,4,8,20,Free a pocket and find the key,1,1.0,1
+702,increasing,4,8,21,Activate switches in both rooms,1,0.6875,0
+702,increasing,4,8,22,Carry cargo through an arch,1,0.796875,0
+702,increasing,4,8,23,Clear the front of a shutter,1,1.0,1
+703,increasing,4,8,0,Reach a marker,1,1.0,1
+703,increasing,4,8,1,Pick up a parcel,1,1.0,1
+703,increasing,4,8,2,Open a shutter,1,1.0,1
+703,increasing,4,8,3,Press a switch,1,1.0,1
+703,increasing,4,8,4,Deposit carried cargo,1,1.0,1
+703,increasing,4,8,5,Clear a passage,1,0.640625,0
+703,increasing,4,8,6,Detour around pillars,1,0.984375,1
+703,increasing,4,8,7,Exchange an unwanted item,1,1.0,1
+703,increasing,4,8,8,Unlock with a carried key,1,1.0,1
+703,increasing,4,8,9,Activate both switches,1,1.0,1
+703,increasing,4,8,10,Collect and deposit cargo,1,0.9375,1
+703,increasing,4,8,11,Clear passage and navigate,1,0.671875,0
+703,increasing,4,8,12,Walk through an arch,1,0.828125,1
+703,increasing,4,8,13,Pick the parcel among decoys,1,1.0,1
+703,increasing,4,8,14,Find a key and unlock,1,1.0,1
+703,increasing,4,8,15,Find a switch beyond an arch,1,0.765625,0
+703,increasing,4,8,16,Exchange then deliver cargo,1,0.75,0
+703,increasing,4,8,17,Clear passage and exchange,1,0.5625,0
+703,increasing,4,8,18,Open shutter and navigate,1,1.0,1
+703,increasing,4,8,19,Fetch a parcel beyond an arch,1,0.828125,1
+703,increasing,4,8,20,Free a pocket and find the key,1,0.734375,0
+703,increasing,4,8,21,Activate switches in both rooms,1,0.90625,1
+703,increasing,4,8,22,Carry cargo through an arch,1,0.796875,0
+703,increasing,4,8,23,Clear the front of a shutter,1,1.0,1
+701,increasing,4,9,0,Reach a marker,1,1.0,1
+701,increasing,4,9,1,Pick up a parcel,1,1.0,1
+701,increasing,4,9,2,Open a shutter,1,1.0,1
+701,increasing,4,9,3,Press a switch,1,1.0,1
+701,increasing,4,9,4,Deposit carried cargo,1,1.0,1
+701,increasing,4,9,5,Clear a passage,1,0.96875,1
+701,increasing,4,9,6,Detour around pillars,1,1.0,1
+701,increasing,4,9,7,Exchange an unwanted item,1,1.0,1
+701,increasing,4,9,8,Unlock with a carried key,1,0.984375,1
+701,increasing,4,9,9,Activate both switches,1,1.0,1
+701,increasing,4,9,10,Collect and deposit cargo,1,1.0,1
+701,increasing,4,9,11,Clear passage and navigate,1,0.9375,1
+701,increasing,4,9,12,Walk through an arch,1,0.265625,0
+701,increasing,4,9,13,Pick the parcel among decoys,1,1.0,1
+701,increasing,4,9,14,Find a key and unlock,1,1.0,1
+701,increasing,4,9,15,Find a switch beyond an arch,1,0.078125,0
+701,increasing,4,9,16,Exchange then deliver cargo,1,1.0,1
+701,increasing,4,9,17,Clear passage and exchange,1,0.9375,1
+701,increasing,4,9,18,Open shutter and navigate,1,1.0,1
+701,increasing,4,9,19,Fetch a parcel beyond an arch,1,0.171875,0
+701,increasing,4,9,20,Free a pocket and find the key,1,0.75,0
+701,increasing,4,9,21,Activate switches in both rooms,1,0.46875,0
+701,increasing,4,9,22,Carry cargo through an arch,1,0.484375,0
+701,increasing,4,9,23,Clear the front of a shutter,1,1.0,1
+702,increasing,4,9,0,Reach a marker,1,0.890625,1
+702,increasing,4,9,1,Pick up a parcel,1,1.0,1
+702,increasing,4,9,2,Open a shutter,1,1.0,1
+702,increasing,4,9,3,Press a switch,1,0.96875,1
+702,increasing,4,9,4,Deposit carried cargo,1,1.0,1
+702,increasing,4,9,5,Clear a passage,1,1.0,1
+702,increasing,4,9,6,Detour around pillars,1,0.9375,1
+702,increasing,4,9,7,Exchange an unwanted item,1,1.0,1
+702,increasing,4,9,8,Unlock with a carried key,1,1.0,1
+702,increasing,4,9,9,Activate both switches,1,0.921875,1
+702,increasing,4,9,10,Collect and deposit cargo,1,1.0,1
+702,increasing,4,9,11,Clear passage and navigate,1,0.4375,0
+702,increasing,4,9,12,Walk through an arch,1,0.8125,1
+702,increasing,4,9,13,Pick the parcel among decoys,1,1.0,1
+702,increasing,4,9,14,Find a key and unlock,1,1.0,1
+702,increasing,4,9,15,Find a switch beyond an arch,1,0.9375,1
+702,increasing,4,9,16,Exchange then deliver cargo,1,0.9375,1
+702,increasing,4,9,17,Clear passage and exchange,1,1.0,1
+702,increasing,4,9,18,Open shutter and navigate,1,0.78125,0
+702,increasing,4,9,19,Fetch a parcel beyond an arch,1,0.9375,1
+702,increasing,4,9,20,Free a pocket and find the key,1,0.984375,1
+702,increasing,4,9,21,Activate switches in both rooms,1,0.875,1
+702,increasing,4,9,22,Carry cargo through an arch,1,1.0,1
+702,increasing,4,9,23,Clear the front of a shutter,1,1.0,1
+703,increasing,4,9,0,Reach a marker,1,1.0,1
+703,increasing,4,9,1,Pick up a parcel,1,1.0,1
+703,increasing,4,9,2,Open a shutter,1,1.0,1
+703,increasing,4,9,3,Press a switch,1,1.0,1
+703,increasing,4,9,4,Deposit carried cargo,1,1.0,1
+703,increasing,4,9,5,Clear a passage,1,1.0,1
+703,increasing,4,9,6,Detour around pillars,1,1.0,1
+703,increasing,4,9,7,Exchange an unwanted item,1,1.0,1
+703,increasing,4,9,8,Unlock with a carried key,1,1.0,1
+703,increasing,4,9,9,Activate both switches,1,0.9375,1
+703,increasing,4,9,10,Collect and deposit cargo,1,1.0,1
+703,increasing,4,9,11,Clear passage and navigate,1,0.953125,1
+703,increasing,4,9,12,Walk through an arch,1,0.890625,1
+703,increasing,4,9,13,Pick the parcel among decoys,1,1.0,1
+703,increasing,4,9,14,Find a key and unlock,1,1.0,1
+703,increasing,4,9,15,Find a switch beyond an arch,1,0.796875,0
+703,increasing,4,9,16,Exchange then deliver cargo,1,0.984375,1
+703,increasing,4,9,17,Clear passage and exchange,1,0.953125,1
+703,increasing,4,9,18,Open shutter and navigate,1,1.0,1
+703,increasing,4,9,19,Fetch a parcel beyond an arch,1,0.9375,1
+703,increasing,4,9,20,Free a pocket and find the key,1,1.0,1
+703,increasing,4,9,21,Activate switches in both rooms,1,0.890625,1
+703,increasing,4,9,22,Carry cargo through an arch,1,0.921875,1
+703,increasing,4,9,23,Clear the front of a shutter,1,1.0,1
+701,balanced,4,1,0,Reach a marker,1,1.0,1
+701,balanced,4,1,1,Pick up a parcel,1,1.0,1
+701,balanced,4,1,2,Open a shutter,1,1.0,1
+701,balanced,4,1,3,Press a switch,1,1.0,1
+701,balanced,4,1,4,Deposit carried cargo,1,1.0,1
+701,balanced,4,1,5,Clear a passage,1,0.96875,1
+701,balanced,4,1,6,Detour around pillars,1,1.0,1
+701,balanced,4,1,7,Exchange an unwanted item,1,1.0,1
+701,balanced,4,1,8,Unlock with a carried key,1,1.0,1
+701,balanced,4,1,9,Activate both switches,1,1.0,1
+701,balanced,4,1,10,Collect and deposit cargo,1,0.984375,1
+701,balanced,4,1,11,Clear passage and navigate,1,0.984375,1
+701,balanced,4,1,12,Walk through an arch,1,0.90625,1
+701,balanced,4,1,13,Pick the parcel among decoys,1,1.0,1
+701,balanced,4,1,14,Find a key and unlock,1,1.0,1
+701,balanced,4,1,15,Find a switch beyond an arch,1,0.9375,1
+701,balanced,4,1,16,Exchange then deliver cargo,1,1.0,1
+701,balanced,4,1,17,Clear passage and exchange,1,1.0,1
+701,balanced,4,1,18,Open shutter and navigate,1,1.0,1
+701,balanced,4,1,19,Fetch a parcel beyond an arch,1,0.875,1
+701,balanced,4,1,20,Free a pocket and find the key,1,0.96875,1
+701,balanced,4,1,21,Activate switches in both rooms,1,0.859375,1
+701,balanced,4,1,22,Carry cargo through an arch,1,0.890625,1
+701,balanced,4,1,23,Clear the front of a shutter,1,1.0,1
+702,balanced,4,1,0,Reach a marker,1,1.0,1
+702,balanced,4,1,1,Pick up a parcel,1,1.0,1
+702,balanced,4,1,2,Open a shutter,1,1.0,1
+702,balanced,4,1,3,Press a switch,1,1.0,1
+702,balanced,4,1,4,Deposit carried cargo,1,1.0,1
+702,balanced,4,1,5,Clear a passage,1,0.859375,1
+702,balanced,4,1,6,Detour around pillars,1,1.0,1
+702,balanced,4,1,7,Exchange an unwanted item,1,1.0,1
+702,balanced,4,1,8,Unlock with a carried key,1,0.984375,1
+702,balanced,4,1,9,Activate both switches,1,1.0,1
+702,balanced,4,1,10,Collect and deposit cargo,1,1.0,1
+702,balanced,4,1,11,Clear passage and navigate,1,0.859375,1
+702,balanced,4,1,12,Walk through an arch,1,0.953125,1
+702,balanced,4,1,13,Pick the parcel among decoys,1,1.0,1
+702,balanced,4,1,14,Find a key and unlock,1,1.0,1
+702,balanced,4,1,15,Find a switch beyond an arch,1,0.9375,1
+702,balanced,4,1,16,Exchange then deliver cargo,1,0.984375,1
+702,balanced,4,1,17,Clear passage and exchange,1,0.90625,1
+702,balanced,4,1,18,Open shutter and navigate,1,1.0,1
+702,balanced,4,1,19,Fetch a parcel beyond an arch,1,0.96875,1
+702,balanced,4,1,20,Free a pocket and find the key,1,0.921875,1
+702,balanced,4,1,21,Activate switches in both rooms,1,0.9375,1
+702,balanced,4,1,22,Carry cargo through an arch,1,0.984375,1
+702,balanced,4,1,23,Clear the front of a shutter,1,1.0,1
+703,balanced,4,1,0,Reach a marker,1,1.0,1
+703,balanced,4,1,1,Pick up a parcel,1,1.0,1
+703,balanced,4,1,2,Open a shutter,1,1.0,1
+703,balanced,4,1,3,Press a switch,1,1.0,1
+703,balanced,4,1,4,Deposit carried cargo,1,1.0,1
+703,balanced,4,1,5,Clear a passage,1,0.75,0
+703,balanced,4,1,6,Detour around pillars,1,1.0,1
+703,balanced,4,1,7,Exchange an unwanted item,1,1.0,1
+703,balanced,4,1,8,Unlock with a carried key,1,1.0,1
+703,balanced,4,1,9,Activate both switches,1,1.0,1
+703,balanced,4,1,10,Collect and deposit cargo,1,0.90625,1
+703,balanced,4,1,11,Clear passage and navigate,1,0.75,0
+703,balanced,4,1,12,Walk through an arch,1,0.953125,1
+703,balanced,4,1,13,Pick the parcel among decoys,1,1.0,1
+703,balanced,4,1,14,Find a key and unlock,1,0.90625,1
+703,balanced,4,1,15,Find a switch beyond an arch,1,1.0,1
+703,balanced,4,1,16,Exchange then deliver cargo,1,0.84375,1
+703,balanced,4,1,17,Clear passage and exchange,1,0.765625,0
+703,balanced,4,1,18,Open shutter and navigate,1,1.0,1
+703,balanced,4,1,19,Fetch a parcel beyond an arch,1,0.953125,1
+703,balanced,4,1,20,Free a pocket and find the key,1,0.84375,1
+703,balanced,4,1,21,Activate switches in both rooms,1,0.984375,1
+703,balanced,4,1,22,Carry cargo through an arch,1,0.96875,1
+703,balanced,4,1,23,Clear the front of a shutter,1,0.9375,1
+701,balanced,4,2,0,Reach a marker,1,1.0,1
+701,balanced,4,2,1,Pick up a parcel,1,1.0,1
+701,balanced,4,2,2,Open a shutter,1,1.0,1
+701,balanced,4,2,3,Press a switch,1,1.0,1
+701,balanced,4,2,4,Deposit carried cargo,1,1.0,1
+701,balanced,4,2,5,Clear a passage,1,0.703125,0
+701,balanced,4,2,6,Detour around pillars,1,0.984375,1
+701,balanced,4,2,7,Exchange an unwanted item,1,1.0,1
+701,balanced,4,2,8,Unlock with a carried key,1,1.0,1
+701,balanced,4,2,9,Activate both switches,1,1.0,1
+701,balanced,4,2,10,Collect and deposit cargo,1,0.96875,1
+701,balanced,4,2,11,Clear passage and navigate,1,0.921875,1
+701,balanced,4,2,12,Walk through an arch,1,0.953125,1
+701,balanced,4,2,13,Pick the parcel among decoys,1,1.0,1
+701,balanced,4,2,14,Find a key and unlock,1,1.0,1
+701,balanced,4,2,15,Find a switch beyond an arch,1,0.796875,0
+701,balanced,4,2,16,Exchange then deliver cargo,1,0.953125,1
+701,balanced,4,2,17,Clear passage and exchange,1,0.953125,1
+701,balanced,4,2,18,Open shutter and navigate,1,1.0,1
+701,balanced,4,2,19,Fetch a parcel beyond an arch,1,0.875,1
+701,balanced,4,2,20,Free a pocket and find the key,1,0.921875,1
+701,balanced,4,2,21,Activate switches in both rooms,1,0.859375,1
+701,balanced,4,2,22,Carry cargo through an arch,1,0.84375,1
+701,balanced,4,2,23,Clear the front of a shutter,1,0.984375,1
+702,balanced,4,2,0,Reach a marker,1,1.0,1
+702,balanced,4,2,1,Pick up a parcel,1,1.0,1
+702,balanced,4,2,2,Open a shutter,1,1.0,1
+702,balanced,4,2,3,Press a switch,1,1.0,1
+702,balanced,4,2,4,Deposit carried cargo,1,1.0,1
+702,balanced,4,2,5,Clear a passage,1,0.921875,1
+702,balanced,4,2,6,Detour around pillars,1,1.0,1
+702,balanced,4,2,7,Exchange an unwanted item,1,1.0,1
+702,balanced,4,2,8,Unlock with a carried key,1,1.0,1
+702,balanced,4,2,9,Activate both switches,1,1.0,1
+702,balanced,4,2,10,Collect and deposit cargo,1,0.921875,1
+702,balanced,4,2,11,Clear passage and navigate,1,0.9375,1
+702,balanced,4,2,12,Walk through an arch,1,1.0,1
+702,balanced,4,2,13,Pick the parcel among decoys,1,1.0,1
+702,balanced,4,2,14,Find a key and unlock,1,0.96875,1
+702,balanced,4,2,15,Find a switch beyond an arch,1,1.0,1
+702,balanced,4,2,16,Exchange then deliver cargo,1,0.90625,1
+702,balanced,4,2,17,Clear passage and exchange,1,0.9375,1
+702,balanced,4,2,18,Open shutter and navigate,1,1.0,1
+702,balanced,4,2,19,Fetch a parcel beyond an arch,1,0.9375,1
+702,balanced,4,2,20,Free a pocket and find the key,1,0.921875,1
+702,balanced,4,2,21,Activate switches in both rooms,1,0.953125,1
+702,balanced,4,2,22,Carry cargo through an arch,1,0.96875,1
+702,balanced,4,2,23,Clear the front of a shutter,1,1.0,1
+703,balanced,4,2,0,Reach a marker,1,1.0,1
+703,balanced,4,2,1,Pick up a parcel,1,1.0,1
+703,balanced,4,2,2,Open a shutter,1,1.0,1
+703,balanced,4,2,3,Press a switch,1,1.0,1
+703,balanced,4,2,4,Deposit carried cargo,1,1.0,1
+703,balanced,4,2,5,Clear a passage,1,0.703125,0
+703,balanced,4,2,6,Detour around pillars,1,1.0,1
+703,balanced,4,2,7,Exchange an unwanted item,1,1.0,1
+703,balanced,4,2,8,Unlock with a carried key,1,1.0,1
+703,balanced,4,2,9,Activate both switches,1,1.0,1
+703,balanced,4,2,10,Collect and deposit cargo,1,0.984375,1
+703,balanced,4,2,11,Clear passage and navigate,1,0.953125,1
+703,balanced,4,2,12,Walk through an arch,1,0.96875,1
+703,balanced,4,2,13,Pick the parcel among decoys,1,0.984375,1
+703,balanced,4,2,14,Find a key and unlock,1,1.0,1
+703,balanced,4,2,15,Find a switch beyond an arch,1,0.84375,1
+703,balanced,4,2,16,Exchange then deliver cargo,1,0.71875,0
+703,balanced,4,2,17,Clear passage and exchange,1,0.859375,1
+703,balanced,4,2,18,Open shutter and navigate,1,1.0,1
+703,balanced,4,2,19,Fetch a parcel beyond an arch,1,0.953125,1
+703,balanced,4,2,20,Free a pocket and find the key,1,0.828125,1
+703,balanced,4,2,21,Activate switches in both rooms,1,0.984375,1
+703,balanced,4,2,22,Carry cargo through an arch,1,0.828125,1
+703,balanced,4,2,23,Clear the front of a shutter,1,1.0,1
+701,balanced,4,3,0,Reach a marker,1,1.0,1
+701,balanced,4,3,1,Pick up a parcel,1,1.0,1
+701,balanced,4,3,2,Open a shutter,1,1.0,1
+701,balanced,4,3,3,Press a switch,1,1.0,1
+701,balanced,4,3,4,Deposit carried cargo,1,1.0,1
+701,balanced,4,3,5,Clear a passage,1,0.859375,1
+701,balanced,4,3,6,Detour around pillars,1,1.0,1
+701,balanced,4,3,7,Exchange an unwanted item,1,0.9375,1
+701,balanced,4,3,8,Unlock with a carried key,1,1.0,1
+701,balanced,4,3,9,Activate both switches,1,0.984375,1
+701,balanced,4,3,10,Collect and deposit cargo,1,0.84375,1
+701,balanced,4,3,11,Clear passage and navigate,1,0.984375,1
+701,balanced,4,3,12,Walk through an arch,1,0.890625,1
+701,balanced,4,3,13,Pick the parcel among decoys,1,0.984375,1
+701,balanced,4,3,14,Find a key and unlock,1,1.0,1
+701,balanced,4,3,15,Find a switch beyond an arch,1,0.890625,1
+701,balanced,4,3,16,Exchange then deliver cargo,1,0.75,0
+701,balanced,4,3,17,Clear passage and exchange,1,0.90625,1
+701,balanced,4,3,18,Open shutter and navigate,1,1.0,1
+701,balanced,4,3,19,Fetch a parcel beyond an arch,1,0.921875,1
+701,balanced,4,3,20,Free a pocket and find the key,1,0.9375,1
+701,balanced,4,3,21,Activate switches in both rooms,1,0.921875,1
+701,balanced,4,3,22,Carry cargo through an arch,1,0.96875,1
+701,balanced,4,3,23,Clear the front of a shutter,1,0.90625,1
+702,balanced,4,3,0,Reach a marker,1,1.0,1
+702,balanced,4,3,1,Pick up a parcel,1,1.0,1
+702,balanced,4,3,2,Open a shutter,1,1.0,1
+702,balanced,4,3,3,Press a switch,1,1.0,1
+702,balanced,4,3,4,Deposit carried cargo,1,1.0,1
+702,balanced,4,3,5,Clear a passage,1,0.9375,1
+702,balanced,4,3,6,Detour around pillars,1,1.0,1
+702,balanced,4,3,7,Exchange an unwanted item,1,1.0,1
+702,balanced,4,3,8,Unlock with a carried key,1,1.0,1
+702,balanced,4,3,9,Activate both switches,1,1.0,1
+702,balanced,4,3,10,Collect and deposit cargo,1,0.921875,1
+702,balanced,4,3,11,Clear passage and navigate,1,0.796875,0
+702,balanced,4,3,12,Walk through an arch,1,0.875,1
+702,balanced,4,3,13,Pick the parcel among decoys,1,1.0,1
+702,balanced,4,3,14,Find a key and unlock,1,1.0,1
+702,balanced,4,3,15,Find a switch beyond an arch,1,0.9375,1
+702,balanced,4,3,16,Exchange then deliver cargo,1,0.84375,1
+702,balanced,4,3,17,Clear passage and exchange,1,0.859375,1
+702,balanced,4,3,18,Open shutter and navigate,1,1.0,1
+702,balanced,4,3,19,Fetch a parcel beyond an arch,1,0.9375,1
+702,balanced,4,3,20,Free a pocket and find the key,1,0.921875,1
+702,balanced,4,3,21,Activate switches in both rooms,1,0.9375,1
+702,balanced,4,3,22,Carry cargo through an arch,1,0.9375,1
+702,balanced,4,3,23,Clear the front of a shutter,1,1.0,1
+703,balanced,4,3,0,Reach a marker,1,1.0,1
+703,balanced,4,3,1,Pick up a parcel,1,1.0,1
+703,balanced,4,3,2,Open a shutter,1,1.0,1
+703,balanced,4,3,3,Press a switch,1,1.0,1
+703,balanced,4,3,4,Deposit carried cargo,1,1.0,1
+703,balanced,4,3,5,Clear a passage,1,1.0,1
+703,balanced,4,3,6,Detour around pillars,1,1.0,1
+703,balanced,4,3,7,Exchange an unwanted item,1,0.78125,0
+703,balanced,4,3,8,Unlock with a carried key,1,1.0,1
+703,balanced,4,3,9,Activate both switches,1,1.0,1
+703,balanced,4,3,10,Collect and deposit cargo,1,0.890625,1
+703,balanced,4,3,11,Clear passage and navigate,1,1.0,1
+703,balanced,4,3,12,Walk through an arch,1,0.96875,1
+703,balanced,4,3,13,Pick the parcel among decoys,1,0.953125,1
+703,balanced,4,3,14,Find a key and unlock,1,1.0,1
+703,balanced,4,3,15,Find a switch beyond an arch,1,0.9375,1
+703,balanced,4,3,16,Exchange then deliver cargo,1,0.484375,0
+703,balanced,4,3,17,Clear passage and exchange,1,0.671875,0
+703,balanced,4,3,18,Open shutter and navigate,1,1.0,1
+703,balanced,4,3,19,Fetch a parcel beyond an arch,1,0.921875,1
+703,balanced,4,3,20,Free a pocket and find the key,1,0.5625,0
+703,balanced,4,3,21,Activate switches in both rooms,1,0.984375,1
+703,balanced,4,3,22,Carry cargo through an arch,1,0.984375,1
+703,balanced,4,3,23,Clear the front of a shutter,1,1.0,1
+701,balanced,4,4,0,Reach a marker,1,1.0,1
+701,balanced,4,4,1,Pick up a parcel,1,1.0,1
+701,balanced,4,4,2,Open a shutter,1,1.0,1
+701,balanced,4,4,3,Press a switch,1,1.0,1
+701,balanced,4,4,4,Deposit carried cargo,1,1.0,1
+701,balanced,4,4,5,Clear a passage,1,0.8125,1
+701,balanced,4,4,6,Detour around pillars,1,0.96875,1
+701,balanced,4,4,7,Exchange an unwanted item,1,1.0,1
+701,balanced,4,4,8,Unlock with a carried key,1,1.0,1
+701,balanced,4,4,9,Activate both switches,1,1.0,1
+701,balanced,4,4,10,Collect and deposit cargo,1,0.9375,1
+701,balanced,4,4,11,Clear passage and navigate,1,0.90625,1
+701,balanced,4,4,12,Walk through an arch,1,0.65625,0
+701,balanced,4,4,13,Pick the parcel among decoys,1,1.0,1
+701,balanced,4,4,14,Find a key and unlock,1,1.0,1
+701,balanced,4,4,15,Find a switch beyond an arch,1,0.6875,0
+701,balanced,4,4,16,Exchange then deliver cargo,1,0.859375,1
+701,balanced,4,4,17,Clear passage and exchange,1,0.84375,1
+701,balanced,4,4,18,Open shutter and navigate,1,1.0,1
+701,balanced,4,4,19,Fetch a parcel beyond an arch,1,0.671875,0
+701,balanced,4,4,20,Free a pocket and find the key,1,0.875,1
+701,balanced,4,4,21,Activate switches in both rooms,1,0.78125,0
+701,balanced,4,4,22,Carry cargo through an arch,1,0.828125,1
+701,balanced,4,4,23,Clear the front of a shutter,1,1.0,1
+702,balanced,4,4,0,Reach a marker,1,1.0,1
+702,balanced,4,4,1,Pick up a parcel,1,1.0,1
+702,balanced,4,4,2,Open a shutter,1,1.0,1
+702,balanced,4,4,3,Press a switch,1,1.0,1
+702,balanced,4,4,4,Deposit carried cargo,1,1.0,1
+702,balanced,4,4,5,Clear a passage,1,0.96875,1
+702,balanced,4,4,6,Detour around pillars,1,1.0,1
+702,balanced,4,4,7,Exchange an unwanted item,1,1.0,1
+702,balanced,4,4,8,Unlock with a carried key,1,1.0,1
+702,balanced,4,4,9,Activate both switches,1,1.0,1
+702,balanced,4,4,10,Collect and deposit cargo,1,0.921875,1
+702,balanced,4,4,11,Clear passage and navigate,1,0.9375,1
+702,balanced,4,4,12,Walk through an arch,1,0.96875,1
+702,balanced,4,4,13,Pick the parcel among decoys,1,1.0,1
+702,balanced,4,4,14,Find a key and unlock,1,1.0,1
+702,balanced,4,4,15,Find a switch beyond an arch,1,0.90625,1
+702,balanced,4,4,16,Exchange then deliver cargo,1,0.8125,1
+702,balanced,4,4,17,Clear passage and exchange,1,0.96875,1
+702,balanced,4,4,18,Open shutter and navigate,1,1.0,1
+702,balanced,4,4,19,Fetch a parcel beyond an arch,1,0.953125,1
+702,balanced,4,4,20,Free a pocket and find the key,1,0.90625,1
+702,balanced,4,4,21,Activate switches in both rooms,1,1.0,1
+702,balanced,4,4,22,Carry cargo through an arch,1,0.90625,1
+702,balanced,4,4,23,Clear the front of a shutter,1,1.0,1
+703,balanced,4,4,0,Reach a marker,1,1.0,1
+703,balanced,4,4,1,Pick up a parcel,1,1.0,1
+703,balanced,4,4,2,Open a shutter,1,1.0,1
+703,balanced,4,4,3,Press a switch,1,1.0,1
+703,balanced,4,4,4,Deposit carried cargo,1,1.0,1
+703,balanced,4,4,5,Clear a passage,1,1.0,1
+703,balanced,4,4,6,Detour around pillars,1,0.984375,1
+703,balanced,4,4,7,Exchange an unwanted item,1,0.625,0
+703,balanced,4,4,8,Unlock with a carried key,1,1.0,1
+703,balanced,4,4,9,Activate both switches,1,1.0,1
+703,balanced,4,4,10,Collect and deposit cargo,1,0.875,1
+703,balanced,4,4,11,Clear passage and navigate,1,0.9375,1
+703,balanced,4,4,12,Walk through an arch,1,0.90625,1
+703,balanced,4,4,13,Pick the parcel among decoys,1,0.9375,1
+703,balanced,4,4,14,Find a key and unlock,1,1.0,1
+703,balanced,4,4,15,Find a switch beyond an arch,1,0.796875,0
+703,balanced,4,4,16,Exchange then deliver cargo,1,0.359375,0
+703,balanced,4,4,17,Clear passage and exchange,1,0.4375,0
+703,balanced,4,4,18,Open shutter and navigate,1,1.0,1
+703,balanced,4,4,19,Fetch a parcel beyond an arch,1,0.828125,1
+703,balanced,4,4,20,Free a pocket and find the key,1,0.578125,0
+703,balanced,4,4,21,Activate switches in both rooms,1,0.71875,0
+703,balanced,4,4,22,Carry cargo through an arch,1,0.828125,1
+703,balanced,4,4,23,Clear the front of a shutter,1,1.0,1
+701,balanced,4,5,0,Reach a marker,1,1.0,1
+701,balanced,4,5,1,Pick up a parcel,1,1.0,1
+701,balanced,4,5,2,Open a shutter,1,1.0,1
+701,balanced,4,5,3,Press a switch,1,1.0,1
+701,balanced,4,5,4,Deposit carried cargo,1,1.0,1
+701,balanced,4,5,5,Clear a passage,1,0.28125,0
+701,balanced,4,5,6,Detour around pillars,1,1.0,1
+701,balanced,4,5,7,Exchange an unwanted item,1,1.0,1
+701,balanced,4,5,8,Unlock with a carried key,1,1.0,1
+701,balanced,4,5,9,Activate both switches,1,1.0,1
+701,balanced,4,5,10,Collect and deposit cargo,1,0.921875,1
+701,balanced,4,5,11,Clear passage and navigate,1,0.5,0
+701,balanced,4,5,12,Walk through an arch,1,0.921875,1
+701,balanced,4,5,13,Pick the parcel among decoys,1,1.0,1
+701,balanced,4,5,14,Find a key and unlock,1,1.0,1
+701,balanced,4,5,15,Find a switch beyond an arch,1,0.9375,1
+701,balanced,4,5,16,Exchange then deliver cargo,1,0.90625,1
+701,balanced,4,5,17,Clear passage and exchange,1,0.53125,0
+701,balanced,4,5,18,Open shutter and navigate,1,1.0,1
+701,balanced,4,5,19,Fetch a parcel beyond an arch,1,0.96875,1
+701,balanced,4,5,20,Free a pocket and find the key,1,0.9375,1
+701,balanced,4,5,21,Activate switches in both rooms,1,1.0,1
+701,balanced,4,5,22,Carry cargo through an arch,1,1.0,1
+701,balanced,4,5,23,Clear the front of a shutter,1,0.953125,1
+702,balanced,4,5,0,Reach a marker,1,1.0,1
+702,balanced,4,5,1,Pick up a parcel,1,1.0,1
+702,balanced,4,5,2,Open a shutter,1,1.0,1
+702,balanced,4,5,3,Press a switch,1,1.0,1
+702,balanced,4,5,4,Deposit carried cargo,1,1.0,1
+702,balanced,4,5,5,Clear a passage,1,0.734375,0
+702,balanced,4,5,6,Detour around pillars,1,1.0,1
+702,balanced,4,5,7,Exchange an unwanted item,1,1.0,1
+702,balanced,4,5,8,Unlock with a carried key,1,1.0,1
+702,balanced,4,5,9,Activate both switches,1,1.0,1
+702,balanced,4,5,10,Collect and deposit cargo,1,1.0,1
+702,balanced,4,5,11,Clear passage and navigate,1,0.6875,0
+702,balanced,4,5,12,Walk through an arch,1,0.46875,0
+702,balanced,4,5,13,Pick the parcel among decoys,1,1.0,1
+702,balanced,4,5,14,Find a key and unlock,1,1.0,1
+702,balanced,4,5,15,Find a switch beyond an arch,1,0.6875,0
+702,balanced,4,5,16,Exchange then deliver cargo,1,1.0,1
+702,balanced,4,5,17,Clear passage and exchange,1,0.859375,1
+702,balanced,4,5,18,Open shutter and navigate,1,0.859375,1
+702,balanced,4,5,19,Fetch a parcel beyond an arch,1,0.828125,1
+702,balanced,4,5,20,Free a pocket and find the key,1,0.921875,1
+702,balanced,4,5,21,Activate switches in both rooms,1,0.90625,1
+702,balanced,4,5,22,Carry cargo through an arch,1,0.9375,1
+702,balanced,4,5,23,Clear the front of a shutter,1,1.0,1
+703,balanced,4,5,0,Reach a marker,1,1.0,1
+703,balanced,4,5,1,Pick up a parcel,1,1.0,1
+703,balanced,4,5,2,Open a shutter,1,1.0,1
+703,balanced,4,5,3,Press a switch,1,1.0,1
+703,balanced,4,5,4,Deposit carried cargo,1,1.0,1
+703,balanced,4,5,5,Clear a passage,1,0.828125,1
+703,balanced,4,5,6,Detour around pillars,1,0.921875,1
+703,balanced,4,5,7,Exchange an unwanted item,1,0.078125,0
+703,balanced,4,5,8,Unlock with a carried key,1,1.0,1
+703,balanced,4,5,9,Activate both switches,1,1.0,1
+703,balanced,4,5,10,Collect and deposit cargo,1,0.875,1
+703,balanced,4,5,11,Clear passage and navigate,1,0.984375,1
+703,balanced,4,5,12,Walk through an arch,1,0.953125,1
+703,balanced,4,5,13,Pick the parcel among decoys,1,0.875,1
+703,balanced,4,5,14,Find a key and unlock,1,1.0,1
+703,balanced,4,5,15,Find a switch beyond an arch,1,0.890625,1
+703,balanced,4,5,16,Exchange then deliver cargo,1,0.25,0
+703,balanced,4,5,17,Clear passage and exchange,1,0.03125,0
+703,balanced,4,5,18,Open shutter and navigate,1,1.0,1
+703,balanced,4,5,19,Fetch a parcel beyond an arch,1,0.875,1
+703,balanced,4,5,20,Free a pocket and find the key,1,0.46875,0
+703,balanced,4,5,21,Activate switches in both rooms,1,0.9375,1
+703,balanced,4,5,22,Carry cargo through an arch,1,0.828125,1
+703,balanced,4,5,23,Clear the front of a shutter,1,1.0,1
+701,balanced,4,6,0,Reach a marker,1,1.0,1
+701,balanced,4,6,1,Pick up a parcel,1,1.0,1
+701,balanced,4,6,2,Open a shutter,1,1.0,1
+701,balanced,4,6,3,Press a switch,1,1.0,1
+701,balanced,4,6,4,Deposit carried cargo,1,1.0,1
+701,balanced,4,6,5,Clear a passage,1,1.0,1
+701,balanced,4,6,6,Detour around pillars,1,1.0,1
+701,balanced,4,6,7,Exchange an unwanted item,1,1.0,1
+701,balanced,4,6,8,Unlock with a carried key,1,1.0,1
+701,balanced,4,6,9,Activate both switches,1,1.0,1
+701,balanced,4,6,10,Collect and deposit cargo,1,0.84375,1
+701,balanced,4,6,11,Clear passage and navigate,1,0.984375,1
+701,balanced,4,6,12,Walk through an arch,1,0.8125,1
+701,balanced,4,6,13,Pick the parcel among decoys,1,1.0,1
+701,balanced,4,6,14,Find a key and unlock,1,1.0,1
+701,balanced,4,6,15,Find a switch beyond an arch,1,0.96875,1
+701,balanced,4,6,16,Exchange then deliver cargo,1,0.71875,0
+701,balanced,4,6,17,Clear passage and exchange,1,0.796875,0
+701,balanced,4,6,18,Open shutter and navigate,1,1.0,1
+701,balanced,4,6,19,Fetch a parcel beyond an arch,1,1.0,1
+701,balanced,4,6,20,Free a pocket and find the key,1,0.859375,1
+701,balanced,4,6,21,Activate switches in both rooms,1,1.0,1
+701,balanced,4,6,22,Carry cargo through an arch,1,1.0,1
+701,balanced,4,6,23,Clear the front of a shutter,1,1.0,1
+702,balanced,4,6,0,Reach a marker,1,1.0,1
+702,balanced,4,6,1,Pick up a parcel,1,1.0,1
+702,balanced,4,6,2,Open a shutter,1,1.0,1
+702,balanced,4,6,3,Press a switch,1,1.0,1
+702,balanced,4,6,4,Deposit carried cargo,1,1.0,1
+702,balanced,4,6,5,Clear a passage,1,0.78125,0
+702,balanced,4,6,6,Detour around pillars,1,1.0,1
+702,balanced,4,6,7,Exchange an unwanted item,1,1.0,1
+702,balanced,4,6,8,Unlock with a carried key,1,1.0,1
+702,balanced,4,6,9,Activate both switches,1,1.0,1
+702,balanced,4,6,10,Collect and deposit cargo,1,0.953125,1
+702,balanced,4,6,11,Clear passage and navigate,1,0.71875,0
+702,balanced,4,6,12,Walk through an arch,1,0.703125,0
+702,balanced,4,6,13,Pick the parcel among decoys,1,1.0,1
+702,balanced,4,6,14,Find a key and unlock,1,1.0,1
+702,balanced,4,6,15,Find a switch beyond an arch,1,0.84375,1
+702,balanced,4,6,16,Exchange then deliver cargo,1,0.984375,1
+702,balanced,4,6,17,Clear passage and exchange,1,0.921875,1
+702,balanced,4,6,18,Open shutter and navigate,1,0.859375,1
+702,balanced,4,6,19,Fetch a parcel beyond an arch,1,0.828125,1
+702,balanced,4,6,20,Free a pocket and find the key,1,0.890625,1
+702,balanced,4,6,21,Activate switches in both rooms,1,0.859375,1
+702,balanced,4,6,22,Carry cargo through an arch,1,0.953125,1
+702,balanced,4,6,23,Clear the front of a shutter,1,1.0,1
+703,balanced,4,6,0,Reach a marker,1,1.0,1
+703,balanced,4,6,1,Pick up a parcel,1,1.0,1
+703,balanced,4,6,2,Open a shutter,1,1.0,1
+703,balanced,4,6,3,Press a switch,1,1.0,1
+703,balanced,4,6,4,Deposit carried cargo,1,1.0,1
+703,balanced,4,6,5,Clear a passage,1,0.734375,0
+703,balanced,4,6,6,Detour around pillars,1,0.9375,1
+703,balanced,4,6,7,Exchange an unwanted item,1,0.359375,0
+703,balanced,4,6,8,Unlock with a carried key,1,1.0,1
+703,balanced,4,6,9,Activate both switches,1,1.0,1
+703,balanced,4,6,10,Collect and deposit cargo,1,0.875,1
+703,balanced,4,6,11,Clear passage and navigate,1,0.984375,1
+703,balanced,4,6,12,Walk through an arch,1,0.96875,1
+703,balanced,4,6,13,Pick the parcel among decoys,1,0.953125,1
+703,balanced,4,6,14,Find a key and unlock,1,1.0,1
+703,balanced,4,6,15,Find a switch beyond an arch,1,0.890625,1
+703,balanced,4,6,16,Exchange then deliver cargo,1,0.5,0
+703,balanced,4,6,17,Clear passage and exchange,1,0.15625,0
+703,balanced,4,6,18,Open shutter and navigate,1,1.0,1
+703,balanced,4,6,19,Fetch a parcel beyond an arch,1,0.890625,1
+703,balanced,4,6,20,Free a pocket and find the key,1,0.65625,0
+703,balanced,4,6,21,Activate switches in both rooms,1,0.890625,1
+703,balanced,4,6,22,Carry cargo through an arch,1,0.921875,1
+703,balanced,4,6,23,Clear the front of a shutter,1,1.0,1
+701,balanced,4,7,0,Reach a marker,1,1.0,1
+701,balanced,4,7,1,Pick up a parcel,1,1.0,1
+701,balanced,4,7,2,Open a shutter,1,0.984375,1
+701,balanced,4,7,3,Press a switch,1,1.0,1
+701,balanced,4,7,4,Deposit carried cargo,1,1.0,1
+701,balanced,4,7,5,Clear a passage,1,0.546875,0
+701,balanced,4,7,6,Detour around pillars,1,0.96875,1
+701,balanced,4,7,7,Exchange an unwanted item,1,1.0,1
+701,balanced,4,7,8,Unlock with a carried key,1,0.765625,0
+701,balanced,4,7,9,Activate both switches,1,1.0,1
+701,balanced,4,7,10,Collect and deposit cargo,1,0.90625,1
+701,balanced,4,7,11,Clear passage and navigate,1,0.78125,0
+701,balanced,4,7,12,Walk through an arch,1,0.375,0
+701,balanced,4,7,13,Pick the parcel among decoys,1,1.0,1
+701,balanced,4,7,14,Find a key and unlock,1,1.0,1
+701,balanced,4,7,15,Find a switch beyond an arch,1,0.40625,0
+701,balanced,4,7,16,Exchange then deliver cargo,1,0.828125,1
+701,balanced,4,7,17,Clear passage and exchange,1,0.859375,1
+701,balanced,4,7,18,Open shutter and navigate,1,0.96875,1
+701,balanced,4,7,19,Fetch a parcel beyond an arch,1,0.671875,0
+701,balanced,4,7,20,Free a pocket and find the key,1,0.953125,1
+701,balanced,4,7,21,Activate switches in both rooms,1,0.890625,1
+701,balanced,4,7,22,Carry cargo through an arch,1,0.53125,0
+701,balanced,4,7,23,Clear the front of a shutter,1,1.0,1
+702,balanced,4,7,0,Reach a marker,1,1.0,1
+702,balanced,4,7,1,Pick up a parcel,1,1.0,1
+702,balanced,4,7,2,Open a shutter,1,1.0,1
+702,balanced,4,7,3,Press a switch,1,1.0,1
+702,balanced,4,7,4,Deposit carried cargo,1,1.0,1
+702,balanced,4,7,5,Clear a passage,1,0.9375,1
+702,balanced,4,7,6,Detour around pillars,1,0.890625,1
+702,balanced,4,7,7,Exchange an unwanted item,1,1.0,1
+702,balanced,4,7,8,Unlock with a carried key,1,1.0,1
+702,balanced,4,7,9,Activate both switches,1,1.0,1
+702,balanced,4,7,10,Collect and deposit cargo,1,0.9375,1
+702,balanced,4,7,11,Clear passage and navigate,1,0.921875,1
+702,balanced,4,7,12,Walk through an arch,1,0.40625,0
+702,balanced,4,7,13,Pick the parcel among decoys,1,1.0,1
+702,balanced,4,7,14,Find a key and unlock,1,1.0,1
+702,balanced,4,7,15,Find a switch beyond an arch,1,0.375,0
+702,balanced,4,7,16,Exchange then deliver cargo,1,0.921875,1
+702,balanced,4,7,17,Clear passage and exchange,1,0.96875,1
+702,balanced,4,7,18,Open shutter and navigate,1,0.953125,1
+702,balanced,4,7,19,Fetch a parcel beyond an arch,1,0.578125,0
+702,balanced,4,7,20,Free a pocket and find the key,1,0.828125,1
+702,balanced,4,7,21,Activate switches in both rooms,1,0.84375,1
+702,balanced,4,7,22,Carry cargo through an arch,1,0.625,0
+702,balanced,4,7,23,Clear the front of a shutter,1,1.0,1
+703,balanced,4,7,0,Reach a marker,1,1.0,1
+703,balanced,4,7,1,Pick up a parcel,1,1.0,1
+703,balanced,4,7,2,Open a shutter,1,1.0,1
+703,balanced,4,7,3,Press a switch,1,1.0,1
+703,balanced,4,7,4,Deposit carried cargo,1,0.9375,1
+703,balanced,4,7,5,Clear a passage,1,0.40625,0
+703,balanced,4,7,6,Detour around pillars,1,0.96875,1
+703,balanced,4,7,7,Exchange an unwanted item,1,1.0,1
+703,balanced,4,7,8,Unlock with a carried key,1,0.984375,1
+703,balanced,4,7,9,Activate both switches,1,1.0,1
+703,balanced,4,7,10,Collect and deposit cargo,1,0.8125,1
+703,balanced,4,7,11,Clear passage and navigate,1,0.78125,0
+703,balanced,4,7,12,Walk through an arch,1,0.53125,0
+703,balanced,4,7,13,Pick the parcel among decoys,1,1.0,1
+703,balanced,4,7,14,Find a key and unlock,1,1.0,1
+703,balanced,4,7,15,Find a switch beyond an arch,1,0.328125,0
+703,balanced,4,7,16,Exchange then deliver cargo,1,0.578125,0
+703,balanced,4,7,17,Clear passage and exchange,1,0.9375,1
+703,balanced,4,7,18,Open shutter and navigate,1,1.0,1
+703,balanced,4,7,19,Fetch a parcel beyond an arch,1,0.609375,0
+703,balanced,4,7,20,Free a pocket and find the key,1,0.75,0
+703,balanced,4,7,21,Activate switches in both rooms,1,0.53125,0
+703,balanced,4,7,22,Carry cargo through an arch,1,0.40625,0
+703,balanced,4,7,23,Clear the front of a shutter,1,1.0,1
+701,balanced,4,8,0,Reach a marker,1,1.0,1
+701,balanced,4,8,1,Pick up a parcel,1,1.0,1
+701,balanced,4,8,2,Open a shutter,1,1.0,1
+701,balanced,4,8,3,Press a switch,1,1.0,1
+701,balanced,4,8,4,Deposit carried cargo,1,0.8125,1
+701,balanced,4,8,5,Clear a passage,1,0.984375,1
+701,balanced,4,8,6,Detour around pillars,1,0.984375,1
+701,balanced,4,8,7,Exchange an unwanted item,1,1.0,1
+701,balanced,4,8,8,Unlock with a carried key,1,0.59375,0
+701,balanced,4,8,9,Activate both switches,1,1.0,1
+701,balanced,4,8,10,Collect and deposit cargo,1,0.890625,1
+701,balanced,4,8,11,Clear passage and navigate,1,0.84375,1
+701,balanced,4,8,12,Walk through an arch,1,0.234375,0
+701,balanced,4,8,13,Pick the parcel among decoys,1,1.0,1
+701,balanced,4,8,14,Find a key and unlock,1,1.0,1
+701,balanced,4,8,15,Find a switch beyond an arch,1,0.203125,0
+701,balanced,4,8,16,Exchange then deliver cargo,1,0.5625,0
+701,balanced,4,8,17,Clear passage and exchange,1,0.890625,1
+701,balanced,4,8,18,Open shutter and navigate,1,0.96875,1
+701,balanced,4,8,19,Fetch a parcel beyond an arch,1,0.453125,0
+701,balanced,4,8,20,Free a pocket and find the key,1,0.59375,0
+701,balanced,4,8,21,Activate switches in both rooms,1,0.53125,0
+701,balanced,4,8,22,Carry cargo through an arch,1,0.21875,0
+701,balanced,4,8,23,Clear the front of a shutter,1,1.0,1
+702,balanced,4,8,0,Reach a marker,1,0.609375,0
+702,balanced,4,8,1,Pick up a parcel,1,1.0,1
+702,balanced,4,8,2,Open a shutter,1,1.0,1
+702,balanced,4,8,3,Press a switch,1,1.0,1
+702,balanced,4,8,4,Deposit carried cargo,1,1.0,1
+702,balanced,4,8,5,Clear a passage,1,1.0,1
+702,balanced,4,8,6,Detour around pillars,1,0.578125,0
+702,balanced,4,8,7,Exchange an unwanted item,1,1.0,1
+702,balanced,4,8,8,Unlock with a carried key,1,1.0,1
+702,balanced,4,8,9,Activate both switches,1,1.0,1
+702,balanced,4,8,10,Collect and deposit cargo,1,0.875,1
+702,balanced,4,8,11,Clear passage and navigate,1,0.328125,0
+702,balanced,4,8,12,Walk through an arch,1,0.171875,0
+702,balanced,4,8,13,Pick the parcel among decoys,1,1.0,1
+702,balanced,4,8,14,Find a key and unlock,1,1.0,1
+702,balanced,4,8,15,Find a switch beyond an arch,1,0.484375,0
+702,balanced,4,8,16,Exchange then deliver cargo,1,0.546875,0
+702,balanced,4,8,17,Clear passage and exchange,1,0.953125,1
+702,balanced,4,8,18,Open shutter and navigate,1,0.53125,0
+702,balanced,4,8,19,Fetch a parcel beyond an arch,1,0.53125,0
+702,balanced,4,8,20,Free a pocket and find the key,1,0.5,0
+702,balanced,4,8,21,Activate switches in both rooms,1,0.703125,0
+702,balanced,4,8,22,Carry cargo through an arch,1,0.546875,0
+702,balanced,4,8,23,Clear the front of a shutter,1,1.0,1
+703,balanced,4,8,0,Reach a marker,1,1.0,1
+703,balanced,4,8,1,Pick up a parcel,1,0.890625,1
+703,balanced,4,8,2,Open a shutter,1,1.0,1
+703,balanced,4,8,3,Press a switch,1,1.0,1
+703,balanced,4,8,4,Deposit carried cargo,1,0.921875,1
+703,balanced,4,8,5,Clear a passage,1,0.28125,0
+703,balanced,4,8,6,Detour around pillars,1,0.875,1
+703,balanced,4,8,7,Exchange an unwanted item,1,1.0,1
+703,balanced,4,8,8,Unlock with a carried key,1,1.0,1
+703,balanced,4,8,9,Activate both switches,1,1.0,1
+703,balanced,4,8,10,Collect and deposit cargo,1,0.875,1
+703,balanced,4,8,11,Clear passage and navigate,1,0.859375,1
+703,balanced,4,8,12,Walk through an arch,1,0.171875,0
+703,balanced,4,8,13,Pick the parcel among decoys,1,0.96875,1
+703,balanced,4,8,14,Find a key and unlock,1,1.0,1
+703,balanced,4,8,15,Find a switch beyond an arch,1,0.1875,0
+703,balanced,4,8,16,Exchange then deliver cargo,1,0.625,0
+703,balanced,4,8,17,Clear passage and exchange,1,0.921875,1
+703,balanced,4,8,18,Open shutter and navigate,1,1.0,1
+703,balanced,4,8,19,Fetch a parcel beyond an arch,1,0.296875,0
+703,balanced,4,8,20,Free a pocket and find the key,1,0.953125,1
+703,balanced,4,8,21,Activate switches in both rooms,1,0.859375,1
+703,balanced,4,8,22,Carry cargo through an arch,1,0.1875,0
+703,balanced,4,8,23,Clear the front of a shutter,1,1.0,1
+701,balanced,4,9,0,Reach a marker,1,1.0,1
+701,balanced,4,9,1,Pick up a parcel,1,1.0,1
+701,balanced,4,9,2,Open a shutter,1,1.0,1
+701,balanced,4,9,3,Press a switch,1,1.0,1
+701,balanced,4,9,4,Deposit carried cargo,1,1.0,1
+701,balanced,4,9,5,Clear a passage,1,0.890625,1
+701,balanced,4,9,6,Detour around pillars,1,0.921875,1
+701,balanced,4,9,7,Exchange an unwanted item,1,1.0,1
+701,balanced,4,9,8,Unlock with a carried key,1,1.0,1
+701,balanced,4,9,9,Activate both switches,1,1.0,1
+701,balanced,4,9,10,Collect and deposit cargo,1,0.953125,1
+701,balanced,4,9,11,Clear passage and navigate,1,0.6875,0
+701,balanced,4,9,12,Walk through an arch,1,0.09375,0
+701,balanced,4,9,13,Pick the parcel among decoys,1,1.0,1
+701,balanced,4,9,14,Find a key and unlock,1,1.0,1
+701,balanced,4,9,15,Find a switch beyond an arch,1,0.03125,0
+701,balanced,4,9,16,Exchange then deliver cargo,1,1.0,1
+701,balanced,4,9,17,Clear passage and exchange,1,0.890625,1
+701,balanced,4,9,18,Open shutter and navigate,1,0.8125,1
+701,balanced,4,9,19,Fetch a parcel beyond an arch,1,0.453125,0
+701,balanced,4,9,20,Free a pocket and find the key,1,0.828125,1
+701,balanced,4,9,21,Activate switches in both rooms,1,0.203125,0
+701,balanced,4,9,22,Carry cargo through an arch,1,0.71875,0
+701,balanced,4,9,23,Clear the front of a shutter,1,1.0,1
+702,balanced,4,9,0,Reach a marker,1,0.984375,1
+702,balanced,4,9,1,Pick up a parcel,1,0.984375,1
+702,balanced,4,9,2,Open a shutter,1,1.0,1
+702,balanced,4,9,3,Press a switch,1,1.0,1
+702,balanced,4,9,4,Deposit carried cargo,1,1.0,1
+702,balanced,4,9,5,Clear a passage,1,0.65625,0
+702,balanced,4,9,6,Detour around pillars,1,0.90625,1
+702,balanced,4,9,7,Exchange an unwanted item,1,0.34375,0
+702,balanced,4,9,8,Unlock with a carried key,1,1.0,1
+702,balanced,4,9,9,Activate both switches,1,1.0,1
+702,balanced,4,9,10,Collect and deposit cargo,1,0.921875,1
+702,balanced,4,9,11,Clear passage and navigate,1,0.828125,1
+702,balanced,4,9,12,Walk through an arch,1,0.765625,0
+702,balanced,4,9,13,Pick the parcel among decoys,1,0.828125,1
+702,balanced,4,9,14,Find a key and unlock,1,1.0,1
+702,balanced,4,9,15,Find a switch beyond an arch,1,0.984375,1
+702,balanced,4,9,16,Exchange then deliver cargo,1,0.5625,0
+702,balanced,4,9,17,Clear passage and exchange,1,0.671875,0
+702,balanced,4,9,18,Open shutter and navigate,1,0.96875,1
+702,balanced,4,9,19,Fetch a parcel beyond an arch,1,0.90625,1
+702,balanced,4,9,20,Free a pocket and find the key,1,0.359375,0
+702,balanced,4,9,21,Activate switches in both rooms,1,0.984375,1
+702,balanced,4,9,22,Carry cargo through an arch,1,0.796875,0
+702,balanced,4,9,23,Clear the front of a shutter,1,1.0,1
+703,balanced,4,9,0,Reach a marker,1,1.0,1
+703,balanced,4,9,1,Pick up a parcel,1,0.75,0
+703,balanced,4,9,2,Open a shutter,1,1.0,1
+703,balanced,4,9,3,Press a switch,1,1.0,1
+703,balanced,4,9,4,Deposit carried cargo,1,0.984375,1
+703,balanced,4,9,5,Clear a passage,1,0.0625,0
+703,balanced,4,9,6,Detour around pillars,1,0.921875,1
+703,balanced,4,9,7,Exchange an unwanted item,1,1.0,1
+703,balanced,4,9,8,Unlock with a carried key,1,0.984375,1
+703,balanced,4,9,9,Activate both switches,1,1.0,1
+703,balanced,4,9,10,Collect and deposit cargo,1,0.953125,1
+703,balanced,4,9,11,Clear passage and navigate,1,0.1875,0
+703,balanced,4,9,12,Walk through an arch,1,0.09375,0
+703,balanced,4,9,13,Pick the parcel among decoys,1,0.953125,1
+703,balanced,4,9,14,Find a key and unlock,1,1.0,1
+703,balanced,4,9,15,Find a switch beyond an arch,1,0.03125,0
+703,balanced,4,9,16,Exchange then deliver cargo,1,1.0,1
+703,balanced,4,9,17,Clear passage and exchange,1,0.265625,0
+703,balanced,4,9,18,Open shutter and navigate,1,0.8125,1
+703,balanced,4,9,19,Fetch a parcel beyond an arch,1,0.125,0
+703,balanced,4,9,20,Free a pocket and find the key,1,0.9375,1
+703,balanced,4,9,21,Activate switches in both rooms,1,0.140625,0
+703,balanced,4,9,22,Carry cargo through an arch,1,0.046875,0
+703,balanced,4,9,23,Clear the front of a shutter,1,1.0,1
+704,six,1,0,0,Reach a marker,1,1.0,1
+704,six,1,0,1,Pick up a parcel,1,1.0,1
+704,six,1,0,2,Open a shutter,1,1.0,1
+704,six,1,0,3,Press a switch,1,1.0,1
+704,six,1,0,4,Deposit carried cargo,1,1.0,1
+704,six,1,0,5,Clear a passage,1,1.0,1
+704,six,1,0,6,Detour around pillars,0,0.84375,1
+704,six,1,0,7,Exchange an unwanted item,0,0.0,0
+704,six,1,0,8,Unlock with a carried key,0,0.71875,0
+704,six,1,0,9,Activate both switches,0,1.0,1
+704,six,1,0,10,Collect and deposit cargo,0,0.28125,0
+704,six,1,0,11,Clear passage and navigate,0,0.453125,0
+704,six,1,0,12,Walk through an arch,0,0.265625,0
+704,six,1,0,13,Pick the parcel among decoys,0,0.625,0
+704,six,1,0,14,Find a key and unlock,0,0.640625,0
+704,six,1,0,15,Find a switch beyond an arch,0,0.296875,0
+704,six,1,0,16,Exchange then deliver cargo,0,0.0,0
+704,six,1,0,17,Clear passage and exchange,0,0.0,0
+704,six,1,0,18,Open shutter and navigate,0,0.1875,0
+704,six,1,0,19,Fetch a parcel beyond an arch,0,0.28125,0
+704,six,1,0,20,Free a pocket and find the key,0,0.0,0
+704,six,1,0,21,Activate switches in both rooms,0,0.359375,0
+704,six,1,0,22,Carry cargo through an arch,0,0.1875,0
+704,six,1,0,23,Clear the front of a shutter,0,1.0,1
+705,six,1,0,0,Reach a marker,1,1.0,1
+705,six,1,0,1,Pick up a parcel,1,1.0,1
+705,six,1,0,2,Open a shutter,1,1.0,1
+705,six,1,0,3,Press a switch,1,1.0,1
+705,six,1,0,4,Deposit carried cargo,1,1.0,1
+705,six,1,0,5,Clear a passage,1,1.0,1
+705,six,1,0,6,Detour around pillars,0,0.828125,1
+705,six,1,0,7,Exchange an unwanted item,0,0.0,0
+705,six,1,0,8,Unlock with a carried key,0,0.890625,1
+705,six,1,0,9,Activate both switches,0,1.0,1
+705,six,1,0,10,Collect and deposit cargo,0,0.1875,0
+705,six,1,0,11,Clear passage and navigate,0,0.1875,0
+705,six,1,0,12,Walk through an arch,0,0.125,0
+705,six,1,0,13,Pick the parcel among decoys,0,0.59375,0
+705,six,1,0,14,Find a key and unlock,0,0.734375,0
+705,six,1,0,15,Find a switch beyond an arch,0,0.15625,0
+705,six,1,0,16,Exchange then deliver cargo,0,0.0,0
+705,six,1,0,17,Clear passage and exchange,0,0.0,0
+705,six,1,0,18,Open shutter and navigate,0,0.09375,0
+705,six,1,0,19,Fetch a parcel beyond an arch,0,0.203125,0
+705,six,1,0,20,Free a pocket and find the key,0,0.0,0
+705,six,1,0,21,Activate switches in both rooms,0,0.234375,0
+705,six,1,0,22,Carry cargo through an arch,0,0.171875,0
+705,six,1,0,23,Clear the front of a shutter,0,1.0,1
+706,six,1,0,0,Reach a marker,1,1.0,1
+706,six,1,0,1,Pick up a parcel,1,1.0,1
+706,six,1,0,2,Open a shutter,1,1.0,1
+706,six,1,0,3,Press a switch,1,1.0,1
+706,six,1,0,4,Deposit carried cargo,1,1.0,1
+706,six,1,0,5,Clear a passage,1,1.0,1
+706,six,1,0,6,Detour around pillars,0,0.84375,1
+706,six,1,0,7,Exchange an unwanted item,0,0.0,0
+706,six,1,0,8,Unlock with a carried key,0,0.765625,0
+706,six,1,0,9,Activate both switches,0,0.984375,1
+706,six,1,0,10,Collect and deposit cargo,0,0.09375,0
+706,six,1,0,11,Clear passage and navigate,0,0.171875,0
+706,six,1,0,12,Walk through an arch,0,0.125,0
+706,six,1,0,13,Pick the parcel among decoys,0,0.4375,0
+706,six,1,0,14,Find a key and unlock,0,0.625,0
+706,six,1,0,15,Find a switch beyond an arch,0,0.125,0
+706,six,1,0,16,Exchange then deliver cargo,0,0.0,0
+706,six,1,0,17,Clear passage and exchange,0,0.0,0
+706,six,1,0,18,Open shutter and navigate,0,0.34375,0
+706,six,1,0,19,Fetch a parcel beyond an arch,0,0.140625,0
+706,six,1,0,20,Free a pocket and find the key,0,0.0,0
+706,six,1,0,21,Activate switches in both rooms,0,0.109375,0
+706,six,1,0,22,Carry cargo through an arch,0,0.28125,0
+706,six,1,0,23,Clear the front of a shutter,0,0.859375,1
+704,twelve,2,0,0,Reach a marker,1,1.0,1
+704,twelve,2,0,1,Pick up a parcel,1,1.0,1
+704,twelve,2,0,2,Open a shutter,1,1.0,1
+704,twelve,2,0,3,Press a switch,1,1.0,1
+704,twelve,2,0,4,Deposit carried cargo,1,1.0,1
+704,twelve,2,0,5,Clear a passage,1,1.0,1
+704,twelve,2,0,6,Detour around pillars,0,0.953125,1
+704,twelve,2,0,7,Exchange an unwanted item,0,1.0,1
+704,twelve,2,0,8,Unlock with a carried key,0,1.0,1
+704,twelve,2,0,9,Activate both switches,0,1.0,1
+704,twelve,2,0,10,Collect and deposit cargo,0,0.671875,0
+704,twelve,2,0,11,Clear passage and navigate,0,1.0,1
+704,twelve,2,0,12,Walk through an arch,1,1.0,1
+704,twelve,2,0,13,Pick the parcel among decoys,1,1.0,1
+704,twelve,2,0,14,Find a key and unlock,1,1.0,1
+704,twelve,2,0,15,Find a switch beyond an arch,1,1.0,1
+704,twelve,2,0,16,Exchange then deliver cargo,1,0.421875,0
+704,twelve,2,0,17,Clear passage and exchange,1,0.984375,1
+704,twelve,2,0,18,Open shutter and navigate,0,0.796875,0
+704,twelve,2,0,19,Fetch a parcel beyond an arch,0,1.0,1
+704,twelve,2,0,20,Free a pocket and find the key,0,0.859375,1
+704,twelve,2,0,21,Activate switches in both rooms,0,1.0,1
+704,twelve,2,0,22,Carry cargo through an arch,0,0.984375,1
+704,twelve,2,0,23,Clear the front of a shutter,0,1.0,1
+705,twelve,2,0,0,Reach a marker,1,1.0,1
+705,twelve,2,0,1,Pick up a parcel,1,1.0,1
+705,twelve,2,0,2,Open a shutter,1,1.0,1
+705,twelve,2,0,3,Press a switch,1,1.0,1
+705,twelve,2,0,4,Deposit carried cargo,1,1.0,1
+705,twelve,2,0,5,Clear a passage,1,1.0,1
+705,twelve,2,0,6,Detour around pillars,0,0.984375,1
+705,twelve,2,0,7,Exchange an unwanted item,0,0.0,0
+705,twelve,2,0,8,Unlock with a carried key,0,0.890625,1
+705,twelve,2,0,9,Activate both switches,0,1.0,1
+705,twelve,2,0,10,Collect and deposit cargo,0,0.09375,0
+705,twelve,2,0,11,Clear passage and navigate,0,1.0,1
+705,twelve,2,0,12,Walk through an arch,0,1.0,1
+705,twelve,2,0,13,Pick the parcel among decoys,0,0.546875,0
+705,twelve,2,0,14,Find a key and unlock,0,0.265625,0
+705,twelve,2,0,15,Find a switch beyond an arch,0,1.0,1
+705,twelve,2,0,16,Exchange then deliver cargo,0,0.0,0
+705,twelve,2,0,17,Clear passage and exchange,0,0.0,0
+705,twelve,2,0,18,Open shutter and navigate,1,1.0,1
+705,twelve,2,0,19,Fetch a parcel beyond an arch,1,1.0,1
+705,twelve,2,0,20,Free a pocket and find the key,1,0.0,0
+705,twelve,2,0,21,Activate switches in both rooms,1,1.0,1
+705,twelve,2,0,22,Carry cargo through an arch,1,1.0,1
+705,twelve,2,0,23,Clear the front of a shutter,1,1.0,1
+706,twelve,2,0,0,Reach a marker,1,1.0,1
+706,twelve,2,0,1,Pick up a parcel,1,1.0,1
+706,twelve,2,0,2,Open a shutter,1,1.0,1
+706,twelve,2,0,3,Press a switch,1,1.0,1
+706,twelve,2,0,4,Deposit carried cargo,1,1.0,1
+706,twelve,2,0,5,Clear a passage,1,1.0,1
+706,twelve,2,0,6,Detour around pillars,0,1.0,1
+706,twelve,2,0,7,Exchange an unwanted item,0,0.0,0
+706,twelve,2,0,8,Unlock with a carried key,0,0.40625,0
+706,twelve,2,0,9,Activate both switches,0,1.0,1
+706,twelve,2,0,10,Collect and deposit cargo,0,0.046875,0
+706,twelve,2,0,11,Clear passage and navigate,0,1.0,1
+706,twelve,2,0,12,Walk through an arch,0,1.0,1
+706,twelve,2,0,13,Pick the parcel among decoys,0,0.3125,0
+706,twelve,2,0,14,Find a key and unlock,0,0.046875,0
+706,twelve,2,0,15,Find a switch beyond an arch,0,1.0,1
+706,twelve,2,0,16,Exchange then deliver cargo,0,0.0,0
+706,twelve,2,0,17,Clear passage and exchange,0,0.0,0
+706,twelve,2,0,18,Open shutter and navigate,1,1.0,1
+706,twelve,2,0,19,Fetch a parcel beyond an arch,1,1.0,1
+706,twelve,2,0,20,Free a pocket and find the key,1,0.0,0
+706,twelve,2,0,21,Activate switches in both rooms,1,1.0,1
+706,twelve,2,0,22,Carry cargo through an arch,1,1.0,1
+706,twelve,2,0,23,Clear the front of a shutter,1,1.0,1
+704,eighteen,3,0,0,Reach a marker,1,1.0,1
+704,eighteen,3,0,1,Pick up a parcel,1,1.0,1
+704,eighteen,3,0,2,Open a shutter,1,1.0,1
+704,eighteen,3,0,3,Press a switch,1,1.0,1
+704,eighteen,3,0,4,Deposit carried cargo,1,1.0,1
+704,eighteen,3,0,5,Clear a passage,1,1.0,1
+704,eighteen,3,0,6,Detour around pillars,0,1.0,1
+704,eighteen,3,0,7,Exchange an unwanted item,0,1.0,1
+704,eighteen,3,0,8,Unlock with a carried key,0,1.0,1
+704,eighteen,3,0,9,Activate both switches,0,1.0,1
+704,eighteen,3,0,10,Collect and deposit cargo,0,0.9375,1
+704,eighteen,3,0,11,Clear passage and navigate,0,1.0,1
+704,eighteen,3,0,12,Walk through an arch,1,1.0,1
+704,eighteen,3,0,13,Pick the parcel among decoys,1,1.0,1
+704,eighteen,3,0,14,Find a key and unlock,1,1.0,1
+704,eighteen,3,0,15,Find a switch beyond an arch,1,1.0,1
+704,eighteen,3,0,16,Exchange then deliver cargo,1,0.96875,1
+704,eighteen,3,0,17,Clear passage and exchange,1,1.0,1
+704,eighteen,3,0,18,Open shutter and navigate,1,1.0,1
+704,eighteen,3,0,19,Fetch a parcel beyond an arch,1,1.0,1
+704,eighteen,3,0,20,Free a pocket and find the key,1,0.984375,1
+704,eighteen,3,0,21,Activate switches in both rooms,1,1.0,1
+704,eighteen,3,0,22,Carry cargo through an arch,1,1.0,1
+704,eighteen,3,0,23,Clear the front of a shutter,1,1.0,1
+705,eighteen,3,0,0,Reach a marker,1,1.0,1
+705,eighteen,3,0,1,Pick up a parcel,1,1.0,1
+705,eighteen,3,0,2,Open a shutter,1,1.0,1
+705,eighteen,3,0,3,Press a switch,1,1.0,1
+705,eighteen,3,0,4,Deposit carried cargo,1,1.0,1
+705,eighteen,3,0,5,Clear a passage,1,1.0,1
+705,eighteen,3,0,6,Detour around pillars,1,1.0,1
+705,eighteen,3,0,7,Exchange an unwanted item,1,0.0,0
+705,eighteen,3,0,8,Unlock with a carried key,1,1.0,1
+705,eighteen,3,0,9,Activate both switches,1,1.0,1
+705,eighteen,3,0,10,Collect and deposit cargo,1,1.0,1
+705,eighteen,3,0,11,Clear passage and navigate,1,1.0,1
+705,eighteen,3,0,12,Walk through an arch,0,1.0,1
+705,eighteen,3,0,13,Pick the parcel among decoys,0,0.53125,0
+705,eighteen,3,0,14,Find a key and unlock,0,0.171875,0
+705,eighteen,3,0,15,Find a switch beyond an arch,0,1.0,1
+705,eighteen,3,0,16,Exchange then deliver cargo,0,0.0,0
+705,eighteen,3,0,17,Clear passage and exchange,0,0.0,0
+705,eighteen,3,0,18,Open shutter and navigate,1,1.0,1
+705,eighteen,3,0,19,Fetch a parcel beyond an arch,1,1.0,1
+705,eighteen,3,0,20,Free a pocket and find the key,1,0.0,0
+705,eighteen,3,0,21,Activate switches in both rooms,1,1.0,1
+705,eighteen,3,0,22,Carry cargo through an arch,1,1.0,1
+705,eighteen,3,0,23,Clear the front of a shutter,1,1.0,1
+706,eighteen,3,0,0,Reach a marker,1,1.0,1
+706,eighteen,3,0,1,Pick up a parcel,1,1.0,1
+706,eighteen,3,0,2,Open a shutter,1,1.0,1
+706,eighteen,3,0,3,Press a switch,1,1.0,1
+706,eighteen,3,0,4,Deposit carried cargo,1,1.0,1
+706,eighteen,3,0,5,Clear a passage,1,1.0,1
+706,eighteen,3,0,6,Detour around pillars,0,1.0,1
+706,eighteen,3,0,7,Exchange an unwanted item,0,0.953125,1
+706,eighteen,3,0,8,Unlock with a carried key,0,1.0,1
+706,eighteen,3,0,9,Activate both switches,0,1.0,1
+706,eighteen,3,0,10,Collect and deposit cargo,0,0.921875,1
+706,eighteen,3,0,11,Clear passage and navigate,0,1.0,1
+706,eighteen,3,0,12,Walk through an arch,1,1.0,1
+706,eighteen,3,0,13,Pick the parcel among decoys,1,0.984375,1
+706,eighteen,3,0,14,Find a key and unlock,1,1.0,1
+706,eighteen,3,0,15,Find a switch beyond an arch,1,1.0,1
+706,eighteen,3,0,16,Exchange then deliver cargo,1,0.515625,0
+706,eighteen,3,0,17,Clear passage and exchange,1,1.0,1
+706,eighteen,3,0,18,Open shutter and navigate,1,1.0,1
+706,eighteen,3,0,19,Fetch a parcel beyond an arch,1,1.0,1
+706,eighteen,3,0,20,Free a pocket and find the key,1,0.421875,0
+706,eighteen,3,0,21,Activate switches in both rooms,1,1.0,1
+706,eighteen,3,0,22,Carry cargo through an arch,1,1.0,1
+706,eighteen,3,0,23,Clear the front of a shutter,1,1.0,1
+704,full,4,0,0,Reach a marker,1,1.0,1
+704,full,4,0,1,Pick up a parcel,1,1.0,1
+704,full,4,0,2,Open a shutter,1,1.0,1
+704,full,4,0,3,Press a switch,1,1.0,1
+704,full,4,0,4,Deposit carried cargo,1,1.0,1
+704,full,4,0,5,Clear a passage,1,1.0,1
+704,full,4,0,6,Detour around pillars,1,1.0,1
+704,full,4,0,7,Exchange an unwanted item,1,1.0,1
+704,full,4,0,8,Unlock with a carried key,1,1.0,1
+704,full,4,0,9,Activate both switches,1,1.0,1
+704,full,4,0,10,Collect and deposit cargo,1,1.0,1
+704,full,4,0,11,Clear passage and navigate,1,1.0,1
+704,full,4,0,12,Walk through an arch,1,1.0,1
+704,full,4,0,13,Pick the parcel among decoys,1,1.0,1
+704,full,4,0,14,Find a key and unlock,1,1.0,1
+704,full,4,0,15,Find a switch beyond an arch,1,1.0,1
+704,full,4,0,16,Exchange then deliver cargo,1,1.0,1
+704,full,4,0,17,Clear passage and exchange,1,1.0,1
+704,full,4,0,18,Open shutter and navigate,1,1.0,1
+704,full,4,0,19,Fetch a parcel beyond an arch,1,1.0,1
+704,full,4,0,20,Free a pocket and find the key,1,1.0,1
+704,full,4,0,21,Activate switches in both rooms,1,1.0,1
+704,full,4,0,22,Carry cargo through an arch,1,1.0,1
+704,full,4,0,23,Clear the front of a shutter,1,1.0,1
+705,full,4,0,0,Reach a marker,1,1.0,1
+705,full,4,0,1,Pick up a parcel,1,1.0,1
+705,full,4,0,2,Open a shutter,1,1.0,1
+705,full,4,0,3,Press a switch,1,1.0,1
+705,full,4,0,4,Deposit carried cargo,1,1.0,1
+705,full,4,0,5,Clear a passage,1,1.0,1
+705,full,4,0,6,Detour around pillars,1,1.0,1
+705,full,4,0,7,Exchange an unwanted item,1,0.0,0
+705,full,4,0,8,Unlock with a carried key,1,1.0,1
+705,full,4,0,9,Activate both switches,1,1.0,1
+705,full,4,0,10,Collect and deposit cargo,1,1.0,1
+705,full,4,0,11,Clear passage and navigate,1,1.0,1
+705,full,4,0,12,Walk through an arch,1,1.0,1
+705,full,4,0,13,Pick the parcel among decoys,1,0.734375,0
+705,full,4,0,14,Find a key and unlock,1,1.0,1
+705,full,4,0,15,Find a switch beyond an arch,1,1.0,1
+705,full,4,0,16,Exchange then deliver cargo,1,0.0,0
+705,full,4,0,17,Clear passage and exchange,1,0.0,0
+705,full,4,0,18,Open shutter and navigate,1,1.0,1
+705,full,4,0,19,Fetch a parcel beyond an arch,1,1.0,1
+705,full,4,0,20,Free a pocket and find the key,1,0.0,0
+705,full,4,0,21,Activate switches in both rooms,1,1.0,1
+705,full,4,0,22,Carry cargo through an arch,1,1.0,1
+705,full,4,0,23,Clear the front of a shutter,1,1.0,1
+706,full,4,0,0,Reach a marker,1,1.0,1
+706,full,4,0,1,Pick up a parcel,1,1.0,1
+706,full,4,0,2,Open a shutter,1,1.0,1
+706,full,4,0,3,Press a switch,1,1.0,1
+706,full,4,0,4,Deposit carried cargo,1,1.0,1
+706,full,4,0,5,Clear a passage,1,1.0,1
+706,full,4,0,6,Detour around pillars,1,1.0,1
+706,full,4,0,7,Exchange an unwanted item,1,1.0,1
+706,full,4,0,8,Unlock with a carried key,1,1.0,1
+706,full,4,0,9,Activate both switches,1,1.0,1
+706,full,4,0,10,Collect and deposit cargo,1,1.0,1
+706,full,4,0,11,Clear passage and navigate,1,1.0,1
+706,full,4,0,12,Walk through an arch,1,1.0,1
+706,full,4,0,13,Pick the parcel among decoys,1,1.0,1
+706,full,4,0,14,Find a key and unlock,1,1.0,1
+706,full,4,0,15,Find a switch beyond an arch,1,1.0,1
+706,full,4,0,16,Exchange then deliver cargo,1,1.0,1
+706,full,4,0,17,Clear passage and exchange,1,1.0,1
+706,full,4,0,18,Open shutter and navigate,1,1.0,1
+706,full,4,0,19,Fetch a parcel beyond an arch,1,1.0,1
+706,full,4,0,20,Free a pocket and find the key,1,0.953125,1
+706,full,4,0,21,Activate switches in both rooms,1,1.0,1
+706,full,4,0,22,Carry cargo through an arch,1,1.0,1
+706,full,4,0,23,Clear the front of a shutter,1,1.0,1
+704,repeat2,2,0,0,Reach a marker,1,1.0,1
+704,repeat2,2,0,1,Pick up a parcel,1,1.0,1
+704,repeat2,2,0,2,Open a shutter,1,1.0,1
+704,repeat2,2,0,3,Press a switch,1,1.0,1
+704,repeat2,2,0,4,Deposit carried cargo,1,1.0,1
+704,repeat2,2,0,5,Clear a passage,1,1.0,1
+704,repeat2,2,0,6,Detour around pillars,0,0.828125,1
+704,repeat2,2,0,7,Exchange an unwanted item,0,0.0,0
+704,repeat2,2,0,8,Unlock with a carried key,0,0.859375,1
+704,repeat2,2,0,9,Activate both switches,0,1.0,1
+704,repeat2,2,0,10,Collect and deposit cargo,0,0.328125,0
+704,repeat2,2,0,11,Clear passage and navigate,0,0.25,0
+704,repeat2,2,0,12,Walk through an arch,0,0.171875,0
+704,repeat2,2,0,13,Pick the parcel among decoys,0,0.484375,0
+704,repeat2,2,0,14,Find a key and unlock,0,0.609375,0
+704,repeat2,2,0,15,Find a switch beyond an arch,0,0.140625,0
+704,repeat2,2,0,16,Exchange then deliver cargo,0,0.0,0
+704,repeat2,2,0,17,Clear passage and exchange,0,0.0,0
+704,repeat2,2,0,18,Open shutter and navigate,0,0.15625,0
+704,repeat2,2,0,19,Fetch a parcel beyond an arch,0,0.296875,0
+704,repeat2,2,0,20,Free a pocket and find the key,0,0.0,0
+704,repeat2,2,0,21,Activate switches in both rooms,0,0.21875,0
+704,repeat2,2,0,22,Carry cargo through an arch,0,0.265625,0
+704,repeat2,2,0,23,Clear the front of a shutter,0,0.890625,1
+705,repeat2,2,0,0,Reach a marker,1,1.0,1
+705,repeat2,2,0,1,Pick up a parcel,1,1.0,1
+705,repeat2,2,0,2,Open a shutter,1,1.0,1
+705,repeat2,2,0,3,Press a switch,1,1.0,1
+705,repeat2,2,0,4,Deposit carried cargo,1,1.0,1
+705,repeat2,2,0,5,Clear a passage,1,1.0,1
+705,repeat2,2,0,6,Detour around pillars,0,0.859375,1
+705,repeat2,2,0,7,Exchange an unwanted item,0,0.0,0
+705,repeat2,2,0,8,Unlock with a carried key,0,0.875,1
+705,repeat2,2,0,9,Activate both switches,0,0.96875,1
+705,repeat2,2,0,10,Collect and deposit cargo,0,0.078125,0
+705,repeat2,2,0,11,Clear passage and navigate,0,0.171875,0
+705,repeat2,2,0,12,Walk through an arch,0,0.09375,0
+705,repeat2,2,0,13,Pick the parcel among decoys,0,0.59375,0
+705,repeat2,2,0,14,Find a key and unlock,0,0.4375,0
+705,repeat2,2,0,15,Find a switch beyond an arch,0,0.15625,0
+705,repeat2,2,0,16,Exchange then deliver cargo,0,0.0,0
+705,repeat2,2,0,17,Clear passage and exchange,0,0.0,0
+705,repeat2,2,0,18,Open shutter and navigate,0,0.203125,0
+705,repeat2,2,0,19,Fetch a parcel beyond an arch,0,0.171875,0
+705,repeat2,2,0,20,Free a pocket and find the key,0,0.0,0
+705,repeat2,2,0,21,Activate switches in both rooms,0,0.109375,0
+705,repeat2,2,0,22,Carry cargo through an arch,0,0.15625,0
+705,repeat2,2,0,23,Clear the front of a shutter,0,0.796875,0
+706,repeat2,2,0,0,Reach a marker,1,1.0,1
+706,repeat2,2,0,1,Pick up a parcel,1,1.0,1
+706,repeat2,2,0,2,Open a shutter,1,1.0,1
+706,repeat2,2,0,3,Press a switch,1,1.0,1
+706,repeat2,2,0,4,Deposit carried cargo,1,1.0,1
+706,repeat2,2,0,5,Clear a passage,1,1.0,1
+706,repeat2,2,0,6,Detour around pillars,0,0.84375,1
+706,repeat2,2,0,7,Exchange an unwanted item,0,0.0,0
+706,repeat2,2,0,8,Unlock with a carried key,0,0.75,0
+706,repeat2,2,0,9,Activate both switches,0,0.890625,1
+706,repeat2,2,0,10,Collect and deposit cargo,0,0.015625,0
+706,repeat2,2,0,11,Clear passage and navigate,0,0.1875,0
+706,repeat2,2,0,12,Walk through an arch,0,0.109375,0
+706,repeat2,2,0,13,Pick the parcel among decoys,0,0.421875,0
+706,repeat2,2,0,14,Find a key and unlock,0,0.5,0
+706,repeat2,2,0,15,Find a switch beyond an arch,0,0.203125,0
+706,repeat2,2,0,16,Exchange then deliver cargo,0,0.0,0
+706,repeat2,2,0,17,Clear passage and exchange,0,0.0,0
+706,repeat2,2,0,18,Open shutter and navigate,0,0.375,0
+706,repeat2,2,0,19,Fetch a parcel beyond an arch,0,0.109375,0
+706,repeat2,2,0,20,Free a pocket and find the key,0,0.0,0
+706,repeat2,2,0,21,Activate switches in both rooms,0,0.140625,0
+706,repeat2,2,0,22,Carry cargo through an arch,0,0.21875,0
+706,repeat2,2,0,23,Clear the front of a shutter,0,0.484375,0
+704,repeat3,3,0,0,Reach a marker,1,1.0,1
+704,repeat3,3,0,1,Pick up a parcel,1,1.0,1
+704,repeat3,3,0,2,Open a shutter,1,1.0,1
+704,repeat3,3,0,3,Press a switch,1,1.0,1
+704,repeat3,3,0,4,Deposit carried cargo,1,1.0,1
+704,repeat3,3,0,5,Clear a passage,1,1.0,1
+704,repeat3,3,0,6,Detour around pillars,0,0.8125,1
+704,repeat3,3,0,7,Exchange an unwanted item,0,0.0,0
+704,repeat3,3,0,8,Unlock with a carried key,0,0.8125,1
+704,repeat3,3,0,9,Activate both switches,0,0.890625,1
+704,repeat3,3,0,10,Collect and deposit cargo,0,0.21875,0
+704,repeat3,3,0,11,Clear passage and navigate,0,0.265625,0
+704,repeat3,3,0,12,Walk through an arch,0,0.296875,0
+704,repeat3,3,0,13,Pick the parcel among decoys,0,0.484375,0
+704,repeat3,3,0,14,Find a key and unlock,0,0.453125,0
+704,repeat3,3,0,15,Find a switch beyond an arch,0,0.265625,0
+704,repeat3,3,0,16,Exchange then deliver cargo,0,0.0,0
+704,repeat3,3,0,17,Clear passage and exchange,0,0.0,0
+704,repeat3,3,0,18,Open shutter and navigate,0,0.265625,0
+704,repeat3,3,0,19,Fetch a parcel beyond an arch,0,0.390625,0
+704,repeat3,3,0,20,Free a pocket and find the key,0,0.0,0
+704,repeat3,3,0,21,Activate switches in both rooms,0,0.328125,0
+704,repeat3,3,0,22,Carry cargo through an arch,0,0.390625,0
+704,repeat3,3,0,23,Clear the front of a shutter,0,0.796875,0
+705,repeat3,3,0,0,Reach a marker,1,1.0,1
+705,repeat3,3,0,1,Pick up a parcel,1,1.0,1
+705,repeat3,3,0,2,Open a shutter,1,1.0,1
+705,repeat3,3,0,3,Press a switch,1,1.0,1
+705,repeat3,3,0,4,Deposit carried cargo,1,1.0,1
+705,repeat3,3,0,5,Clear a passage,1,1.0,1
+705,repeat3,3,0,6,Detour around pillars,0,0.859375,1
+705,repeat3,3,0,7,Exchange an unwanted item,0,0.0,0
+705,repeat3,3,0,8,Unlock with a carried key,0,0.875,1
+705,repeat3,3,0,9,Activate both switches,0,0.9375,1
+705,repeat3,3,0,10,Collect and deposit cargo,0,0.109375,0
+705,repeat3,3,0,11,Clear passage and navigate,0,0.109375,0
+705,repeat3,3,0,12,Walk through an arch,0,0.09375,0
+705,repeat3,3,0,13,Pick the parcel among decoys,0,0.609375,0
+705,repeat3,3,0,14,Find a key and unlock,0,0.640625,0
+705,repeat3,3,0,15,Find a switch beyond an arch,0,0.109375,0
+705,repeat3,3,0,16,Exchange then deliver cargo,0,0.0,0
+705,repeat3,3,0,17,Clear passage and exchange,0,0.0,0
+705,repeat3,3,0,18,Open shutter and navigate,0,0.203125,0
+705,repeat3,3,0,19,Fetch a parcel beyond an arch,0,0.140625,0
+705,repeat3,3,0,20,Free a pocket and find the key,0,0.0,0
+705,repeat3,3,0,21,Activate switches in both rooms,0,0.078125,0
+705,repeat3,3,0,22,Carry cargo through an arch,0,0.15625,0
+705,repeat3,3,0,23,Clear the front of a shutter,0,0.453125,0
+706,repeat3,3,0,0,Reach a marker,1,1.0,1
+706,repeat3,3,0,1,Pick up a parcel,1,1.0,1
+706,repeat3,3,0,2,Open a shutter,1,1.0,1
+706,repeat3,3,0,3,Press a switch,1,1.0,1
+706,repeat3,3,0,4,Deposit carried cargo,1,1.0,1
+706,repeat3,3,0,5,Clear a passage,1,1.0,1
+706,repeat3,3,0,6,Detour around pillars,0,0.8125,1
+706,repeat3,3,0,7,Exchange an unwanted item,0,0.0,0
+706,repeat3,3,0,8,Unlock with a carried key,0,0.421875,0
+706,repeat3,3,0,9,Activate both switches,0,0.890625,1
+706,repeat3,3,0,10,Collect and deposit cargo,0,0.0625,0
+706,repeat3,3,0,11,Clear passage and navigate,0,0.125,0
+706,repeat3,3,0,12,Walk through an arch,0,0.09375,0
+706,repeat3,3,0,13,Pick the parcel among decoys,0,0.421875,0
+706,repeat3,3,0,14,Find a key and unlock,0,0.34375,0
+706,repeat3,3,0,15,Find a switch beyond an arch,0,0.109375,0
+706,repeat3,3,0,16,Exchange then deliver cargo,0,0.0,0
+706,repeat3,3,0,17,Clear passage and exchange,0,0.0,0
+706,repeat3,3,0,18,Open shutter and navigate,0,0.375,0
+706,repeat3,3,0,19,Fetch a parcel beyond an arch,0,0.125,0
+706,repeat3,3,0,20,Free a pocket and find the key,0,0.0,0
+706,repeat3,3,0,21,Activate switches in both rooms,0,0.109375,0
+706,repeat3,3,0,22,Carry cargo through an arch,0,0.171875,0
+706,repeat3,3,0,23,Clear the front of a shutter,0,0.671875,0
+704,repeat4,4,0,0,Reach a marker,1,1.0,1
+704,repeat4,4,0,1,Pick up a parcel,1,1.0,1
+704,repeat4,4,0,2,Open a shutter,1,1.0,1
+704,repeat4,4,0,3,Press a switch,1,1.0,1
+704,repeat4,4,0,4,Deposit carried cargo,1,1.0,1
+704,repeat4,4,0,5,Clear a passage,1,1.0,1
+704,repeat4,4,0,6,Detour around pillars,0,0.8125,1
+704,repeat4,4,0,7,Exchange an unwanted item,0,0.0,0
+704,repeat4,4,0,8,Unlock with a carried key,0,0.875,1
+704,repeat4,4,0,9,Activate both switches,0,0.875,1
+704,repeat4,4,0,10,Collect and deposit cargo,0,0.1875,0
+704,repeat4,4,0,11,Clear passage and navigate,0,0.203125,0
+704,repeat4,4,0,12,Walk through an arch,0,0.21875,0
+704,repeat4,4,0,13,Pick the parcel among decoys,0,0.5,0
+704,repeat4,4,0,14,Find a key and unlock,0,0.453125,0
+704,repeat4,4,0,15,Find a switch beyond an arch,0,0.21875,0
+704,repeat4,4,0,16,Exchange then deliver cargo,0,0.0,0
+704,repeat4,4,0,17,Clear passage and exchange,0,0.0,0
+704,repeat4,4,0,18,Open shutter and navigate,0,0.15625,0
+704,repeat4,4,0,19,Fetch a parcel beyond an arch,0,0.296875,0
+704,repeat4,4,0,20,Free a pocket and find the key,0,0.0,0
+704,repeat4,4,0,21,Activate switches in both rooms,0,0.28125,0
+704,repeat4,4,0,22,Carry cargo through an arch,0,0.359375,0
+704,repeat4,4,0,23,Clear the front of a shutter,0,0.671875,0
+705,repeat4,4,0,0,Reach a marker,1,1.0,1
+705,repeat4,4,0,1,Pick up a parcel,1,1.0,1
+705,repeat4,4,0,2,Open a shutter,1,1.0,1
+705,repeat4,4,0,3,Press a switch,1,1.0,1
+705,repeat4,4,0,4,Deposit carried cargo,1,1.0,1
+705,repeat4,4,0,5,Clear a passage,1,1.0,1
+705,repeat4,4,0,6,Detour around pillars,0,0.859375,1
+705,repeat4,4,0,7,Exchange an unwanted item,0,0.0,0
+705,repeat4,4,0,8,Unlock with a carried key,0,0.921875,1
+705,repeat4,4,0,9,Activate both switches,0,0.859375,1
+705,repeat4,4,0,10,Collect and deposit cargo,0,0.125,0
+705,repeat4,4,0,11,Clear passage and navigate,0,0.1875,0
+705,repeat4,4,0,12,Walk through an arch,0,0.125,0
+705,repeat4,4,0,13,Pick the parcel among decoys,0,0.5625,0
+705,repeat4,4,0,14,Find a key and unlock,0,0.421875,0
+705,repeat4,4,0,15,Find a switch beyond an arch,0,0.125,0
+705,repeat4,4,0,16,Exchange then deliver cargo,0,0.0,0
+705,repeat4,4,0,17,Clear passage and exchange,0,0.0,0
+705,repeat4,4,0,18,Open shutter and navigate,0,0.234375,0
+705,repeat4,4,0,19,Fetch a parcel beyond an arch,0,0.140625,0
+705,repeat4,4,0,20,Free a pocket and find the key,0,0.0,0
+705,repeat4,4,0,21,Activate switches in both rooms,0,0.109375,0
+705,repeat4,4,0,22,Carry cargo through an arch,0,0.140625,0
+705,repeat4,4,0,23,Clear the front of a shutter,0,0.453125,0
+706,repeat4,4,0,0,Reach a marker,1,1.0,1
+706,repeat4,4,0,1,Pick up a parcel,1,1.0,1
+706,repeat4,4,0,2,Open a shutter,1,1.0,1
+706,repeat4,4,0,3,Press a switch,1,1.0,1
+706,repeat4,4,0,4,Deposit carried cargo,1,1.0,1
+706,repeat4,4,0,5,Clear a passage,1,1.0,1
+706,repeat4,4,0,6,Detour around pillars,0,0.84375,1
+706,repeat4,4,0,7,Exchange an unwanted item,0,0.0,0
+706,repeat4,4,0,8,Unlock with a carried key,0,0.625,0
+706,repeat4,4,0,9,Activate both switches,0,0.890625,1
+706,repeat4,4,0,10,Collect and deposit cargo,0,0.015625,0
+706,repeat4,4,0,11,Clear passage and navigate,0,0.171875,0
+706,repeat4,4,0,12,Walk through an arch,0,0.078125,0
+706,repeat4,4,0,13,Pick the parcel among decoys,0,0.4375,0
+706,repeat4,4,0,14,Find a key and unlock,0,0.375,0
+706,repeat4,4,0,15,Find a switch beyond an arch,0,0.109375,0
+706,repeat4,4,0,16,Exchange then deliver cargo,0,0.0,0
+706,repeat4,4,0,17,Clear passage and exchange,0,0.0,0
+706,repeat4,4,0,18,Open shutter and navigate,0,0.359375,0
+706,repeat4,4,0,19,Fetch a parcel beyond an arch,0,0.109375,0
+706,repeat4,4,0,20,Free a pocket and find the key,0,0.0,0
+706,repeat4,4,0,21,Activate switches in both rooms,0,0.078125,0
+706,repeat4,4,0,22,Carry cargo through an arch,0,0.140625,0
+706,repeat4,4,0,23,Clear the front of a shutter,0,0.703125,0
+704,increasing,4,1,0,Reach a marker,1,1.0,1
+704,increasing,4,1,1,Pick up a parcel,1,1.0,1
+704,increasing,4,1,2,Open a shutter,1,1.0,1
+704,increasing,4,1,3,Press a switch,1,1.0,1
+704,increasing,4,1,4,Deposit carried cargo,1,1.0,1
+704,increasing,4,1,5,Clear a passage,1,0.96875,1
+704,increasing,4,1,6,Detour around pillars,1,1.0,1
+704,increasing,4,1,7,Exchange an unwanted item,1,1.0,1
+704,increasing,4,1,8,Unlock with a carried key,1,1.0,1
+704,increasing,4,1,9,Activate both switches,1,1.0,1
+704,increasing,4,1,10,Collect and deposit cargo,1,1.0,1
+704,increasing,4,1,11,Clear passage and navigate,1,0.984375,1
+704,increasing,4,1,12,Walk through an arch,1,0.984375,1
+704,increasing,4,1,13,Pick the parcel among decoys,1,1.0,1
+704,increasing,4,1,14,Find a key and unlock,1,0.96875,1
+704,increasing,4,1,15,Find a switch beyond an arch,1,1.0,1
+704,increasing,4,1,16,Exchange then deliver cargo,1,0.9375,1
+704,increasing,4,1,17,Clear passage and exchange,1,0.890625,1
+704,increasing,4,1,18,Open shutter and navigate,1,1.0,1
+704,increasing,4,1,19,Fetch a parcel beyond an arch,1,1.0,1
+704,increasing,4,1,20,Free a pocket and find the key,1,0.953125,1
+704,increasing,4,1,21,Activate switches in both rooms,1,0.984375,1
+704,increasing,4,1,22,Carry cargo through an arch,1,0.921875,1
+704,increasing,4,1,23,Clear the front of a shutter,1,1.0,1
+705,increasing,4,1,0,Reach a marker,1,1.0,1
+705,increasing,4,1,1,Pick up a parcel,1,1.0,1
+705,increasing,4,1,2,Open a shutter,1,1.0,1
+705,increasing,4,1,3,Press a switch,1,1.0,1
+705,increasing,4,1,4,Deposit carried cargo,1,1.0,1
+705,increasing,4,1,5,Clear a passage,1,0.859375,1
+705,increasing,4,1,6,Detour around pillars,1,1.0,1
+705,increasing,4,1,7,Exchange an unwanted item,1,0.0,0
+705,increasing,4,1,8,Unlock with a carried key,1,1.0,1
+705,increasing,4,1,9,Activate both switches,1,1.0,1
+705,increasing,4,1,10,Collect and deposit cargo,1,1.0,1
+705,increasing,4,1,11,Clear passage and navigate,1,1.0,1
+705,increasing,4,1,12,Walk through an arch,1,1.0,1
+705,increasing,4,1,13,Pick the parcel among decoys,1,0.703125,0
+705,increasing,4,1,14,Find a key and unlock,1,1.0,1
+705,increasing,4,1,15,Find a switch beyond an arch,1,0.921875,1
+705,increasing,4,1,16,Exchange then deliver cargo,1,0.0,0
+705,increasing,4,1,17,Clear passage and exchange,1,0.0,0
+705,increasing,4,1,18,Open shutter and navigate,1,1.0,1
+705,increasing,4,1,19,Fetch a parcel beyond an arch,1,0.921875,1
+705,increasing,4,1,20,Free a pocket and find the key,1,0.0,0
+705,increasing,4,1,21,Activate switches in both rooms,1,0.953125,1
+705,increasing,4,1,22,Carry cargo through an arch,1,1.0,1
+705,increasing,4,1,23,Clear the front of a shutter,1,1.0,1
+706,increasing,4,1,0,Reach a marker,1,1.0,1
+706,increasing,4,1,1,Pick up a parcel,1,1.0,1
+706,increasing,4,1,2,Open a shutter,1,1.0,1
+706,increasing,4,1,3,Press a switch,1,1.0,1
+706,increasing,4,1,4,Deposit carried cargo,1,1.0,1
+706,increasing,4,1,5,Clear a passage,1,1.0,1
+706,increasing,4,1,6,Detour around pillars,1,1.0,1
+706,increasing,4,1,7,Exchange an unwanted item,1,1.0,1
+706,increasing,4,1,8,Unlock with a carried key,1,1.0,1
+706,increasing,4,1,9,Activate both switches,1,1.0,1
+706,increasing,4,1,10,Collect and deposit cargo,1,0.953125,1
+706,increasing,4,1,11,Clear passage and navigate,1,0.984375,1
+706,increasing,4,1,12,Walk through an arch,1,0.953125,1
+706,increasing,4,1,13,Pick the parcel among decoys,1,1.0,1
+706,increasing,4,1,14,Find a key and unlock,1,0.984375,1
+706,increasing,4,1,15,Find a switch beyond an arch,1,0.796875,0
+706,increasing,4,1,16,Exchange then deliver cargo,1,0.953125,1
+706,increasing,4,1,17,Clear passage and exchange,1,0.984375,1
+706,increasing,4,1,18,Open shutter and navigate,1,1.0,1
+706,increasing,4,1,19,Fetch a parcel beyond an arch,1,0.921875,1
+706,increasing,4,1,20,Free a pocket and find the key,1,0.875,1
+706,increasing,4,1,21,Activate switches in both rooms,1,0.90625,1
+706,increasing,4,1,22,Carry cargo through an arch,1,0.8125,1
+706,increasing,4,1,23,Clear the front of a shutter,1,1.0,1
+704,increasing,4,2,0,Reach a marker,1,1.0,1
+704,increasing,4,2,1,Pick up a parcel,1,1.0,1
+704,increasing,4,2,2,Open a shutter,1,1.0,1
+704,increasing,4,2,3,Press a switch,1,1.0,1
+704,increasing,4,2,4,Deposit carried cargo,1,1.0,1
+704,increasing,4,2,5,Clear a passage,1,1.0,1
+704,increasing,4,2,6,Detour around pillars,1,1.0,1
+704,increasing,4,2,7,Exchange an unwanted item,1,1.0,1
+704,increasing,4,2,8,Unlock with a carried key,1,1.0,1
+704,increasing,4,2,9,Activate both switches,1,1.0,1
+704,increasing,4,2,10,Collect and deposit cargo,1,0.984375,1
+704,increasing,4,2,11,Clear passage and navigate,1,1.0,1
+704,increasing,4,2,12,Walk through an arch,1,1.0,1
+704,increasing,4,2,13,Pick the parcel among decoys,1,1.0,1
+704,increasing,4,2,14,Find a key and unlock,1,0.984375,1
+704,increasing,4,2,15,Find a switch beyond an arch,1,1.0,1
+704,increasing,4,2,16,Exchange then deliver cargo,1,0.890625,1
+704,increasing,4,2,17,Clear passage and exchange,1,0.9375,1
+704,increasing,4,2,18,Open shutter and navigate,1,1.0,1
+704,increasing,4,2,19,Fetch a parcel beyond an arch,1,1.0,1
+704,increasing,4,2,20,Free a pocket and find the key,1,0.84375,1
+704,increasing,4,2,21,Activate switches in both rooms,1,0.984375,1
+704,increasing,4,2,22,Carry cargo through an arch,1,1.0,1
+704,increasing,4,2,23,Clear the front of a shutter,1,1.0,1
+705,increasing,4,2,0,Reach a marker,1,1.0,1
+705,increasing,4,2,1,Pick up a parcel,1,1.0,1
+705,increasing,4,2,2,Open a shutter,1,1.0,1
+705,increasing,4,2,3,Press a switch,1,1.0,1
+705,increasing,4,2,4,Deposit carried cargo,1,1.0,1
+705,increasing,4,2,5,Clear a passage,1,0.6875,0
+705,increasing,4,2,6,Detour around pillars,1,0.90625,1
+705,increasing,4,2,7,Exchange an unwanted item,1,0.0,0
+705,increasing,4,2,8,Unlock with a carried key,1,0.9375,1
+705,increasing,4,2,9,Activate both switches,1,1.0,1
+705,increasing,4,2,10,Collect and deposit cargo,1,0.875,1
+705,increasing,4,2,11,Clear passage and navigate,1,0.90625,1
+705,increasing,4,2,12,Walk through an arch,1,0.75,0
+705,increasing,4,2,13,Pick the parcel among decoys,1,0.75,0
+705,increasing,4,2,14,Find a key and unlock,1,0.90625,1
+705,increasing,4,2,15,Find a switch beyond an arch,1,0.65625,0
+705,increasing,4,2,16,Exchange then deliver cargo,1,0.0,0
+705,increasing,4,2,17,Clear passage and exchange,1,0.0,0
+705,increasing,4,2,18,Open shutter and navigate,1,0.90625,1
+705,increasing,4,2,19,Fetch a parcel beyond an arch,1,0.828125,1
+705,increasing,4,2,20,Free a pocket and find the key,1,0.0,0
+705,increasing,4,2,21,Activate switches in both rooms,1,0.78125,0
+705,increasing,4,2,22,Carry cargo through an arch,1,0.671875,0
+705,increasing,4,2,23,Clear the front of a shutter,1,1.0,1
+706,increasing,4,2,0,Reach a marker,1,1.0,1
+706,increasing,4,2,1,Pick up a parcel,1,1.0,1
+706,increasing,4,2,2,Open a shutter,1,1.0,1
+706,increasing,4,2,3,Press a switch,1,1.0,1
+706,increasing,4,2,4,Deposit carried cargo,1,1.0,1
+706,increasing,4,2,5,Clear a passage,1,0.84375,1
+706,increasing,4,2,6,Detour around pillars,1,1.0,1
+706,increasing,4,2,7,Exchange an unwanted item,1,1.0,1
+706,increasing,4,2,8,Unlock with a carried key,1,0.96875,1
+706,increasing,4,2,9,Activate both switches,1,1.0,1
+706,increasing,4,2,10,Collect and deposit cargo,1,1.0,1
+706,increasing,4,2,11,Clear passage and navigate,1,0.71875,0
+706,increasing,4,2,12,Walk through an arch,1,0.78125,0
+706,increasing,4,2,13,Pick the parcel among decoys,1,1.0,1
+706,increasing,4,2,14,Find a key and unlock,1,0.9375,1
+706,increasing,4,2,15,Find a switch beyond an arch,1,0.78125,0
+706,increasing,4,2,16,Exchange then deliver cargo,1,0.890625,1
+706,increasing,4,2,17,Clear passage and exchange,1,0.8125,1
+706,increasing,4,2,18,Open shutter and navigate,1,1.0,1
+706,increasing,4,2,19,Fetch a parcel beyond an arch,1,0.84375,1
+706,increasing,4,2,20,Free a pocket and find the key,1,0.65625,0
+706,increasing,4,2,21,Activate switches in both rooms,1,0.84375,1
+706,increasing,4,2,22,Carry cargo through an arch,1,0.671875,0
+706,increasing,4,2,23,Clear the front of a shutter,1,1.0,1
+704,increasing,4,3,0,Reach a marker,1,1.0,1
+704,increasing,4,3,1,Pick up a parcel,1,1.0,1
+704,increasing,4,3,2,Open a shutter,1,1.0,1
+704,increasing,4,3,3,Press a switch,1,1.0,1
+704,increasing,4,3,4,Deposit carried cargo,1,1.0,1
+704,increasing,4,3,5,Clear a passage,1,1.0,1
+704,increasing,4,3,6,Detour around pillars,1,1.0,1
+704,increasing,4,3,7,Exchange an unwanted item,1,0.953125,1
+704,increasing,4,3,8,Unlock with a carried key,1,1.0,1
+704,increasing,4,3,9,Activate both switches,1,1.0,1
+704,increasing,4,3,10,Collect and deposit cargo,1,0.890625,1
+704,increasing,4,3,11,Clear passage and navigate,1,1.0,1
+704,increasing,4,3,12,Walk through an arch,1,1.0,1
+704,increasing,4,3,13,Pick the parcel among decoys,1,1.0,1
+704,increasing,4,3,14,Find a key and unlock,1,1.0,1
+704,increasing,4,3,15,Find a switch beyond an arch,1,1.0,1
+704,increasing,4,3,16,Exchange then deliver cargo,1,0.65625,0
+704,increasing,4,3,17,Clear passage and exchange,1,0.953125,1
+704,increasing,4,3,18,Open shutter and navigate,1,1.0,1
+704,increasing,4,3,19,Fetch a parcel beyond an arch,1,1.0,1
+704,increasing,4,3,20,Free a pocket and find the key,1,0.5,0
+704,increasing,4,3,21,Activate switches in both rooms,1,1.0,1
+704,increasing,4,3,22,Carry cargo through an arch,1,1.0,1
+704,increasing,4,3,23,Clear the front of a shutter,1,1.0,1
+705,increasing,4,3,0,Reach a marker,1,1.0,1
+705,increasing,4,3,1,Pick up a parcel,1,1.0,1
+705,increasing,4,3,2,Open a shutter,1,1.0,1
+705,increasing,4,3,3,Press a switch,1,1.0,1
+705,increasing,4,3,4,Deposit carried cargo,1,1.0,1
+705,increasing,4,3,5,Clear a passage,1,0.5,0
+705,increasing,4,3,6,Detour around pillars,1,0.96875,1
+705,increasing,4,3,7,Exchange an unwanted item,1,0.0,0
+705,increasing,4,3,8,Unlock with a carried key,1,0.8125,1
+705,increasing,4,3,9,Activate both switches,1,1.0,1
+705,increasing,4,3,10,Collect and deposit cargo,1,0.859375,1
+705,increasing,4,3,11,Clear passage and navigate,1,0.609375,0
+705,increasing,4,3,12,Walk through an arch,1,0.625,0
+705,increasing,4,3,13,Pick the parcel among decoys,1,0.703125,0
+705,increasing,4,3,14,Find a key and unlock,1,0.84375,1
+705,increasing,4,3,15,Find a switch beyond an arch,1,0.75,0
+705,increasing,4,3,16,Exchange then deliver cargo,1,0.0,0
+705,increasing,4,3,17,Clear passage and exchange,1,0.0,0
+705,increasing,4,3,18,Open shutter and navigate,1,1.0,1
+705,increasing,4,3,19,Fetch a parcel beyond an arch,1,0.828125,1
+705,increasing,4,3,20,Free a pocket and find the key,1,0.0,0
+705,increasing,4,3,21,Activate switches in both rooms,1,0.78125,0
+705,increasing,4,3,22,Carry cargo through an arch,1,0.796875,0
+705,increasing,4,3,23,Clear the front of a shutter,1,1.0,1
+706,increasing,4,3,0,Reach a marker,1,1.0,1
+706,increasing,4,3,1,Pick up a parcel,1,1.0,1
+706,increasing,4,3,2,Open a shutter,1,1.0,1
+706,increasing,4,3,3,Press a switch,1,1.0,1
+706,increasing,4,3,4,Deposit carried cargo,1,1.0,1
+706,increasing,4,3,5,Clear a passage,1,1.0,1
+706,increasing,4,3,6,Detour around pillars,1,1.0,1
+706,increasing,4,3,7,Exchange an unwanted item,1,1.0,1
+706,increasing,4,3,8,Unlock with a carried key,1,0.59375,0
+706,increasing,4,3,9,Activate both switches,1,1.0,1
+706,increasing,4,3,10,Collect and deposit cargo,1,1.0,1
+706,increasing,4,3,11,Clear passage and navigate,1,0.4375,0
+706,increasing,4,3,12,Walk through an arch,1,0.328125,0
+706,increasing,4,3,13,Pick the parcel among decoys,1,0.96875,1
+706,increasing,4,3,14,Find a key and unlock,1,0.46875,0
+706,increasing,4,3,15,Find a switch beyond an arch,1,0.453125,0
+706,increasing,4,3,16,Exchange then deliver cargo,1,0.609375,0
+706,increasing,4,3,17,Clear passage and exchange,1,0.6875,0
+706,increasing,4,3,18,Open shutter and navigate,1,0.984375,1
+706,increasing,4,3,19,Fetch a parcel beyond an arch,1,0.609375,0
+706,increasing,4,3,20,Free a pocket and find the key,1,0.25,0
+706,increasing,4,3,21,Activate switches in both rooms,1,0.46875,0
+706,increasing,4,3,22,Carry cargo through an arch,1,0.40625,0
+706,increasing,4,3,23,Clear the front of a shutter,1,0.984375,1
+704,increasing,4,4,0,Reach a marker,1,1.0,1
+704,increasing,4,4,1,Pick up a parcel,1,1.0,1
+704,increasing,4,4,2,Open a shutter,1,1.0,1
+704,increasing,4,4,3,Press a switch,1,1.0,1
+704,increasing,4,4,4,Deposit carried cargo,1,1.0,1
+704,increasing,4,4,5,Clear a passage,1,0.9375,1
+704,increasing,4,4,6,Detour around pillars,1,1.0,1
+704,increasing,4,4,7,Exchange an unwanted item,1,0.71875,0
+704,increasing,4,4,8,Unlock with a carried key,1,1.0,1
+704,increasing,4,4,9,Activate both switches,1,1.0,1
+704,increasing,4,4,10,Collect and deposit cargo,1,0.90625,1
+704,increasing,4,4,11,Clear passage and navigate,1,0.90625,1
+704,increasing,4,4,12,Walk through an arch,1,1.0,1
+704,increasing,4,4,13,Pick the parcel among decoys,1,0.984375,1
+704,increasing,4,4,14,Find a key and unlock,1,0.828125,1
+704,increasing,4,4,15,Find a switch beyond an arch,1,1.0,1
+704,increasing,4,4,16,Exchange then deliver cargo,1,0.34375,0
+704,increasing,4,4,17,Clear passage and exchange,1,0.625,0
+704,increasing,4,4,18,Open shutter and navigate,1,1.0,1
+704,increasing,4,4,19,Fetch a parcel beyond an arch,1,1.0,1
+704,increasing,4,4,20,Free a pocket and find the key,1,0.0625,0
+704,increasing,4,4,21,Activate switches in both rooms,1,0.984375,1
+704,increasing,4,4,22,Carry cargo through an arch,1,1.0,1
+704,increasing,4,4,23,Clear the front of a shutter,1,1.0,1
+705,increasing,4,4,0,Reach a marker,1,1.0,1
+705,increasing,4,4,1,Pick up a parcel,1,1.0,1
+705,increasing,4,4,2,Open a shutter,1,1.0,1
+705,increasing,4,4,3,Press a switch,1,1.0,1
+705,increasing,4,4,4,Deposit carried cargo,1,1.0,1
+705,increasing,4,4,5,Clear a passage,1,1.0,1
+705,increasing,4,4,6,Detour around pillars,1,1.0,1
+705,increasing,4,4,7,Exchange an unwanted item,1,0.0,0
+705,increasing,4,4,8,Unlock with a carried key,1,0.75,0
+705,increasing,4,4,9,Activate both switches,1,1.0,1
+705,increasing,4,4,10,Collect and deposit cargo,1,0.875,1
+705,increasing,4,4,11,Clear passage and navigate,1,0.859375,1
+705,increasing,4,4,12,Walk through an arch,1,0.390625,0
+705,increasing,4,4,13,Pick the parcel among decoys,1,0.625,0
+705,increasing,4,4,14,Find a key and unlock,1,0.625,0
+705,increasing,4,4,15,Find a switch beyond an arch,1,0.46875,0
+705,increasing,4,4,16,Exchange then deliver cargo,1,0.0,0
+705,increasing,4,4,17,Clear passage and exchange,1,0.0,0
+705,increasing,4,4,18,Open shutter and navigate,1,1.0,1
+705,increasing,4,4,19,Fetch a parcel beyond an arch,1,0.671875,0
+705,increasing,4,4,20,Free a pocket and find the key,1,0.0,0
+705,increasing,4,4,21,Activate switches in both rooms,1,0.609375,0
+705,increasing,4,4,22,Carry cargo through an arch,1,0.484375,0
+705,increasing,4,4,23,Clear the front of a shutter,1,1.0,1
+706,increasing,4,4,0,Reach a marker,1,1.0,1
+706,increasing,4,4,1,Pick up a parcel,1,1.0,1
+706,increasing,4,4,2,Open a shutter,1,1.0,1
+706,increasing,4,4,3,Press a switch,1,1.0,1
+706,increasing,4,4,4,Deposit carried cargo,1,1.0,1
+706,increasing,4,4,5,Clear a passage,1,0.96875,1
+706,increasing,4,4,6,Detour around pillars,1,0.96875,1
+706,increasing,4,4,7,Exchange an unwanted item,1,0.9375,1
+706,increasing,4,4,8,Unlock with a carried key,1,0.203125,0
+706,increasing,4,4,9,Activate both switches,1,1.0,1
+706,increasing,4,4,10,Collect and deposit cargo,1,1.0,1
+706,increasing,4,4,11,Clear passage and navigate,1,0.296875,0
+706,increasing,4,4,12,Walk through an arch,1,0.0625,0
+706,increasing,4,4,13,Pick the parcel among decoys,1,0.984375,1
+706,increasing,4,4,14,Find a key and unlock,1,0.09375,0
+706,increasing,4,4,15,Find a switch beyond an arch,1,0.046875,0
+706,increasing,4,4,16,Exchange then deliver cargo,1,0.28125,0
+706,increasing,4,4,17,Clear passage and exchange,1,0.265625,0
+706,increasing,4,4,18,Open shutter and navigate,1,1.0,1
+706,increasing,4,4,19,Fetch a parcel beyond an arch,1,0.0625,0
+706,increasing,4,4,20,Free a pocket and find the key,1,0.0625,0
+706,increasing,4,4,21,Activate switches in both rooms,1,0.0625,0
+706,increasing,4,4,22,Carry cargo through an arch,1,0.109375,0
+706,increasing,4,4,23,Clear the front of a shutter,1,1.0,1
+704,increasing,4,5,0,Reach a marker,1,1.0,1
+704,increasing,4,5,1,Pick up a parcel,1,1.0,1
+704,increasing,4,5,2,Open a shutter,1,1.0,1
+704,increasing,4,5,3,Press a switch,1,1.0,1
+704,increasing,4,5,4,Deposit carried cargo,1,1.0,1
+704,increasing,4,5,5,Clear a passage,1,1.0,1
+704,increasing,4,5,6,Detour around pillars,1,1.0,1
+704,increasing,4,5,7,Exchange an unwanted item,1,0.09375,0
+704,increasing,4,5,8,Unlock with a carried key,1,1.0,1
+704,increasing,4,5,9,Activate both switches,1,1.0,1
+704,increasing,4,5,10,Collect and deposit cargo,1,0.765625,0
+704,increasing,4,5,11,Clear passage and navigate,1,1.0,1
+704,increasing,4,5,12,Walk through an arch,1,1.0,1
+704,increasing,4,5,13,Pick the parcel among decoys,1,0.75,0
+704,increasing,4,5,14,Find a key and unlock,1,0.921875,1
+704,increasing,4,5,15,Find a switch beyond an arch,1,1.0,1
+704,increasing,4,5,16,Exchange then deliver cargo,1,0.03125,0
+704,increasing,4,5,17,Clear passage and exchange,1,0.234375,0
+704,increasing,4,5,18,Open shutter and navigate,1,1.0,1
+704,increasing,4,5,19,Fetch a parcel beyond an arch,1,1.0,1
+704,increasing,4,5,20,Free a pocket and find the key,1,0.03125,0
+704,increasing,4,5,21,Activate switches in both rooms,1,1.0,1
+704,increasing,4,5,22,Carry cargo through an arch,1,1.0,1
+704,increasing,4,5,23,Clear the front of a shutter,1,1.0,1
+705,increasing,4,5,0,Reach a marker,1,1.0,1
+705,increasing,4,5,1,Pick up a parcel,1,1.0,1
+705,increasing,4,5,2,Open a shutter,1,1.0,1
+705,increasing,4,5,3,Press a switch,1,1.0,1
+705,increasing,4,5,4,Deposit carried cargo,1,0.921875,1
+705,increasing,4,5,5,Clear a passage,1,1.0,1
+705,increasing,4,5,6,Detour around pillars,1,1.0,1
+705,increasing,4,5,7,Exchange an unwanted item,1,0.0,0
+705,increasing,4,5,8,Unlock with a carried key,1,0.90625,1
+705,increasing,4,5,9,Activate both switches,1,1.0,1
+705,increasing,4,5,10,Collect and deposit cargo,1,0.703125,0
+705,increasing,4,5,11,Clear passage and navigate,1,0.984375,1
+705,increasing,4,5,12,Walk through an arch,1,0.953125,1
+705,increasing,4,5,13,Pick the parcel among decoys,1,0.703125,0
+705,increasing,4,5,14,Find a key and unlock,1,1.0,1
+705,increasing,4,5,15,Find a switch beyond an arch,1,0.96875,1
+705,increasing,4,5,16,Exchange then deliver cargo,1,0.0,0
+705,increasing,4,5,17,Clear passage and exchange,1,0.0,0
+705,increasing,4,5,18,Open shutter and navigate,1,1.0,1
+705,increasing,4,5,19,Fetch a parcel beyond an arch,1,0.875,1
+705,increasing,4,5,20,Free a pocket and find the key,1,0.0,0
+705,increasing,4,5,21,Activate switches in both rooms,1,0.953125,1
+705,increasing,4,5,22,Carry cargo through an arch,1,0.796875,0
+705,increasing,4,5,23,Clear the front of a shutter,1,1.0,1
+706,increasing,4,5,0,Reach a marker,1,1.0,1
+706,increasing,4,5,1,Pick up a parcel,1,1.0,1
+706,increasing,4,5,2,Open a shutter,1,1.0,1
+706,increasing,4,5,3,Press a switch,1,1.0,1
+706,increasing,4,5,4,Deposit carried cargo,1,1.0,1
+706,increasing,4,5,5,Clear a passage,1,0.25,0
+706,increasing,4,5,6,Detour around pillars,1,0.984375,1
+706,increasing,4,5,7,Exchange an unwanted item,1,0.296875,0
+706,increasing,4,5,8,Unlock with a carried key,1,0.953125,1
+706,increasing,4,5,9,Activate both switches,1,1.0,1
+706,increasing,4,5,10,Collect and deposit cargo,1,0.75,0
+706,increasing,4,5,11,Clear passage and navigate,1,0.625,0
+706,increasing,4,5,12,Walk through an arch,1,0.859375,1
+706,increasing,4,5,13,Pick the parcel among decoys,1,0.78125,0
+706,increasing,4,5,14,Find a key and unlock,1,0.828125,1
+706,increasing,4,5,15,Find a switch beyond an arch,1,0.859375,1
+706,increasing,4,5,16,Exchange then deliver cargo,1,0.125,0
+706,increasing,4,5,17,Clear passage and exchange,1,0.171875,0
+706,increasing,4,5,18,Open shutter and navigate,1,1.0,1
+706,increasing,4,5,19,Fetch a parcel beyond an arch,1,0.78125,0
+706,increasing,4,5,20,Free a pocket and find the key,1,0.0,0
+706,increasing,4,5,21,Activate switches in both rooms,1,0.921875,1
+706,increasing,4,5,22,Carry cargo through an arch,1,0.875,1
+706,increasing,4,5,23,Clear the front of a shutter,1,1.0,1
+704,increasing,4,6,0,Reach a marker,1,1.0,1
+704,increasing,4,6,1,Pick up a parcel,1,1.0,1
+704,increasing,4,6,2,Open a shutter,1,1.0,1
+704,increasing,4,6,3,Press a switch,1,1.0,1
+704,increasing,4,6,4,Deposit carried cargo,1,1.0,1
+704,increasing,4,6,5,Clear a passage,1,0.984375,1
+704,increasing,4,6,6,Detour around pillars,1,1.0,1
+704,increasing,4,6,7,Exchange an unwanted item,1,0.0,0
+704,increasing,4,6,8,Unlock with a carried key,1,1.0,1
+704,increasing,4,6,9,Activate both switches,1,1.0,1
+704,increasing,4,6,10,Collect and deposit cargo,1,0.875,1
+704,increasing,4,6,11,Clear passage and navigate,1,1.0,1
+704,increasing,4,6,12,Walk through an arch,1,0.984375,1
+704,increasing,4,6,13,Pick the parcel among decoys,1,0.828125,1
+704,increasing,4,6,14,Find a key and unlock,1,1.0,1
+704,increasing,4,6,15,Find a switch beyond an arch,1,1.0,1
+704,increasing,4,6,16,Exchange then deliver cargo,1,0.015625,0
+704,increasing,4,6,17,Clear passage and exchange,1,0.015625,0
+704,increasing,4,6,18,Open shutter and navigate,1,1.0,1
+704,increasing,4,6,19,Fetch a parcel beyond an arch,1,1.0,1
+704,increasing,4,6,20,Free a pocket and find the key,1,0.03125,0
+704,increasing,4,6,21,Activate switches in both rooms,1,1.0,1
+704,increasing,4,6,22,Carry cargo through an arch,1,1.0,1
+704,increasing,4,6,23,Clear the front of a shutter,1,1.0,1
+705,increasing,4,6,0,Reach a marker,1,1.0,1
+705,increasing,4,6,1,Pick up a parcel,1,1.0,1
+705,increasing,4,6,2,Open a shutter,1,1.0,1
+705,increasing,4,6,3,Press a switch,1,1.0,1
+705,increasing,4,6,4,Deposit carried cargo,1,0.875,1
+705,increasing,4,6,5,Clear a passage,1,1.0,1
+705,increasing,4,6,6,Detour around pillars,1,0.90625,1
+705,increasing,4,6,7,Exchange an unwanted item,1,0.0,0
+705,increasing,4,6,8,Unlock with a carried key,1,0.96875,1
+705,increasing,4,6,9,Activate both switches,1,1.0,1
+705,increasing,4,6,10,Collect and deposit cargo,1,0.609375,0
+705,increasing,4,6,11,Clear passage and navigate,1,0.59375,0
+705,increasing,4,6,12,Walk through an arch,1,0.484375,0
+705,increasing,4,6,13,Pick the parcel among decoys,1,0.734375,0
+705,increasing,4,6,14,Find a key and unlock,1,1.0,1
+705,increasing,4,6,15,Find a switch beyond an arch,1,0.5625,0
+705,increasing,4,6,16,Exchange then deliver cargo,1,0.0,0
+705,increasing,4,6,17,Clear passage and exchange,1,0.0,0
+705,increasing,4,6,18,Open shutter and navigate,1,0.96875,1
+705,increasing,4,6,19,Fetch a parcel beyond an arch,1,0.765625,0
+705,increasing,4,6,20,Free a pocket and find the key,1,0.0,0
+705,increasing,4,6,21,Activate switches in both rooms,1,0.640625,0
+705,increasing,4,6,22,Carry cargo through an arch,1,0.46875,0
+705,increasing,4,6,23,Clear the front of a shutter,1,1.0,1
+706,increasing,4,6,0,Reach a marker,1,1.0,1
+706,increasing,4,6,1,Pick up a parcel,1,1.0,1
+706,increasing,4,6,2,Open a shutter,1,1.0,1
+706,increasing,4,6,3,Press a switch,1,1.0,1
+706,increasing,4,6,4,Deposit carried cargo,1,1.0,1
+706,increasing,4,6,5,Clear a passage,1,1.0,1
+706,increasing,4,6,6,Detour around pillars,1,0.90625,1
+706,increasing,4,6,7,Exchange an unwanted item,1,0.0,0
+706,increasing,4,6,8,Unlock with a carried key,1,1.0,1
+706,increasing,4,6,9,Activate both switches,1,1.0,1
+706,increasing,4,6,10,Collect and deposit cargo,1,0.84375,1
+706,increasing,4,6,11,Clear passage and navigate,1,0.953125,1
+706,increasing,4,6,12,Walk through an arch,1,0.9375,1
+706,increasing,4,6,13,Pick the parcel among decoys,1,0.609375,0
+706,increasing,4,6,14,Find a key and unlock,1,1.0,1
+706,increasing,4,6,15,Find a switch beyond an arch,1,0.78125,0
+706,increasing,4,6,16,Exchange then deliver cargo,1,0.0,0
+706,increasing,4,6,17,Clear passage and exchange,1,0.015625,0
+706,increasing,4,6,18,Open shutter and navigate,1,1.0,1
+706,increasing,4,6,19,Fetch a parcel beyond an arch,1,0.828125,1
+706,increasing,4,6,20,Free a pocket and find the key,1,0.0,0
+706,increasing,4,6,21,Activate switches in both rooms,1,0.984375,1
+706,increasing,4,6,22,Carry cargo through an arch,1,0.84375,1
+706,increasing,4,6,23,Clear the front of a shutter,1,1.0,1
+704,increasing,4,7,0,Reach a marker,1,1.0,1
+704,increasing,4,7,1,Pick up a parcel,1,1.0,1
+704,increasing,4,7,2,Open a shutter,1,1.0,1
+704,increasing,4,7,3,Press a switch,1,1.0,1
+704,increasing,4,7,4,Deposit carried cargo,1,1.0,1
+704,increasing,4,7,5,Clear a passage,1,0.984375,1
+704,increasing,4,7,6,Detour around pillars,1,1.0,1
+704,increasing,4,7,7,Exchange an unwanted item,1,1.0,1
+704,increasing,4,7,8,Unlock with a carried key,1,1.0,1
+704,increasing,4,7,9,Activate both switches,1,1.0,1
+704,increasing,4,7,10,Collect and deposit cargo,1,0.78125,0
+704,increasing,4,7,11,Clear passage and navigate,1,0.921875,1
+704,increasing,4,7,12,Walk through an arch,1,0.953125,1
+704,increasing,4,7,13,Pick the parcel among decoys,1,1.0,1
+704,increasing,4,7,14,Find a key and unlock,1,1.0,1
+704,increasing,4,7,15,Find a switch beyond an arch,1,0.96875,1
+704,increasing,4,7,16,Exchange then deliver cargo,1,0.71875,0
+704,increasing,4,7,17,Clear passage and exchange,1,0.953125,1
+704,increasing,4,7,18,Open shutter and navigate,1,1.0,1
+704,increasing,4,7,19,Fetch a parcel beyond an arch,1,0.96875,1
+704,increasing,4,7,20,Free a pocket and find the key,1,0.890625,1
+704,increasing,4,7,21,Activate switches in both rooms,1,0.96875,1
+704,increasing,4,7,22,Carry cargo through an arch,1,0.9375,1
+704,increasing,4,7,23,Clear the front of a shutter,1,1.0,1
+705,increasing,4,7,0,Reach a marker,1,1.0,1
+705,increasing,4,7,1,Pick up a parcel,1,1.0,1
+705,increasing,4,7,2,Open a shutter,1,0.984375,1
+705,increasing,4,7,3,Press a switch,1,1.0,1
+705,increasing,4,7,4,Deposit carried cargo,1,0.765625,0
+705,increasing,4,7,5,Clear a passage,1,1.0,1
+705,increasing,4,7,6,Detour around pillars,1,0.90625,1
+705,increasing,4,7,7,Exchange an unwanted item,1,0.0,0
+705,increasing,4,7,8,Unlock with a carried key,1,0.921875,1
+705,increasing,4,7,9,Activate both switches,1,1.0,1
+705,increasing,4,7,10,Collect and deposit cargo,1,0.40625,0
+705,increasing,4,7,11,Clear passage and navigate,1,0.984375,1
+705,increasing,4,7,12,Walk through an arch,1,0.59375,0
+705,increasing,4,7,13,Pick the parcel among decoys,1,0.625,0
+705,increasing,4,7,14,Find a key and unlock,1,0.671875,0
+705,increasing,4,7,15,Find a switch beyond an arch,1,0.4375,0
+705,increasing,4,7,16,Exchange then deliver cargo,1,0.0,0
+705,increasing,4,7,17,Clear passage and exchange,1,0.0,0
+705,increasing,4,7,18,Open shutter and navigate,1,0.921875,1
+705,increasing,4,7,19,Fetch a parcel beyond an arch,1,0.515625,0
+705,increasing,4,7,20,Free a pocket and find the key,1,0.0,0
+705,increasing,4,7,21,Activate switches in both rooms,1,0.546875,0
+705,increasing,4,7,22,Carry cargo through an arch,1,0.34375,0
+705,increasing,4,7,23,Clear the front of a shutter,1,1.0,1
+706,increasing,4,7,0,Reach a marker,1,1.0,1
+706,increasing,4,7,1,Pick up a parcel,1,1.0,1
+706,increasing,4,7,2,Open a shutter,1,1.0,1
+706,increasing,4,7,3,Press a switch,1,1.0,1
+706,increasing,4,7,4,Deposit carried cargo,1,1.0,1
+706,increasing,4,7,5,Clear a passage,1,1.0,1
+706,increasing,4,7,6,Detour around pillars,1,0.953125,1
+706,increasing,4,7,7,Exchange an unwanted item,1,1.0,1
+706,increasing,4,7,8,Unlock with a carried key,1,0.984375,1
+706,increasing,4,7,9,Activate both switches,1,1.0,1
+706,increasing,4,7,10,Collect and deposit cargo,1,1.0,1
+706,increasing,4,7,11,Clear passage and navigate,1,0.46875,0
+706,increasing,4,7,12,Walk through an arch,1,0.5625,0
+706,increasing,4,7,13,Pick the parcel among decoys,1,1.0,1
+706,increasing,4,7,14,Find a key and unlock,1,0.96875,1
+706,increasing,4,7,15,Find a switch beyond an arch,1,0.375,0
+706,increasing,4,7,16,Exchange then deliver cargo,1,0.96875,1
+706,increasing,4,7,17,Clear passage and exchange,1,0.609375,0
+706,increasing,4,7,18,Open shutter and navigate,1,1.0,1
+706,increasing,4,7,19,Fetch a parcel beyond an arch,1,0.515625,0
+706,increasing,4,7,20,Free a pocket and find the key,1,0.4375,0
+706,increasing,4,7,21,Activate switches in both rooms,1,0.546875,0
+706,increasing,4,7,22,Carry cargo through an arch,1,0.625,0
+706,increasing,4,7,23,Clear the front of a shutter,1,1.0,1
+704,increasing,4,8,0,Reach a marker,1,1.0,1
+704,increasing,4,8,1,Pick up a parcel,1,1.0,1
+704,increasing,4,8,2,Open a shutter,1,1.0,1
+704,increasing,4,8,3,Press a switch,1,0.703125,0
+704,increasing,4,8,4,Deposit carried cargo,1,1.0,1
+704,increasing,4,8,5,Clear a passage,1,0.84375,1
+704,increasing,4,8,6,Detour around pillars,1,1.0,1
+704,increasing,4,8,7,Exchange an unwanted item,1,0.90625,1
+704,increasing,4,8,8,Unlock with a carried key,1,0.984375,1
+704,increasing,4,8,9,Activate both switches,1,0.53125,0
+704,increasing,4,8,10,Collect and deposit cargo,1,1.0,1
+704,increasing,4,8,11,Clear passage and navigate,1,0.59375,0
+704,increasing,4,8,12,Walk through an arch,1,0.46875,0
+704,increasing,4,8,13,Pick the parcel among decoys,1,1.0,1
+704,increasing,4,8,14,Find a key and unlock,1,0.96875,1
+704,increasing,4,8,15,Find a switch beyond an arch,1,0.46875,0
+704,increasing,4,8,16,Exchange then deliver cargo,1,0.984375,1
+704,increasing,4,8,17,Clear passage and exchange,1,0.953125,1
+704,increasing,4,8,18,Open shutter and navigate,1,0.921875,1
+704,increasing,4,8,19,Fetch a parcel beyond an arch,1,0.65625,0
+704,increasing,4,8,20,Free a pocket and find the key,1,0.796875,0
+704,increasing,4,8,21,Activate switches in both rooms,1,0.25,0
+704,increasing,4,8,22,Carry cargo through an arch,1,0.6875,0
+704,increasing,4,8,23,Clear the front of a shutter,1,1.0,1
+705,increasing,4,8,0,Reach a marker,1,0.84375,1
+705,increasing,4,8,1,Pick up a parcel,1,0.96875,1
+705,increasing,4,8,2,Open a shutter,1,0.5625,0
+705,increasing,4,8,3,Press a switch,1,0.859375,1
+705,increasing,4,8,4,Deposit carried cargo,1,0.703125,0
+705,increasing,4,8,5,Clear a passage,1,0.40625,0
+705,increasing,4,8,6,Detour around pillars,1,0.578125,0
+705,increasing,4,8,7,Exchange an unwanted item,1,0.0,0
+705,increasing,4,8,8,Unlock with a carried key,1,0.0625,0
+705,increasing,4,8,9,Activate both switches,1,0.671875,0
+705,increasing,4,8,10,Collect and deposit cargo,1,0.34375,0
+705,increasing,4,8,11,Clear passage and navigate,1,0.28125,0
+705,increasing,4,8,12,Walk through an arch,1,0.078125,0
+705,increasing,4,8,13,Pick the parcel among decoys,1,0.671875,0
+705,increasing,4,8,14,Find a key and unlock,1,0.03125,0
+705,increasing,4,8,15,Find a switch beyond an arch,1,0.046875,0
+705,increasing,4,8,16,Exchange then deliver cargo,1,0.0,0
+705,increasing,4,8,17,Clear passage and exchange,1,0.0,0
+705,increasing,4,8,18,Open shutter and navigate,1,0.390625,0
+705,increasing,4,8,19,Fetch a parcel beyond an arch,1,0.171875,0
+705,increasing,4,8,20,Free a pocket and find the key,1,0.0,0
+705,increasing,4,8,21,Activate switches in both rooms,1,0.0625,0
+705,increasing,4,8,22,Carry cargo through an arch,1,0.0625,0
+705,increasing,4,8,23,Clear the front of a shutter,1,0.796875,0
+706,increasing,4,8,0,Reach a marker,1,1.0,1
+706,increasing,4,8,1,Pick up a parcel,1,1.0,1
+706,increasing,4,8,2,Open a shutter,1,1.0,1
+706,increasing,4,8,3,Press a switch,1,1.0,1
+706,increasing,4,8,4,Deposit carried cargo,1,1.0,1
+706,increasing,4,8,5,Clear a passage,1,1.0,1
+706,increasing,4,8,6,Detour around pillars,1,0.953125,1
+706,increasing,4,8,7,Exchange an unwanted item,1,1.0,1
+706,increasing,4,8,8,Unlock with a carried key,1,1.0,1
+706,increasing,4,8,9,Activate both switches,1,1.0,1
+706,increasing,4,8,10,Collect and deposit cargo,1,0.984375,1
+706,increasing,4,8,11,Clear passage and navigate,1,0.796875,0
+706,increasing,4,8,12,Walk through an arch,1,0.671875,0
+706,increasing,4,8,13,Pick the parcel among decoys,1,1.0,1
+706,increasing,4,8,14,Find a key and unlock,1,1.0,1
+706,increasing,4,8,15,Find a switch beyond an arch,1,0.609375,0
+706,increasing,4,8,16,Exchange then deliver cargo,1,0.890625,1
+706,increasing,4,8,17,Clear passage and exchange,1,0.859375,1
+706,increasing,4,8,18,Open shutter and navigate,1,1.0,1
+706,increasing,4,8,19,Fetch a parcel beyond an arch,1,0.71875,0
+706,increasing,4,8,20,Free a pocket and find the key,1,0.3125,0
+706,increasing,4,8,21,Activate switches in both rooms,1,0.875,1
+706,increasing,4,8,22,Carry cargo through an arch,1,0.859375,1
+706,increasing,4,8,23,Clear the front of a shutter,1,1.0,1
+704,increasing,4,9,0,Reach a marker,1,1.0,1
+704,increasing,4,9,1,Pick up a parcel,1,1.0,1
+704,increasing,4,9,2,Open a shutter,1,1.0,1
+704,increasing,4,9,3,Press a switch,1,1.0,1
+704,increasing,4,9,4,Deposit carried cargo,1,1.0,1
+704,increasing,4,9,5,Clear a passage,1,0.375,0
+704,increasing,4,9,6,Detour around pillars,1,1.0,1
+704,increasing,4,9,7,Exchange an unwanted item,1,1.0,1
+704,increasing,4,9,8,Unlock with a carried key,1,1.0,1
+704,increasing,4,9,9,Activate both switches,1,0.984375,1
+704,increasing,4,9,10,Collect and deposit cargo,1,0.96875,1
+704,increasing,4,9,11,Clear passage and navigate,1,0.453125,0
+704,increasing,4,9,12,Walk through an arch,1,0.09375,0
+704,increasing,4,9,13,Pick the parcel among decoys,1,1.0,1
+704,increasing,4,9,14,Find a key and unlock,1,1.0,1
+704,increasing,4,9,15,Find a switch beyond an arch,1,0.28125,0
+704,increasing,4,9,16,Exchange then deliver cargo,1,0.9375,1
+704,increasing,4,9,17,Clear passage and exchange,1,0.765625,0
+704,increasing,4,9,18,Open shutter and navigate,1,0.984375,1
+704,increasing,4,9,19,Fetch a parcel beyond an arch,1,0.390625,0
+704,increasing,4,9,20,Free a pocket and find the key,1,0.8125,1
+704,increasing,4,9,21,Activate switches in both rooms,1,0.734375,0
+704,increasing,4,9,22,Carry cargo through an arch,1,0.46875,0
+704,increasing,4,9,23,Clear the front of a shutter,1,1.0,1
+705,increasing,4,9,0,Reach a marker,1,0.96875,1
+705,increasing,4,9,1,Pick up a parcel,1,1.0,1
+705,increasing,4,9,2,Open a shutter,1,1.0,1
+705,increasing,4,9,3,Press a switch,1,1.0,1
+705,increasing,4,9,4,Deposit carried cargo,1,0.625,0
+705,increasing,4,9,5,Clear a passage,1,0.546875,0
+705,increasing,4,9,6,Detour around pillars,1,0.8125,1
+705,increasing,4,9,7,Exchange an unwanted item,1,1.0,1
+705,increasing,4,9,8,Unlock with a carried key,1,0.109375,0
+705,increasing,4,9,9,Activate both switches,1,0.96875,1
+705,increasing,4,9,10,Collect and deposit cargo,1,0.328125,0
+705,increasing,4,9,11,Clear passage and navigate,1,0.53125,0
+705,increasing,4,9,12,Walk through an arch,1,0.578125,0
+705,increasing,4,9,13,Pick the parcel among decoys,1,1.0,1
+705,increasing,4,9,14,Find a key and unlock,1,0.125,0
+705,increasing,4,9,15,Find a switch beyond an arch,1,0.46875,0
+705,increasing,4,9,16,Exchange then deliver cargo,1,0.109375,0
+705,increasing,4,9,17,Clear passage and exchange,1,0.734375,0
+705,increasing,4,9,18,Open shutter and navigate,1,0.9375,1
+705,increasing,4,9,19,Fetch a parcel beyond an arch,1,0.625,0
+705,increasing,4,9,20,Free a pocket and find the key,1,0.0,0
+705,increasing,4,9,21,Activate switches in both rooms,1,0.6875,0
+705,increasing,4,9,22,Carry cargo through an arch,1,0.265625,0
+705,increasing,4,9,23,Clear the front of a shutter,1,1.0,1
+706,increasing,4,9,0,Reach a marker,1,1.0,1
+706,increasing,4,9,1,Pick up a parcel,1,1.0,1
+706,increasing,4,9,2,Open a shutter,1,1.0,1
+706,increasing,4,9,3,Press a switch,1,1.0,1
+706,increasing,4,9,4,Deposit carried cargo,1,1.0,1
+706,increasing,4,9,5,Clear a passage,1,1.0,1
+706,increasing,4,9,6,Detour around pillars,1,0.9375,1
+706,increasing,4,9,7,Exchange an unwanted item,1,1.0,1
+706,increasing,4,9,8,Unlock with a carried key,1,0.984375,1
+706,increasing,4,9,9,Activate both switches,1,0.9375,1
+706,increasing,4,9,10,Collect and deposit cargo,1,0.984375,1
+706,increasing,4,9,11,Clear passage and navigate,1,0.8125,1
+706,increasing,4,9,12,Walk through an arch,1,0.203125,0
+706,increasing,4,9,13,Pick the parcel among decoys,1,1.0,1
+706,increasing,4,9,14,Find a key and unlock,1,1.0,1
+706,increasing,4,9,15,Find a switch beyond an arch,1,0.140625,0
+706,increasing,4,9,16,Exchange then deliver cargo,1,0.46875,0
+706,increasing,4,9,17,Clear passage and exchange,1,0.6875,0
+706,increasing,4,9,18,Open shutter and navigate,1,0.984375,1
+706,increasing,4,9,19,Fetch a parcel beyond an arch,1,0.203125,0
+706,increasing,4,9,20,Free a pocket and find the key,1,0.015625,0
+706,increasing,4,9,21,Activate switches in both rooms,1,0.671875,0
+706,increasing,4,9,22,Carry cargo through an arch,1,0.46875,0
+706,increasing,4,9,23,Clear the front of a shutter,1,1.0,1
+704,balanced,4,1,0,Reach a marker,1,1.0,1
+704,balanced,4,1,1,Pick up a parcel,1,1.0,1
+704,balanced,4,1,2,Open a shutter,1,1.0,1
+704,balanced,4,1,3,Press a switch,1,1.0,1
+704,balanced,4,1,4,Deposit carried cargo,1,1.0,1
+704,balanced,4,1,5,Clear a passage,1,1.0,1
+704,balanced,4,1,6,Detour around pillars,1,1.0,1
+704,balanced,4,1,7,Exchange an unwanted item,1,1.0,1
+704,balanced,4,1,8,Unlock with a carried key,1,1.0,1
+704,balanced,4,1,9,Activate both switches,1,1.0,1
+704,balanced,4,1,10,Collect and deposit cargo,1,1.0,1
+704,balanced,4,1,11,Clear passage and navigate,1,1.0,1
+704,balanced,4,1,12,Walk through an arch,1,1.0,1
+704,balanced,4,1,13,Pick the parcel among decoys,1,1.0,1
+704,balanced,4,1,14,Find a key and unlock,1,1.0,1
+704,balanced,4,1,15,Find a switch beyond an arch,1,1.0,1
+704,balanced,4,1,16,Exchange then deliver cargo,1,0.96875,1
+704,balanced,4,1,17,Clear passage and exchange,1,1.0,1
+704,balanced,4,1,18,Open shutter and navigate,1,0.984375,1
+704,balanced,4,1,19,Fetch a parcel beyond an arch,1,1.0,1
+704,balanced,4,1,20,Free a pocket and find the key,1,0.875,1
+704,balanced,4,1,21,Activate switches in both rooms,1,1.0,1
+704,balanced,4,1,22,Carry cargo through an arch,1,1.0,1
+704,balanced,4,1,23,Clear the front of a shutter,1,1.0,1
+705,balanced,4,1,0,Reach a marker,1,1.0,1
+705,balanced,4,1,1,Pick up a parcel,1,1.0,1
+705,balanced,4,1,2,Open a shutter,1,0.921875,1
+705,balanced,4,1,3,Press a switch,1,1.0,1
+705,balanced,4,1,4,Deposit carried cargo,1,1.0,1
+705,balanced,4,1,5,Clear a passage,1,0.90625,1
+705,balanced,4,1,6,Detour around pillars,1,1.0,1
+705,balanced,4,1,7,Exchange an unwanted item,1,0.0,0
+705,balanced,4,1,8,Unlock with a carried key,1,0.984375,1
+705,balanced,4,1,9,Activate both switches,1,1.0,1
+705,balanced,4,1,10,Collect and deposit cargo,1,0.984375,1
+705,balanced,4,1,11,Clear passage and navigate,1,0.640625,0
+705,balanced,4,1,12,Walk through an arch,1,0.5,0
+705,balanced,4,1,13,Pick the parcel among decoys,1,0.59375,0
+705,balanced,4,1,14,Find a key and unlock,1,0.703125,0
+705,balanced,4,1,15,Find a switch beyond an arch,1,0.4375,0
+705,balanced,4,1,16,Exchange then deliver cargo,1,0.0,0
+705,balanced,4,1,17,Clear passage and exchange,1,0.0,0
+705,balanced,4,1,18,Open shutter and navigate,1,0.609375,0
+705,balanced,4,1,19,Fetch a parcel beyond an arch,1,0.5625,0
+705,balanced,4,1,20,Free a pocket and find the key,1,0.0,0
+705,balanced,4,1,21,Activate switches in both rooms,1,0.546875,0
+705,balanced,4,1,22,Carry cargo through an arch,1,0.421875,0
+705,balanced,4,1,23,Clear the front of a shutter,1,0.921875,1
+706,balanced,4,1,0,Reach a marker,1,1.0,1
+706,balanced,4,1,1,Pick up a parcel,1,1.0,1
+706,balanced,4,1,2,Open a shutter,1,1.0,1
+706,balanced,4,1,3,Press a switch,1,1.0,1
+706,balanced,4,1,4,Deposit carried cargo,1,1.0,1
+706,balanced,4,1,5,Clear a passage,1,1.0,1
+706,balanced,4,1,6,Detour around pillars,1,1.0,1
+706,balanced,4,1,7,Exchange an unwanted item,1,1.0,1
+706,balanced,4,1,8,Unlock with a carried key,1,1.0,1
+706,balanced,4,1,9,Activate both switches,1,1.0,1
+706,balanced,4,1,10,Collect and deposit cargo,1,1.0,1
+706,balanced,4,1,11,Clear passage and navigate,1,0.75,0
+706,balanced,4,1,12,Walk through an arch,1,0.734375,0
+706,balanced,4,1,13,Pick the parcel among decoys,1,1.0,1
+706,balanced,4,1,14,Find a key and unlock,1,1.0,1
+706,balanced,4,1,15,Find a switch beyond an arch,1,0.71875,0
+706,balanced,4,1,16,Exchange then deliver cargo,1,0.984375,1
+706,balanced,4,1,17,Clear passage and exchange,1,0.84375,1
+706,balanced,4,1,18,Open shutter and navigate,1,0.90625,1
+706,balanced,4,1,19,Fetch a parcel beyond an arch,1,0.875,1
+706,balanced,4,1,20,Free a pocket and find the key,1,0.921875,1
+706,balanced,4,1,21,Activate switches in both rooms,1,0.75,0
+706,balanced,4,1,22,Carry cargo through an arch,1,0.734375,0
+706,balanced,4,1,23,Clear the front of a shutter,1,1.0,1
+704,balanced,4,2,0,Reach a marker,1,1.0,1
+704,balanced,4,2,1,Pick up a parcel,1,1.0,1
+704,balanced,4,2,2,Open a shutter,1,1.0,1
+704,balanced,4,2,3,Press a switch,1,1.0,1
+704,balanced,4,2,4,Deposit carried cargo,1,1.0,1
+704,balanced,4,2,5,Clear a passage,1,1.0,1
+704,balanced,4,2,6,Detour around pillars,1,1.0,1
+704,balanced,4,2,7,Exchange an unwanted item,1,1.0,1
+704,balanced,4,2,8,Unlock with a carried key,1,1.0,1
+704,balanced,4,2,9,Activate both switches,1,1.0,1
+704,balanced,4,2,10,Collect and deposit cargo,1,0.90625,1
+704,balanced,4,2,11,Clear passage and navigate,1,1.0,1
+704,balanced,4,2,12,Walk through an arch,1,1.0,1
+704,balanced,4,2,13,Pick the parcel among decoys,1,1.0,1
+704,balanced,4,2,14,Find a key and unlock,1,0.9375,1
+704,balanced,4,2,15,Find a switch beyond an arch,1,0.984375,1
+704,balanced,4,2,16,Exchange then deliver cargo,1,0.453125,0
+704,balanced,4,2,17,Clear passage and exchange,1,0.859375,1
+704,balanced,4,2,18,Open shutter and navigate,1,1.0,1
+704,balanced,4,2,19,Fetch a parcel beyond an arch,1,1.0,1
+704,balanced,4,2,20,Free a pocket and find the key,1,0.203125,0
+704,balanced,4,2,21,Activate switches in both rooms,1,1.0,1
+704,balanced,4,2,22,Carry cargo through an arch,1,0.984375,1
+704,balanced,4,2,23,Clear the front of a shutter,1,1.0,1
+705,balanced,4,2,0,Reach a marker,1,1.0,1
+705,balanced,4,2,1,Pick up a parcel,1,1.0,1
+705,balanced,4,2,2,Open a shutter,1,1.0,1
+705,balanced,4,2,3,Press a switch,1,0.984375,1
+705,balanced,4,2,4,Deposit carried cargo,1,0.953125,1
+705,balanced,4,2,5,Clear a passage,1,0.921875,1
+705,balanced,4,2,6,Detour around pillars,1,0.9375,1
+705,balanced,4,2,7,Exchange an unwanted item,1,0.0,0
+705,balanced,4,2,8,Unlock with a carried key,1,0.859375,1
+705,balanced,4,2,9,Activate both switches,1,1.0,1
+705,balanced,4,2,10,Collect and deposit cargo,1,0.765625,0
+705,balanced,4,2,11,Clear passage and navigate,1,0.796875,0
+705,balanced,4,2,12,Walk through an arch,1,0.8125,1
+705,balanced,4,2,13,Pick the parcel among decoys,1,0.578125,0
+705,balanced,4,2,14,Find a key and unlock,1,0.71875,0
+705,balanced,4,2,15,Find a switch beyond an arch,1,0.65625,0
+705,balanced,4,2,16,Exchange then deliver cargo,1,0.015625,0
+705,balanced,4,2,17,Clear passage and exchange,1,0.0,0
+705,balanced,4,2,18,Open shutter and navigate,1,0.796875,0
+705,balanced,4,2,19,Fetch a parcel beyond an arch,1,0.71875,0
+705,balanced,4,2,20,Free a pocket and find the key,1,0.015625,0
+705,balanced,4,2,21,Activate switches in both rooms,1,0.75,0
+705,balanced,4,2,22,Carry cargo through an arch,1,0.796875,0
+705,balanced,4,2,23,Clear the front of a shutter,1,1.0,1
+706,balanced,4,2,0,Reach a marker,1,1.0,1
+706,balanced,4,2,1,Pick up a parcel,1,1.0,1
+706,balanced,4,2,2,Open a shutter,1,1.0,1
+706,balanced,4,2,3,Press a switch,1,1.0,1
+706,balanced,4,2,4,Deposit carried cargo,1,1.0,1
+706,balanced,4,2,5,Clear a passage,1,0.984375,1
+706,balanced,4,2,6,Detour around pillars,1,1.0,1
+706,balanced,4,2,7,Exchange an unwanted item,1,1.0,1
+706,balanced,4,2,8,Unlock with a carried key,1,0.96875,1
+706,balanced,4,2,9,Activate both switches,1,1.0,1
+706,balanced,4,2,10,Collect and deposit cargo,1,1.0,1
+706,balanced,4,2,11,Clear passage and navigate,1,0.984375,1
+706,balanced,4,2,12,Walk through an arch,1,0.65625,0
+706,balanced,4,2,13,Pick the parcel among decoys,1,1.0,1
+706,balanced,4,2,14,Find a key and unlock,1,0.953125,1
+706,balanced,4,2,15,Find a switch beyond an arch,1,0.578125,0
+706,balanced,4,2,16,Exchange then deliver cargo,1,1.0,1
+706,balanced,4,2,17,Clear passage and exchange,1,1.0,1
+706,balanced,4,2,18,Open shutter and navigate,1,1.0,1
+706,balanced,4,2,19,Fetch a parcel beyond an arch,1,0.765625,0
+706,balanced,4,2,20,Free a pocket and find the key,1,0.890625,1
+706,balanced,4,2,21,Activate switches in both rooms,1,0.703125,0
+706,balanced,4,2,22,Carry cargo through an arch,1,0.65625,0
+706,balanced,4,2,23,Clear the front of a shutter,1,1.0,1
+704,balanced,4,3,0,Reach a marker,1,1.0,1
+704,balanced,4,3,1,Pick up a parcel,1,1.0,1
+704,balanced,4,3,2,Open a shutter,1,1.0,1
+704,balanced,4,3,3,Press a switch,1,1.0,1
+704,balanced,4,3,4,Deposit carried cargo,1,1.0,1
+704,balanced,4,3,5,Clear a passage,1,1.0,1
+704,balanced,4,3,6,Detour around pillars,1,1.0,1
+704,balanced,4,3,7,Exchange an unwanted item,1,0.90625,1
+704,balanced,4,3,8,Unlock with a carried key,1,1.0,1
+704,balanced,4,3,9,Activate both switches,1,1.0,1
+704,balanced,4,3,10,Collect and deposit cargo,1,0.953125,1
+704,balanced,4,3,11,Clear passage and navigate,1,1.0,1
+704,balanced,4,3,12,Walk through an arch,1,1.0,1
+704,balanced,4,3,13,Pick the parcel among decoys,1,1.0,1
+704,balanced,4,3,14,Find a key and unlock,1,1.0,1
+704,balanced,4,3,15,Find a switch beyond an arch,1,1.0,1
+704,balanced,4,3,16,Exchange then deliver cargo,1,0.46875,0
+704,balanced,4,3,17,Clear passage and exchange,1,0.84375,1
+704,balanced,4,3,18,Open shutter and navigate,1,1.0,1
+704,balanced,4,3,19,Fetch a parcel beyond an arch,1,0.984375,1
+704,balanced,4,3,20,Free a pocket and find the key,1,0.28125,0
+704,balanced,4,3,21,Activate switches in both rooms,1,1.0,1
+704,balanced,4,3,22,Carry cargo through an arch,1,1.0,1
+704,balanced,4,3,23,Clear the front of a shutter,1,1.0,1
+705,balanced,4,3,0,Reach a marker,1,1.0,1
+705,balanced,4,3,1,Pick up a parcel,1,1.0,1
+705,balanced,4,3,2,Open a shutter,1,0.953125,1
+705,balanced,4,3,3,Press a switch,1,1.0,1
+705,balanced,4,3,4,Deposit carried cargo,1,0.90625,1
+705,balanced,4,3,5,Clear a passage,1,0.90625,1
+705,balanced,4,3,6,Detour around pillars,1,0.953125,1
+705,balanced,4,3,7,Exchange an unwanted item,1,1.0,1
+705,balanced,4,3,8,Unlock with a carried key,1,0.1875,0
+705,balanced,4,3,9,Activate both switches,1,1.0,1
+705,balanced,4,3,10,Collect and deposit cargo,1,0.671875,0
+705,balanced,4,3,11,Clear passage and navigate,1,0.296875,0
+705,balanced,4,3,12,Walk through an arch,1,0.171875,0
+705,balanced,4,3,13,Pick the parcel among decoys,1,1.0,1
+705,balanced,4,3,14,Find a key and unlock,1,0.109375,0
+705,balanced,4,3,15,Find a switch beyond an arch,1,0.171875,0
+705,balanced,4,3,16,Exchange then deliver cargo,1,0.65625,0
+705,balanced,4,3,17,Clear passage and exchange,1,0.765625,0
+705,balanced,4,3,18,Open shutter and navigate,1,0.9375,1
+705,balanced,4,3,19,Fetch a parcel beyond an arch,1,0.59375,0
+705,balanced,4,3,20,Free a pocket and find the key,1,0.015625,0
+705,balanced,4,3,21,Activate switches in both rooms,1,0.234375,0
+705,balanced,4,3,22,Carry cargo through an arch,1,0.15625,0
+705,balanced,4,3,23,Clear the front of a shutter,1,1.0,1
+706,balanced,4,3,0,Reach a marker,1,1.0,1
+706,balanced,4,3,1,Pick up a parcel,1,1.0,1
+706,balanced,4,3,2,Open a shutter,1,1.0,1
+706,balanced,4,3,3,Press a switch,1,1.0,1
+706,balanced,4,3,4,Deposit carried cargo,1,1.0,1
+706,balanced,4,3,5,Clear a passage,1,1.0,1
+706,balanced,4,3,6,Detour around pillars,1,1.0,1
+706,balanced,4,3,7,Exchange an unwanted item,1,1.0,1
+706,balanced,4,3,8,Unlock with a carried key,1,1.0,1
+706,balanced,4,3,9,Activate both switches,1,1.0,1
+706,balanced,4,3,10,Collect and deposit cargo,1,0.984375,1
+706,balanced,4,3,11,Clear passage and navigate,1,0.875,1
+706,balanced,4,3,12,Walk through an arch,1,0.9375,1
+706,balanced,4,3,13,Pick the parcel among decoys,1,1.0,1
+706,balanced,4,3,14,Find a key and unlock,1,1.0,1
+706,balanced,4,3,15,Find a switch beyond an arch,1,0.96875,1
+706,balanced,4,3,16,Exchange then deliver cargo,1,0.953125,1
+706,balanced,4,3,17,Clear passage and exchange,1,0.96875,1
+706,balanced,4,3,18,Open shutter and navigate,1,1.0,1
+706,balanced,4,3,19,Fetch a parcel beyond an arch,1,0.984375,1
+706,balanced,4,3,20,Free a pocket and find the key,1,0.84375,1
+706,balanced,4,3,21,Activate switches in both rooms,1,0.96875,1
+706,balanced,4,3,22,Carry cargo through an arch,1,0.9375,1
+706,balanced,4,3,23,Clear the front of a shutter,1,1.0,1
+704,balanced,4,4,0,Reach a marker,1,1.0,1
+704,balanced,4,4,1,Pick up a parcel,1,1.0,1
+704,balanced,4,4,2,Open a shutter,1,1.0,1
+704,balanced,4,4,3,Press a switch,1,1.0,1
+704,balanced,4,4,4,Deposit carried cargo,1,0.921875,1
+704,balanced,4,4,5,Clear a passage,1,1.0,1
+704,balanced,4,4,6,Detour around pillars,1,1.0,1
+704,balanced,4,4,7,Exchange an unwanted item,1,1.0,1
+704,balanced,4,4,8,Unlock with a carried key,1,0.984375,1
+704,balanced,4,4,9,Activate both switches,1,1.0,1
+704,balanced,4,4,10,Collect and deposit cargo,1,0.796875,0
+704,balanced,4,4,11,Clear passage and navigate,1,0.8125,1
+704,balanced,4,4,12,Walk through an arch,1,0.9375,1
+704,balanced,4,4,13,Pick the parcel among decoys,1,1.0,1
+704,balanced,4,4,14,Find a key and unlock,1,0.984375,1
+704,balanced,4,4,15,Find a switch beyond an arch,1,0.921875,1
+704,balanced,4,4,16,Exchange then deliver cargo,1,0.6875,0
+704,balanced,4,4,17,Clear passage and exchange,1,1.0,1
+704,balanced,4,4,18,Open shutter and navigate,1,1.0,1
+704,balanced,4,4,19,Fetch a parcel beyond an arch,1,0.953125,1
+704,balanced,4,4,20,Free a pocket and find the key,1,0.6875,0
+704,balanced,4,4,21,Activate switches in both rooms,1,1.0,1
+704,balanced,4,4,22,Carry cargo through an arch,1,0.59375,0
+704,balanced,4,4,23,Clear the front of a shutter,1,1.0,1
+705,balanced,4,4,0,Reach a marker,1,1.0,1
+705,balanced,4,4,1,Pick up a parcel,1,1.0,1
+705,balanced,4,4,2,Open a shutter,1,1.0,1
+705,balanced,4,4,3,Press a switch,1,1.0,1
+705,balanced,4,4,4,Deposit carried cargo,1,1.0,1
+705,balanced,4,4,5,Clear a passage,1,1.0,1
+705,balanced,4,4,6,Detour around pillars,1,0.984375,1
+705,balanced,4,4,7,Exchange an unwanted item,1,0.578125,0
+705,balanced,4,4,8,Unlock with a carried key,1,0.96875,1
+705,balanced,4,4,9,Activate both switches,1,1.0,1
+705,balanced,4,4,10,Collect and deposit cargo,1,0.875,1
+705,balanced,4,4,11,Clear passage and navigate,1,0.65625,0
+705,balanced,4,4,12,Walk through an arch,1,0.71875,0
+705,balanced,4,4,13,Pick the parcel among decoys,1,0.84375,1
+705,balanced,4,4,14,Find a key and unlock,1,0.890625,1
+705,balanced,4,4,15,Find a switch beyond an arch,1,0.671875,0
+705,balanced,4,4,16,Exchange then deliver cargo,1,0.1875,0
+705,balanced,4,4,17,Clear passage and exchange,1,0.421875,0
+705,balanced,4,4,18,Open shutter and navigate,1,1.0,1
+705,balanced,4,4,19,Fetch a parcel beyond an arch,1,0.828125,1
+705,balanced,4,4,20,Free a pocket and find the key,1,0.015625,0
+705,balanced,4,4,21,Activate switches in both rooms,1,0.65625,0
+705,balanced,4,4,22,Carry cargo through an arch,1,0.765625,0
+705,balanced,4,4,23,Clear the front of a shutter,1,1.0,1
+706,balanced,4,4,0,Reach a marker,1,1.0,1
+706,balanced,4,4,1,Pick up a parcel,1,1.0,1
+706,balanced,4,4,2,Open a shutter,1,1.0,1
+706,balanced,4,4,3,Press a switch,1,1.0,1
+706,balanced,4,4,4,Deposit carried cargo,1,1.0,1
+706,balanced,4,4,5,Clear a passage,1,0.6875,0
+706,balanced,4,4,6,Detour around pillars,1,1.0,1
+706,balanced,4,4,7,Exchange an unwanted item,1,1.0,1
+706,balanced,4,4,8,Unlock with a carried key,1,0.890625,1
+706,balanced,4,4,9,Activate both switches,1,1.0,1
+706,balanced,4,4,10,Collect and deposit cargo,1,1.0,1
+706,balanced,4,4,11,Clear passage and navigate,1,0.9375,1
+706,balanced,4,4,12,Walk through an arch,1,0.234375,0
+706,balanced,4,4,13,Pick the parcel among decoys,1,1.0,1
+706,balanced,4,4,14,Find a key and unlock,1,0.953125,1
+706,balanced,4,4,15,Find a switch beyond an arch,1,0.53125,0
+706,balanced,4,4,16,Exchange then deliver cargo,1,0.921875,1
+706,balanced,4,4,17,Clear passage and exchange,1,0.859375,1
+706,balanced,4,4,18,Open shutter and navigate,1,1.0,1
+706,balanced,4,4,19,Fetch a parcel beyond an arch,1,0.4375,0
+706,balanced,4,4,20,Free a pocket and find the key,1,0.78125,0
+706,balanced,4,4,21,Activate switches in both rooms,1,0.546875,0
+706,balanced,4,4,22,Carry cargo through an arch,1,0.59375,0
+706,balanced,4,4,23,Clear the front of a shutter,1,1.0,1
+704,balanced,4,5,0,Reach a marker,1,1.0,1
+704,balanced,4,5,1,Pick up a parcel,1,1.0,1
+704,balanced,4,5,2,Open a shutter,1,1.0,1
+704,balanced,4,5,3,Press a switch,1,0.359375,0
+704,balanced,4,5,4,Deposit carried cargo,1,1.0,1
+704,balanced,4,5,5,Clear a passage,1,1.0,1
+704,balanced,4,5,6,Detour around pillars,1,1.0,1
+704,balanced,4,5,7,Exchange an unwanted item,1,1.0,1
+704,balanced,4,5,8,Unlock with a carried key,1,1.0,1
+704,balanced,4,5,9,Activate both switches,1,0.453125,0
+704,balanced,4,5,10,Collect and deposit cargo,1,1.0,1
+704,balanced,4,5,11,Clear passage and navigate,1,0.875,1
+704,balanced,4,5,12,Walk through an arch,1,0.890625,1
+704,balanced,4,5,13,Pick the parcel among decoys,1,1.0,1
+704,balanced,4,5,14,Find a key and unlock,1,1.0,1
+704,balanced,4,5,15,Find a switch beyond an arch,1,0.421875,0
+704,balanced,4,5,16,Exchange then deliver cargo,1,1.0,1
+704,balanced,4,5,17,Clear passage and exchange,1,0.953125,1
+704,balanced,4,5,18,Open shutter and navigate,1,0.828125,1
+704,balanced,4,5,19,Fetch a parcel beyond an arch,1,0.9375,1
+704,balanced,4,5,20,Free a pocket and find the key,1,0.6875,0
+704,balanced,4,5,21,Activate switches in both rooms,1,0.140625,0
+704,balanced,4,5,22,Carry cargo through an arch,1,0.984375,1
+704,balanced,4,5,23,Clear the front of a shutter,1,1.0,1
+705,balanced,4,5,0,Reach a marker,1,1.0,1
+705,balanced,4,5,1,Pick up a parcel,1,1.0,1
+705,balanced,4,5,2,Open a shutter,1,1.0,1
+705,balanced,4,5,3,Press a switch,1,1.0,1
+705,balanced,4,5,4,Deposit carried cargo,1,1.0,1
+705,balanced,4,5,5,Clear a passage,1,1.0,1
+705,balanced,4,5,6,Detour around pillars,1,0.875,1
+705,balanced,4,5,7,Exchange an unwanted item,1,0.0,0
+705,balanced,4,5,8,Unlock with a carried key,1,0.859375,1
+705,balanced,4,5,9,Activate both switches,1,1.0,1
+705,balanced,4,5,10,Collect and deposit cargo,1,0.859375,1
+705,balanced,4,5,11,Clear passage and navigate,1,0.703125,0
+705,balanced,4,5,12,Walk through an arch,1,0.484375,0
+705,balanced,4,5,13,Pick the parcel among decoys,1,0.546875,0
+705,balanced,4,5,14,Find a key and unlock,1,0.78125,0
+705,balanced,4,5,15,Find a switch beyond an arch,1,0.625,0
+705,balanced,4,5,16,Exchange then deliver cargo,1,0.0,0
+705,balanced,4,5,17,Clear passage and exchange,1,0.0,0
+705,balanced,4,5,18,Open shutter and navigate,1,1.0,1
+705,balanced,4,5,19,Fetch a parcel beyond an arch,1,0.78125,0
+705,balanced,4,5,20,Free a pocket and find the key,1,0.0,0
+705,balanced,4,5,21,Activate switches in both rooms,1,0.546875,0
+705,balanced,4,5,22,Carry cargo through an arch,1,0.5625,0
+705,balanced,4,5,23,Clear the front of a shutter,1,1.0,1
+706,balanced,4,5,0,Reach a marker,1,1.0,1
+706,balanced,4,5,1,Pick up a parcel,1,1.0,1
+706,balanced,4,5,2,Open a shutter,1,1.0,1
+706,balanced,4,5,3,Press a switch,1,1.0,1
+706,balanced,4,5,4,Deposit carried cargo,1,1.0,1
+706,balanced,4,5,5,Clear a passage,1,0.078125,0
+706,balanced,4,5,6,Detour around pillars,1,1.0,1
+706,balanced,4,5,7,Exchange an unwanted item,1,1.0,1
+706,balanced,4,5,8,Unlock with a carried key,1,1.0,1
+706,balanced,4,5,9,Activate both switches,1,1.0,1
+706,balanced,4,5,10,Collect and deposit cargo,1,0.984375,1
+706,balanced,4,5,11,Clear passage and navigate,1,0.25,0
+706,balanced,4,5,12,Walk through an arch,1,0.71875,0
+706,balanced,4,5,13,Pick the parcel among decoys,1,1.0,1
+706,balanced,4,5,14,Find a key and unlock,1,1.0,1
+706,balanced,4,5,15,Find a switch beyond an arch,1,0.703125,0
+706,balanced,4,5,16,Exchange then deliver cargo,1,0.921875,1
+706,balanced,4,5,17,Clear passage and exchange,1,0.375,0
+706,balanced,4,5,18,Open shutter and navigate,1,1.0,1
+706,balanced,4,5,19,Fetch a parcel beyond an arch,1,0.8125,1
+706,balanced,4,5,20,Free a pocket and find the key,1,0.875,1
+706,balanced,4,5,21,Activate switches in both rooms,1,0.90625,1
+706,balanced,4,5,22,Carry cargo through an arch,1,0.6875,0
+706,balanced,4,5,23,Clear the front of a shutter,1,1.0,1
+704,balanced,4,6,0,Reach a marker,1,1.0,1
+704,balanced,4,6,1,Pick up a parcel,1,1.0,1
+704,balanced,4,6,2,Open a shutter,1,1.0,1
+704,balanced,4,6,3,Press a switch,1,1.0,1
+704,balanced,4,6,4,Deposit carried cargo,1,1.0,1
+704,balanced,4,6,5,Clear a passage,1,1.0,1
+704,balanced,4,6,6,Detour around pillars,1,1.0,1
+704,balanced,4,6,7,Exchange an unwanted item,1,1.0,1
+704,balanced,4,6,8,Unlock with a carried key,1,1.0,1
+704,balanced,4,6,9,Activate both switches,1,1.0,1
+704,balanced,4,6,10,Collect and deposit cargo,1,1.0,1
+704,balanced,4,6,11,Clear passage and navigate,1,1.0,1
+704,balanced,4,6,12,Walk through an arch,1,0.765625,0
+704,balanced,4,6,13,Pick the parcel among decoys,1,1.0,1
+704,balanced,4,6,14,Find a key and unlock,1,1.0,1
+704,balanced,4,6,15,Find a switch beyond an arch,1,0.765625,0
+704,balanced,4,6,16,Exchange then deliver cargo,1,0.984375,1
+704,balanced,4,6,17,Clear passage and exchange,1,1.0,1
+704,balanced,4,6,18,Open shutter and navigate,1,0.96875,1
+704,balanced,4,6,19,Fetch a parcel beyond an arch,1,0.8125,1
+704,balanced,4,6,20,Free a pocket and find the key,1,0.890625,1
+704,balanced,4,6,21,Activate switches in both rooms,1,0.859375,1
+704,balanced,4,6,22,Carry cargo through an arch,1,0.96875,1
+704,balanced,4,6,23,Clear the front of a shutter,1,1.0,1
+705,balanced,4,6,0,Reach a marker,1,1.0,1
+705,balanced,4,6,1,Pick up a parcel,1,1.0,1
+705,balanced,4,6,2,Open a shutter,1,1.0,1
+705,balanced,4,6,3,Press a switch,1,1.0,1
+705,balanced,4,6,4,Deposit carried cargo,1,1.0,1
+705,balanced,4,6,5,Clear a passage,1,0.84375,1
+705,balanced,4,6,6,Detour around pillars,1,0.90625,1
+705,balanced,4,6,7,Exchange an unwanted item,1,0.0,0
+705,balanced,4,6,8,Unlock with a carried key,1,0.71875,0
+705,balanced,4,6,9,Activate both switches,1,1.0,1
+705,balanced,4,6,10,Collect and deposit cargo,1,0.828125,1
+705,balanced,4,6,11,Clear passage and navigate,1,0.546875,0
+705,balanced,4,6,12,Walk through an arch,1,0.484375,0
+705,balanced,4,6,13,Pick the parcel among decoys,1,0.625,0
+705,balanced,4,6,14,Find a key and unlock,1,0.640625,0
+705,balanced,4,6,15,Find a switch beyond an arch,1,0.609375,0
+705,balanced,4,6,16,Exchange then deliver cargo,1,0.0,0
+705,balanced,4,6,17,Clear passage and exchange,1,0.0,0
+705,balanced,4,6,18,Open shutter and navigate,1,1.0,1
+705,balanced,4,6,19,Fetch a parcel beyond an arch,1,0.703125,0
+705,balanced,4,6,20,Free a pocket and find the key,1,0.0,0
+705,balanced,4,6,21,Activate switches in both rooms,1,0.5625,0
+705,balanced,4,6,22,Carry cargo through an arch,1,0.515625,0
+705,balanced,4,6,23,Clear the front of a shutter,1,1.0,1
+706,balanced,4,6,0,Reach a marker,1,1.0,1
+706,balanced,4,6,1,Pick up a parcel,1,1.0,1
+706,balanced,4,6,2,Open a shutter,1,1.0,1
+706,balanced,4,6,3,Press a switch,1,1.0,1
+706,balanced,4,6,4,Deposit carried cargo,1,1.0,1
+706,balanced,4,6,5,Clear a passage,1,0.875,1
+706,balanced,4,6,6,Detour around pillars,1,0.96875,1
+706,balanced,4,6,7,Exchange an unwanted item,1,1.0,1
+706,balanced,4,6,8,Unlock with a carried key,1,1.0,1
+706,balanced,4,6,9,Activate both switches,1,1.0,1
+706,balanced,4,6,10,Collect and deposit cargo,1,0.875,1
+706,balanced,4,6,11,Clear passage and navigate,1,0.703125,0
+706,balanced,4,6,12,Walk through an arch,1,0.625,0
+706,balanced,4,6,13,Pick the parcel among decoys,1,1.0,1
+706,balanced,4,6,14,Find a key and unlock,1,1.0,1
+706,balanced,4,6,15,Find a switch beyond an arch,1,0.796875,0
+706,balanced,4,6,16,Exchange then deliver cargo,1,0.8125,1
+706,balanced,4,6,17,Clear passage and exchange,1,0.9375,1
+706,balanced,4,6,18,Open shutter and navigate,1,1.0,1
+706,balanced,4,6,19,Fetch a parcel beyond an arch,1,0.90625,1
+706,balanced,4,6,20,Free a pocket and find the key,1,0.8125,1
+706,balanced,4,6,21,Activate switches in both rooms,1,0.921875,1
+706,balanced,4,6,22,Carry cargo through an arch,1,0.796875,0
+706,balanced,4,6,23,Clear the front of a shutter,1,1.0,1
+704,balanced,4,7,0,Reach a marker,1,1.0,1
+704,balanced,4,7,1,Pick up a parcel,1,1.0,1
+704,balanced,4,7,2,Open a shutter,1,1.0,1
+704,balanced,4,7,3,Press a switch,1,1.0,1
+704,balanced,4,7,4,Deposit carried cargo,1,0.984375,1
+704,balanced,4,7,5,Clear a passage,1,1.0,1
+704,balanced,4,7,6,Detour around pillars,1,1.0,1
+704,balanced,4,7,7,Exchange an unwanted item,1,1.0,1
+704,balanced,4,7,8,Unlock with a carried key,1,1.0,1
+704,balanced,4,7,9,Activate both switches,1,1.0,1
+704,balanced,4,7,10,Collect and deposit cargo,1,1.0,1
+704,balanced,4,7,11,Clear passage and navigate,1,1.0,1
+704,balanced,4,7,12,Walk through an arch,1,1.0,1
+704,balanced,4,7,13,Pick the parcel among decoys,1,1.0,1
+704,balanced,4,7,14,Find a key and unlock,1,1.0,1
+704,balanced,4,7,15,Find a switch beyond an arch,1,0.96875,1
+704,balanced,4,7,16,Exchange then deliver cargo,1,0.734375,0
+704,balanced,4,7,17,Clear passage and exchange,1,1.0,1
+704,balanced,4,7,18,Open shutter and navigate,1,1.0,1
+704,balanced,4,7,19,Fetch a parcel beyond an arch,1,0.96875,1
+704,balanced,4,7,20,Free a pocket and find the key,1,0.921875,1
+704,balanced,4,7,21,Activate switches in both rooms,1,0.984375,1
+704,balanced,4,7,22,Carry cargo through an arch,1,0.921875,1
+704,balanced,4,7,23,Clear the front of a shutter,1,1.0,1
+705,balanced,4,7,0,Reach a marker,1,1.0,1
+705,balanced,4,7,1,Pick up a parcel,1,1.0,1
+705,balanced,4,7,2,Open a shutter,1,1.0,1
+705,balanced,4,7,3,Press a switch,1,1.0,1
+705,balanced,4,7,4,Deposit carried cargo,1,1.0,1
+705,balanced,4,7,5,Clear a passage,1,1.0,1
+705,balanced,4,7,6,Detour around pillars,1,1.0,1
+705,balanced,4,7,7,Exchange an unwanted item,1,0.0,0
+705,balanced,4,7,8,Unlock with a carried key,1,0.703125,0
+705,balanced,4,7,9,Activate both switches,1,1.0,1
+705,balanced,4,7,10,Collect and deposit cargo,1,0.84375,1
+705,balanced,4,7,11,Clear passage and navigate,1,0.875,1
+705,balanced,4,7,12,Walk through an arch,1,0.46875,0
+705,balanced,4,7,13,Pick the parcel among decoys,1,0.546875,0
+705,balanced,4,7,14,Find a key and unlock,1,0.625,0
+705,balanced,4,7,15,Find a switch beyond an arch,1,0.625,0
+705,balanced,4,7,16,Exchange then deliver cargo,1,0.0,0
+705,balanced,4,7,17,Clear passage and exchange,1,0.0,0
+705,balanced,4,7,18,Open shutter and navigate,1,1.0,1
+705,balanced,4,7,19,Fetch a parcel beyond an arch,1,0.703125,0
+705,balanced,4,7,20,Free a pocket and find the key,1,0.0,0
+705,balanced,4,7,21,Activate switches in both rooms,1,0.53125,0
+705,balanced,4,7,22,Carry cargo through an arch,1,0.578125,0
+705,balanced,4,7,23,Clear the front of a shutter,1,1.0,1
+706,balanced,4,7,0,Reach a marker,1,1.0,1
+706,balanced,4,7,1,Pick up a parcel,1,1.0,1
+706,balanced,4,7,2,Open a shutter,1,1.0,1
+706,balanced,4,7,3,Press a switch,1,1.0,1
+706,balanced,4,7,4,Deposit carried cargo,1,1.0,1
+706,balanced,4,7,5,Clear a passage,1,0.6875,0
+706,balanced,4,7,6,Detour around pillars,1,1.0,1
+706,balanced,4,7,7,Exchange an unwanted item,1,1.0,1
+706,balanced,4,7,8,Unlock with a carried key,1,1.0,1
+706,balanced,4,7,9,Activate both switches,1,1.0,1
+706,balanced,4,7,10,Collect and deposit cargo,1,0.921875,1
+706,balanced,4,7,11,Clear passage and navigate,1,0.609375,0
+706,balanced,4,7,12,Walk through an arch,1,0.75,0
+706,balanced,4,7,13,Pick the parcel among decoys,1,1.0,1
+706,balanced,4,7,14,Find a key and unlock,1,0.984375,1
+706,balanced,4,7,15,Find a switch beyond an arch,1,0.671875,0
+706,balanced,4,7,16,Exchange then deliver cargo,1,0.71875,0
+706,balanced,4,7,17,Clear passage and exchange,1,0.65625,0
+706,balanced,4,7,18,Open shutter and navigate,1,1.0,1
+706,balanced,4,7,19,Fetch a parcel beyond an arch,1,0.859375,1
+706,balanced,4,7,20,Free a pocket and find the key,1,0.421875,0
+706,balanced,4,7,21,Activate switches in both rooms,1,0.8125,1
+706,balanced,4,7,22,Carry cargo through an arch,1,0.65625,0
+706,balanced,4,7,23,Clear the front of a shutter,1,1.0,1
+704,balanced,4,8,0,Reach a marker,1,1.0,1
+704,balanced,4,8,1,Pick up a parcel,1,1.0,1
+704,balanced,4,8,2,Open a shutter,1,1.0,1
+704,balanced,4,8,3,Press a switch,1,1.0,1
+704,balanced,4,8,4,Deposit carried cargo,1,1.0,1
+704,balanced,4,8,5,Clear a passage,1,1.0,1
+704,balanced,4,8,6,Detour around pillars,1,1.0,1
+704,balanced,4,8,7,Exchange an unwanted item,1,1.0,1
+704,balanced,4,8,8,Unlock with a carried key,1,1.0,1
+704,balanced,4,8,9,Activate both switches,1,1.0,1
+704,balanced,4,8,10,Collect and deposit cargo,1,1.0,1
+704,balanced,4,8,11,Clear passage and navigate,1,0.953125,1
+704,balanced,4,8,12,Walk through an arch,1,0.71875,0
+704,balanced,4,8,13,Pick the parcel among decoys,1,1.0,1
+704,balanced,4,8,14,Find a key and unlock,1,1.0,1
+704,balanced,4,8,15,Find a switch beyond an arch,1,0.765625,0
+704,balanced,4,8,16,Exchange then deliver cargo,1,0.984375,1
+704,balanced,4,8,17,Clear passage and exchange,1,0.984375,1
+704,balanced,4,8,18,Open shutter and navigate,1,0.921875,1
+704,balanced,4,8,19,Fetch a parcel beyond an arch,1,0.84375,1
+704,balanced,4,8,20,Free a pocket and find the key,1,0.90625,1
+704,balanced,4,8,21,Activate switches in both rooms,1,0.796875,0
+704,balanced,4,8,22,Carry cargo through an arch,1,0.890625,1
+704,balanced,4,8,23,Clear the front of a shutter,1,1.0,1
+705,balanced,4,8,0,Reach a marker,1,1.0,1
+705,balanced,4,8,1,Pick up a parcel,1,1.0,1
+705,balanced,4,8,2,Open a shutter,1,1.0,1
+705,balanced,4,8,3,Press a switch,1,1.0,1
+705,balanced,4,8,4,Deposit carried cargo,1,1.0,1
+705,balanced,4,8,5,Clear a passage,1,1.0,1
+705,balanced,4,8,6,Detour around pillars,1,1.0,1
+705,balanced,4,8,7,Exchange an unwanted item,1,0.0,0
+705,balanced,4,8,8,Unlock with a carried key,1,1.0,1
+705,balanced,4,8,9,Activate both switches,1,1.0,1
+705,balanced,4,8,10,Collect and deposit cargo,1,0.703125,0
+705,balanced,4,8,11,Clear passage and navigate,1,0.921875,1
+705,balanced,4,8,12,Walk through an arch,1,0.9375,1
+705,balanced,4,8,13,Pick the parcel among decoys,1,0.5625,0
+705,balanced,4,8,14,Find a key and unlock,1,1.0,1
+705,balanced,4,8,15,Find a switch beyond an arch,1,0.953125,1
+705,balanced,4,8,16,Exchange then deliver cargo,1,0.0,0
+705,balanced,4,8,17,Clear passage and exchange,1,0.0,0
+705,balanced,4,8,18,Open shutter and navigate,1,1.0,1
+705,balanced,4,8,19,Fetch a parcel beyond an arch,1,0.9375,1
+705,balanced,4,8,20,Free a pocket and find the key,1,0.0,0
+705,balanced,4,8,21,Activate switches in both rooms,1,0.9375,1
+705,balanced,4,8,22,Carry cargo through an arch,1,0.875,1
+705,balanced,4,8,23,Clear the front of a shutter,1,1.0,1
+706,balanced,4,8,0,Reach a marker,1,1.0,1
+706,balanced,4,8,1,Pick up a parcel,1,1.0,1
+706,balanced,4,8,2,Open a shutter,1,1.0,1
+706,balanced,4,8,3,Press a switch,1,1.0,1
+706,balanced,4,8,4,Deposit carried cargo,1,1.0,1
+706,balanced,4,8,5,Clear a passage,1,0.59375,0
+706,balanced,4,8,6,Detour around pillars,1,0.9375,1
+706,balanced,4,8,7,Exchange an unwanted item,1,1.0,1
+706,balanced,4,8,8,Unlock with a carried key,1,1.0,1
+706,balanced,4,8,9,Activate both switches,1,1.0,1
+706,balanced,4,8,10,Collect and deposit cargo,1,0.78125,0
+706,balanced,4,8,11,Clear passage and navigate,1,0.6875,0
+706,balanced,4,8,12,Walk through an arch,1,0.34375,0
+706,balanced,4,8,13,Pick the parcel among decoys,1,1.0,1
+706,balanced,4,8,14,Find a key and unlock,1,1.0,1
+706,balanced,4,8,15,Find a switch beyond an arch,1,0.46875,0
+706,balanced,4,8,16,Exchange then deliver cargo,1,0.78125,0
+706,balanced,4,8,17,Clear passage and exchange,1,0.8125,1
+706,balanced,4,8,18,Open shutter and navigate,1,1.0,1
+706,balanced,4,8,19,Fetch a parcel beyond an arch,1,0.53125,0
+706,balanced,4,8,20,Free a pocket and find the key,1,0.671875,0
+706,balanced,4,8,21,Activate switches in both rooms,1,0.515625,0
+706,balanced,4,8,22,Carry cargo through an arch,1,0.46875,0
+706,balanced,4,8,23,Clear the front of a shutter,1,1.0,1
+704,balanced,4,9,0,Reach a marker,1,1.0,1
+704,balanced,4,9,1,Pick up a parcel,1,1.0,1
+704,balanced,4,9,2,Open a shutter,1,1.0,1
+704,balanced,4,9,3,Press a switch,1,1.0,1
+704,balanced,4,9,4,Deposit carried cargo,1,1.0,1
+704,balanced,4,9,5,Clear a passage,1,0.96875,1
+704,balanced,4,9,6,Detour around pillars,1,1.0,1
+704,balanced,4,9,7,Exchange an unwanted item,1,1.0,1
+704,balanced,4,9,8,Unlock with a carried key,1,1.0,1
+704,balanced,4,9,9,Activate both switches,1,1.0,1
+704,balanced,4,9,10,Collect and deposit cargo,1,1.0,1
+704,balanced,4,9,11,Clear passage and navigate,1,0.984375,1
+704,balanced,4,9,12,Walk through an arch,1,0.578125,0
+704,balanced,4,9,13,Pick the parcel among decoys,1,1.0,1
+704,balanced,4,9,14,Find a key and unlock,1,1.0,1
+704,balanced,4,9,15,Find a switch beyond an arch,1,0.578125,0
+704,balanced,4,9,16,Exchange then deliver cargo,1,0.8125,1
+704,balanced,4,9,17,Clear passage and exchange,1,1.0,1
+704,balanced,4,9,18,Open shutter and navigate,1,0.96875,1
+704,balanced,4,9,19,Fetch a parcel beyond an arch,1,0.734375,0
+704,balanced,4,9,20,Free a pocket and find the key,1,0.890625,1
+704,balanced,4,9,21,Activate switches in both rooms,1,0.703125,0
+704,balanced,4,9,22,Carry cargo through an arch,1,0.875,1
+704,balanced,4,9,23,Clear the front of a shutter,1,1.0,1
+705,balanced,4,9,0,Reach a marker,1,1.0,1
+705,balanced,4,9,1,Pick up a parcel,1,1.0,1
+705,balanced,4,9,2,Open a shutter,1,1.0,1
+705,balanced,4,9,3,Press a switch,1,1.0,1
+705,balanced,4,9,4,Deposit carried cargo,1,1.0,1
+705,balanced,4,9,5,Clear a passage,1,1.0,1
+705,balanced,4,9,6,Detour around pillars,1,1.0,1
+705,balanced,4,9,7,Exchange an unwanted item,1,0.0,0
+705,balanced,4,9,8,Unlock with a carried key,1,0.96875,1
+705,balanced,4,9,9,Activate both switches,1,1.0,1
+705,balanced,4,9,10,Collect and deposit cargo,1,0.625,0
+705,balanced,4,9,11,Clear passage and navigate,1,0.71875,0
+705,balanced,4,9,12,Walk through an arch,1,0.796875,0
+705,balanced,4,9,13,Pick the parcel among decoys,1,0.671875,0
+705,balanced,4,9,14,Find a key and unlock,1,0.984375,1
+705,balanced,4,9,15,Find a switch beyond an arch,1,0.75,0
+705,balanced,4,9,16,Exchange then deliver cargo,1,0.0,0
+705,balanced,4,9,17,Clear passage and exchange,1,0.0,0
+705,balanced,4,9,18,Open shutter and navigate,1,1.0,1
+705,balanced,4,9,19,Fetch a parcel beyond an arch,1,0.890625,1
+705,balanced,4,9,20,Free a pocket and find the key,1,0.0,0
+705,balanced,4,9,21,Activate switches in both rooms,1,0.890625,1
+705,balanced,4,9,22,Carry cargo through an arch,1,0.8125,1
+705,balanced,4,9,23,Clear the front of a shutter,1,1.0,1
+706,balanced,4,9,0,Reach a marker,1,1.0,1
+706,balanced,4,9,1,Pick up a parcel,1,1.0,1
+706,balanced,4,9,2,Open a shutter,1,1.0,1
+706,balanced,4,9,3,Press a switch,1,1.0,1
+706,balanced,4,9,4,Deposit carried cargo,1,1.0,1
+706,balanced,4,9,5,Clear a passage,1,1.0,1
+706,balanced,4,9,6,Detour around pillars,1,0.9375,1
+706,balanced,4,9,7,Exchange an unwanted item,1,0.984375,1
+706,balanced,4,9,8,Unlock with a carried key,1,0.984375,1
+706,balanced,4,9,9,Activate both switches,1,1.0,1
+706,balanced,4,9,10,Collect and deposit cargo,1,0.953125,1
+706,balanced,4,9,11,Clear passage and navigate,1,0.71875,0
+706,balanced,4,9,12,Walk through an arch,1,0.515625,0
+706,balanced,4,9,13,Pick the parcel among decoys,1,1.0,1
+706,balanced,4,9,14,Find a key and unlock,1,1.0,1
+706,balanced,4,9,15,Find a switch beyond an arch,1,0.421875,0
+706,balanced,4,9,16,Exchange then deliver cargo,1,0.5625,0
+706,balanced,4,9,17,Clear passage and exchange,1,0.828125,1
+706,balanced,4,9,18,Open shutter and navigate,1,1.0,1
+706,balanced,4,9,19,Fetch a parcel beyond an arch,1,0.59375,0
+706,balanced,4,9,20,Free a pocket and find the key,1,0.375,0
+706,balanced,4,9,21,Activate switches in both rooms,1,0.515625,0
+706,balanced,4,9,22,Carry cargo through an arch,1,0.484375,0
+706,balanced,4,9,23,Clear the front of a shutter,1,1.0,1

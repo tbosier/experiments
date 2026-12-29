@@ -1,0 +1,35 @@
+{
+  "name": "701/games/26-twelve",
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "parent": "55d3eaf52697b7bd11aa65f992adba0161022c434f29ab2f137b8747f6f36793",
+  "stage": 0,
+  "targets": [
+    26,
+    26,
+    26
+  ],
+  "history": null,
+  "repeat": false,
+  "streams": [
+    226,
+    226,
+    226
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 160,
+  "block": 16,
+  "init_s": 0.0007275259995367378,
+  "train_s": 2.4990333609166555,
+  "run_s": 2.600776653009234,
+  "save_s": 0.010503847996005788,
+  "hashes": {
+    "data.npz": "8e70e23ceb6644fce2370815216701bdb2db97d3172f3930703ec40e37800108",
+    "policy.safetensors": "30c9d0e9d93ffa84bc477460c613ef179bd23e1507047072aaa1017416a13632",
+    "resume.msgpack": "889368b6646053f5df606ea928f2ff3a621f3a2dc82ef74c251fa78c1d7d2678",
+    "selected.safetensors": "e9cebffa89758f25abf16696c8932d22541e243baf2169dfce65716d1c3ca7b2"
+  }
+}

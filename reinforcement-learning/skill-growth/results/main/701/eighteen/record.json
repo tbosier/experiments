@@ -1,0 +1,30 @@
+{
+  "name": "701/eighteen",
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "parent": "55d3eaf52697b7bd11aa65f992adba0161022c434f29ab2f137b8747f6f36793",
+  "stage": 3,
+  "targets": null,
+  "history": null,
+  "repeat": false,
+  "streams": [
+    103,
+    103,
+    103
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 192,
+  "block": 16,
+  "init_s": 0.0010624289861880243,
+  "train_s": 3.0600215079903137,
+  "run_s": 3.073926378012402,
+  "save_s": 0.008653680997667834,
+  "hashes": {
+    "data.npz": "ca8fa2ae7f9c5a6b299af86aa187100e6202f7c6b7cae8c4e63307f7a95dbe75",
+    "policy.safetensors": "f924d2f5a3c049ebbc47ef358d1ad787fb12a75cd485a8a3aa33394f7545b1da",
+    "resume.msgpack": "1282f1d047cad6ae6652274c57deb19a0530fc94e19380097059fa39d15ef929"
+  }
+}

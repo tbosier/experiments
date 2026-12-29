@@ -1,0 +1,12 @@
+{
+  "jax": "0.11.2",
+  "device": "NVIDIA GeForce RTX 5090",
+  "params": 44695,
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "compile_s": 1.889941652014386,
+  "warm_train_s": 1.3359568970045075,
+  "warm_eval_s": 0.03029549602069892,
+  "warm_steps": 786432,
+  "group": 3,
+  "block": 16
+}

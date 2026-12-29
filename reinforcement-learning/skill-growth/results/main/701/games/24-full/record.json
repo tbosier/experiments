@@ -1,0 +1,35 @@
+{
+  "name": "701/games/24-full",
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "parent": "9ec301e7a5277c655ed1af4f7d70627487337a2beadf59ed7125a0a3b97141fb",
+  "stage": 0,
+  "targets": [
+    24,
+    24,
+    24
+  ],
+  "history": null,
+  "repeat": false,
+  "streams": [
+    224,
+    224,
+    224
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 160,
+  "block": 16,
+  "init_s": 0.0007549269939772785,
+  "train_s": 2.4991825809702277,
+  "run_s": 2.6000594240031205,
+  "save_s": 0.010124930995516479,
+  "hashes": {
+    "data.npz": "511d417f7052fa87c97f0c257d302bc3389c2197ca6e38e3b83d1a553e0e6747",
+    "policy.safetensors": "2ac42bcfe837d33f98d9839881393d678abfcb55f60af29f77914934bcbf9db3",
+    "resume.msgpack": "c6c4df7b90e0a828f5f8a907fcf76d2343cbfa2eddc51dbc2b70a12394d16104",
+    "selected.safetensors": "b2d98445f68dea8e68fe22bd23ccbf69c408cd462bc3ae8dfb838f418bed4da8"
+  }
+}

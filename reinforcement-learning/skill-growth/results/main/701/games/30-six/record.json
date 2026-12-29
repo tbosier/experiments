@@ -1,0 +1,35 @@
+{
+  "name": "701/games/30-six",
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "parent": "6c364cfb58bc7a4742add992b04ad8cb3c46698a8c37700197482a1bac557c83",
+  "stage": 0,
+  "targets": [
+    30,
+    30,
+    30
+  ],
+  "history": null,
+  "repeat": false,
+  "streams": [
+    230,
+    230,
+    230
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 160,
+  "block": 16,
+  "init_s": 0.000753665022784844,
+  "train_s": 2.473516193975229,
+  "run_s": 2.5734267689986154,
+  "save_s": 0.010260076000122353,
+  "hashes": {
+    "data.npz": "d5165bce744a284eb2ccd2c1604282ed07204bb5a45939f35b81372234c95280",
+    "policy.safetensors": "95556b14a2da2b73989819d72b206a79e4206552af3046e189d5e11391a9d0a6",
+    "resume.msgpack": "50457263f0e2bd577fab146df61a507389edb8673f77d2b1eeb81f983c71ed15",
+    "selected.safetensors": "95556b14a2da2b73989819d72b206a79e4206552af3046e189d5e11391a9d0a6"
+  }
+}

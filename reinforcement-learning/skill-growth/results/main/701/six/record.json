@@ -1,0 +1,30 @@
+{
+  "name": "701/six",
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "parent": null,
+  "stage": 1,
+  "targets": null,
+  "history": null,
+  "repeat": false,
+  "streams": [
+    101,
+    101,
+    101
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 192,
+  "block": 16,
+  "init_s": 0.00733434600988403,
+  "train_s": 3.086064563045511,
+  "run_s": 3.1002926630026195,
+  "save_s": 0.012383380002574995,
+  "hashes": {
+    "data.npz": "ba1f8cc8cb0550586ff789ec8905cb240e38b8d54c2cd320fd77263b8ee643e1",
+    "policy.safetensors": "6c364cfb58bc7a4742add992b04ad8cb3c46698a8c37700197482a1bac557c83",
+    "resume.msgpack": "a0f8a8d45cf69713a940a2d6a46f48329466c006d8eef10814c4ebf4d76908cd"
+  }
+}

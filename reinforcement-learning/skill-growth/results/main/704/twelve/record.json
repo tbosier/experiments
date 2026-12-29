@@ -1,0 +1,30 @@
+{
+  "name": "704/twelve",
+  "seeds": [
+    704,
+    705,
+    706
+  ],
+  "parent": "71dca87ceee0d47fdb34b3b45a7f5dc9cdca172ae65e051ebe3f4747fcdeb276",
+  "stage": 2,
+  "targets": null,
+  "history": null,
+  "repeat": false,
+  "streams": [
+    102,
+    102,
+    102
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 192,
+  "block": 16,
+  "init_s": 0.0009129660029429942,
+  "train_s": 3.046879756031558,
+  "run_s": 3.0609528530039825,
+  "save_s": 0.008529004000592977,
+  "hashes": {
+    "data.npz": "a5408e86a22ca171b375ab292f1eb1f1fae334e65c9a78bc19dfdffd1c24868b",
+    "policy.safetensors": "9e468342351144597d8ebe6fe921e6f4bfd84e449985db23704448809fc842b6",
+    "resume.msgpack": "7bfc08c34bc1e26234fca3143e3d58f45fac466b76c1ec26be7502182307409b"
+  }
+}

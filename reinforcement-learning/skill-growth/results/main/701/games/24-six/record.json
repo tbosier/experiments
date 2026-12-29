@@ -1,0 +1,35 @@
+{
+  "name": "701/games/24-six",
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "parent": "6c364cfb58bc7a4742add992b04ad8cb3c46698a8c37700197482a1bac557c83",
+  "stage": 0,
+  "targets": [
+    24,
+    24,
+    24
+  ],
+  "history": null,
+  "repeat": false,
+  "streams": [
+    224,
+    224,
+    224
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 160,
+  "block": 16,
+  "init_s": 0.000897887977771461,
+  "train_s": 2.495440013037296,
+  "run_s": 2.5969141550012864,
+  "save_s": 0.010978454985888675,
+  "hashes": {
+    "data.npz": "ad84afa0d6378b1389b03eeb499d52a5ee7bdf3abdf7b4b8ea126305d0ad83da",
+    "policy.safetensors": "8cd97d73e8291c07a80a854930a74d47f4775fd8e120a1b5038967362c2dab7b",
+    "resume.msgpack": "4f92b14af02adc4e6611c50313618d725e491d70d8e8d5e897b156fb9c0a775a",
+    "selected.safetensors": "558466e036393febdc18e67b1acbddeb091341047168227709c095ae32e11dd8"
+  }
+}

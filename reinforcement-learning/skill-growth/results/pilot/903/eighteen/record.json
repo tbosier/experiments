@@ -1,0 +1,30 @@
+{
+  "name": "903/eighteen",
+  "seeds": [
+    903,
+    904,
+    905
+  ],
+  "parent": "9b10da5b683fc30eb796196c5ba2e6cfe7e461821fa9b7cea0d47ae27f1c2888",
+  "stage": 3,
+  "targets": null,
+  "history": null,
+  "repeat": false,
+  "streams": [
+    103,
+    103,
+    103
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 192,
+  "block": 16,
+  "init_s": 0.001063600997440517,
+  "train_s": 3.057863636087859,
+  "run_s": 3.071741091000149,
+  "save_s": 0.00941950801643543,
+  "hashes": {
+    "data.npz": "cd3e06550c11b02286db2f549f296d36900ef75ee1ddc3adf73d8cd9bb1a2807",
+    "policy.safetensors": "95dcd5fb48082b7dc3a59162dfc3bdcc5738a745fa1cf736914403c76d51cb3f",
+    "resume.msgpack": "8b0e54bbac3f4e7a021ea855eb8d9800c54cead8341c39484134ac745b5e31b8"
+  }
+}

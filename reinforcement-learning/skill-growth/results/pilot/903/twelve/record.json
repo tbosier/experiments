@@ -1,0 +1,30 @@
+{
+  "name": "903/twelve",
+  "seeds": [
+    903,
+    904,
+    905
+  ],
+  "parent": "61e45435421a7c89c80baccdddd70afdd1cef385ca6b95d0693a3fce48375b20",
+  "stage": 2,
+  "targets": null,
+  "history": null,
+  "repeat": false,
+  "streams": [
+    102,
+    102,
+    102
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 192,
+  "block": 16,
+  "init_s": 0.0013231720076873899,
+  "train_s": 3.0454592369496822,
+  "run_s": 3.0595385350170545,
+  "save_s": 0.009641928976634517,
+  "hashes": {
+    "data.npz": "28bcbdee44f8e6f7ca88c3058fe5940305cc80b19bdc1339787361a8fafc1856",
+    "policy.safetensors": "9b10da5b683fc30eb796196c5ba2e6cfe7e461821fa9b7cea0d47ae27f1c2888",
+    "resume.msgpack": "72892e6f54820ffc59faea8a165a38852facb4bab6555fc30e44c7d138159e69"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "name": "704/games/31-scratch",
+  "seeds": [
+    704,
+    705,
+    706
+  ],
+  "parent": null,
+  "stage": 0,
+  "targets": [
+    31,
+    31,
+    31
+  ],
+  "history": null,
+  "repeat": false,
+  "streams": [
+    231,
+    231,
+    231
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 160,
+  "block": 16,
+  "init_s": 0.0009267799905501306,
+  "train_s": 2.5928874730016105,
+  "run_s": 2.693867654976202,
+  "save_s": 0.01167038397397846,
+  "hashes": {
+    "data.npz": "44d4a9cc252fc7642c3db7d038c3c47252f5472b19afc07a73015ff2c45274a8",
+    "policy.safetensors": "cbb983b87b4e0ef88e43a0d0ba23a43d66675c5438dc876b5dde405e0560a826",
+    "resume.msgpack": "c6a7679873a671c4605e079fa407388267bbcce62dd24744c2daad39e7bf9f74",
+    "selected.safetensors": "cbb983b87b4e0ef88e43a0d0ba23a43d66675c5438dc876b5dde405e0560a826"
+  }
+}

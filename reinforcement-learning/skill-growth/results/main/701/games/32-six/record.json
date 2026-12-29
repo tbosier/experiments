@@ -1,0 +1,35 @@
+{
+  "name": "701/games/32-six",
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "parent": "6c364cfb58bc7a4742add992b04ad8cb3c46698a8c37700197482a1bac557c83",
+  "stage": 0,
+  "targets": [
+    32,
+    32,
+    32
+  ],
+  "history": null,
+  "repeat": false,
+  "streams": [
+    232,
+    232,
+    232
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 160,
+  "block": 16,
+  "init_s": 0.0009392049978487194,
+  "train_s": 2.472536839923123,
+  "run_s": 2.5740427669952624,
+  "save_s": 0.010293569008354098,
+  "hashes": {
+    "data.npz": "e3f2bb760fa294da6c50eced9f29c283a163ca3bceebeb80119bcd89ee6c9587",
+    "policy.safetensors": "4c71f5f292acb9fd0e39994d2e97c180fdc2fc4568da2d68b3d5c97731229e6b",
+    "resume.msgpack": "c027c8f7180c9f37bcdb559e8f2c8195d0379c6d9cabb876a3e5eeca512a4e25",
+    "selected.safetensors": "4c71f5f292acb9fd0e39994d2e97c180fdc2fc4568da2d68b3d5c97731229e6b"
+  }
+}

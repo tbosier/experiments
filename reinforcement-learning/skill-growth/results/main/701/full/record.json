@@ -1,0 +1,30 @@
+{
+  "name": "701/full",
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "parent": "f924d2f5a3c049ebbc47ef358d1ad787fb12a75cd485a8a3aa33394f7545b1da",
+  "stage": 4,
+  "targets": null,
+  "history": null,
+  "repeat": false,
+  "streams": [
+    104,
+    104,
+    104
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 192,
+  "block": 16,
+  "init_s": 0.0011147479817736894,
+  "train_s": 3.0638158610090613,
+  "run_s": 3.0782144029799383,
+  "save_s": 0.008440526988124475,
+  "hashes": {
+    "data.npz": "7f47ab8ceeabfbda8dc404e310d170d5819627a031a4c663b73380c9b916a253",
+    "policy.safetensors": "9ec301e7a5277c655ed1af4f7d70627487337a2beadf59ed7125a0a3b97141fb",
+    "resume.msgpack": "4b99d5d67c8a4162b79a72ca5edf949b96b3baebbf5f35be802f35729b37b7d9"
+  }
+}

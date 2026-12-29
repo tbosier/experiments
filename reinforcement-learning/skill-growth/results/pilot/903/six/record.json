@@ -1,0 +1,30 @@
+{
+  "name": "903/six",
+  "seeds": [
+    903,
+    904,
+    905
+  ],
+  "parent": null,
+  "stage": 1,
+  "targets": null,
+  "history": null,
+  "repeat": false,
+  "streams": [
+    101,
+    101,
+    101
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 192,
+  "block": 16,
+  "init_s": 0.02880710200406611,
+  "train_s": 6.600037565047387,
+  "run_s": 6.614638658997137,
+  "save_s": 0.012041665992001072,
+  "hashes": {
+    "data.npz": "46faa981cc648c605ac852b153b2dc676093eae3d2fc83936b9dfcd541969514",
+    "policy.safetensors": "61e45435421a7c89c80baccdddd70afdd1cef385ca6b95d0693a3fce48375b20",
+    "resume.msgpack": "f67a1243a2292c87b28ade08cd9b0446bf2ce8bbf3f0e62f239112198bb93c8d"
+  }
+}

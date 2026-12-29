@@ -1,0 +1,35 @@
+{
+  "name": "704/games/27-full",
+  "seeds": [
+    704,
+    705,
+    706
+  ],
+  "parent": "f503a11799447256793c52fae8b1924b6cc5b847b387e0deee9fabf7b6bacf3e",
+  "stage": 0,
+  "targets": [
+    27,
+    27,
+    27
+  ],
+  "history": null,
+  "repeat": false,
+  "streams": [
+    227,
+    227,
+    227
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 160,
+  "block": 16,
+  "init_s": 0.0007806849898770452,
+  "train_s": 2.5059156160859857,
+  "run_s": 2.6076504460070282,
+  "save_s": 0.010400476021459326,
+  "hashes": {
+    "data.npz": "ff72c3938de2a3d7e3396422ceaa9f1f639528beec6f62cb00961d159beac8ab",
+    "policy.safetensors": "cfcefc148197b6e06394ae4d13e0f3230809a50bc412a95ffa810f243f911bb9",
+    "resume.msgpack": "d6845c69a08cce0a38e74b2a89134b24107007956a38a0c405e7dd668db40431",
+    "selected.safetensors": "e809bb26455e4097d823c1dcf056b1eba9125800d92a8e66e0df382bd8ccaa64"
+  }
+}

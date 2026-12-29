@@ -1,0 +1,35 @@
+{
+  "name": "704/games/25-repeat",
+  "seeds": [
+    704,
+    705,
+    706
+  ],
+  "parent": "5e2619cf399d215f9d7a90404d89ea74a8a02c332dc524099c541d20ec9c8ecb",
+  "stage": 0,
+  "targets": [
+    25,
+    25,
+    25
+  ],
+  "history": null,
+  "repeat": false,
+  "streams": [
+    225,
+    225,
+    225
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 160,
+  "block": 16,
+  "init_s": 0.0010026360105257481,
+  "train_s": 2.499451415002113,
+  "run_s": 2.600809274998028,
+  "save_s": 0.010400350991403684,
+  "hashes": {
+    "data.npz": "c76a58373c7f12bf5258cc5712801dff9fa221cb249b280551a58832e33fa447",
+    "policy.safetensors": "8588c6e585352c2d0106eaee2539b9dcf4796836dc6d457f43fb653a554923ab",
+    "resume.msgpack": "2c085666332ebc4d9422f135ee6713aa18175533a214f816cfb469fb224cf9fc",
+    "selected.safetensors": "c83b9898a1c935ac37859e161c3aa16541b7e38eb41307bec3a14d96394735ea"
+  }
+}

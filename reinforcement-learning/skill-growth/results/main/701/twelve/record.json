@@ -1,0 +1,30 @@
+{
+  "name": "701/twelve",
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "parent": "6c364cfb58bc7a4742add992b04ad8cb3c46698a8c37700197482a1bac557c83",
+  "stage": 2,
+  "targets": null,
+  "history": null,
+  "repeat": false,
+  "streams": [
+    102,
+    102,
+    102
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 192,
+  "block": 16,
+  "init_s": 0.0010308890196029097,
+  "train_s": 3.0632728089985903,
+  "run_s": 3.0781893209787086,
+  "save_s": 0.008724674000404775,
+  "hashes": {
+    "data.npz": "4363d27887d6d68ff1fec4971aea96a0e081f6ae70694160fdc4853444245d72",
+    "policy.safetensors": "55d3eaf52697b7bd11aa65f992adba0161022c434f29ab2f137b8747f6f36793",
+    "resume.msgpack": "0dd60b1dec1c43aea380971d93ad147b6bae28c1a60bc0a51794b41686e11b1d"
+  }
+}

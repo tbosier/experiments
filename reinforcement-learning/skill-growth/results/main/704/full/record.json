@@ -1,0 +1,30 @@
+{
+  "name": "704/full",
+  "seeds": [
+    704,
+    705,
+    706
+  ],
+  "parent": "fec5d1a5a50671fa1dc616ee13bb57eb38cc61750e8f83c3fa30719f5bb9c60e",
+  "stage": 4,
+  "targets": null,
+  "history": null,
+  "repeat": false,
+  "streams": [
+    104,
+    104,
+    104
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 192,
+  "block": 16,
+  "init_s": 0.0010474300070200115,
+  "train_s": 3.074927879992174,
+  "run_s": 3.088987659983104,
+  "save_s": 0.008165948005625978,
+  "hashes": {
+    "data.npz": "e899dd48b27da2d673b4efdecbfa197ea6d640dc4fba2e7558de888e5c09c2ba",
+    "policy.safetensors": "f503a11799447256793c52fae8b1924b6cc5b847b387e0deee9fabf7b6bacf3e",
+    "resume.msgpack": "6c78d56e9ac8e275b193989e14e02e53e27c7b09f6a2233e570a6438164899f1"
+  }
+}

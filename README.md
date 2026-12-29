@@ -14,6 +14,8 @@ Did that practice help the model [learn *War and Peace*](llm-compression/book/)?
 
 Why should an agent start over every time the world changes?
 
+In **[Skill growth](reinforcement-learning/skill-growth/)** I gave an agent 24 exercises and tested it on nine new combinations. It won 87.35% before practicing those games. Repeating six exercises for the same budget gave 12.24%. After paying for the lessons, the 18-exercise checkpoint had the lowest total training cost. [Explore the learning curves](https://github.com/tbosier/experiments/releases/download/rl-growth-v1/explorer.html).
+
 In **[UnlockPickup](reinforcement-learning/unlock-pickup/)** an agent must unlock a door, let go of the key and pick up an object. Practicing with an occupied pocket saved 26% of training actions compared with practicing only empty-handed pickup and unlocking. In 12 new runs, nine prepared agents passed. None of the agents trained from scratch passed within the same budget. [Watch the same agent with and without short-term memory](https://github.com/tbosier/experiments/releases/download/rl-unlock-v1/explorer.html).
 
 In **[Artificial Childhood](reinforcement-learning/childhood/)**, a short curriculum and offline rehearsal took 15,050 actions across ten towns that arrived one at a time. Starting a new agent in each town took 106,396. The final shared policy succeeded on 98.26% of test trips. [The sleep experiment](reinforcement-learning/childhood/PRACTICE.md) measures how much practice survived after each night.

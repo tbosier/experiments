@@ -1,0 +1,30 @@
+{
+  "name": "701/repeat4",
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "parent": "344519074a046fd50f17571ea8a80a0a900ee83a677920ce41c087162c6afec4",
+  "stage": 4,
+  "targets": null,
+  "history": null,
+  "repeat": true,
+  "streams": [
+    104,
+    104,
+    104
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 192,
+  "block": 16,
+  "init_s": 0.0011923649872187525,
+  "train_s": 3.0644970379653387,
+  "run_s": 3.07843374699587,
+  "save_s": 0.007925985002657399,
+  "hashes": {
+    "data.npz": "75bb4133b36065c9356a86508cdc887e76348e15a931b2eeaf883a6e446551e5",
+    "policy.safetensors": "536302b9b21b6971407892d33fe886640c4518239cc372d2f72acee46a651d6d",
+    "resume.msgpack": "d07e39aa69d35d637032d038b08c5a319aaad0bfc3fb839c7adb101119a3754c"
+  }
+}

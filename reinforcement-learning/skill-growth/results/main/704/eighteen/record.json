@@ -1,0 +1,30 @@
+{
+  "name": "704/eighteen",
+  "seeds": [
+    704,
+    705,
+    706
+  ],
+  "parent": "9e468342351144597d8ebe6fe921e6f4bfd84e449985db23704448809fc842b6",
+  "stage": 3,
+  "targets": null,
+  "history": null,
+  "repeat": false,
+  "streams": [
+    103,
+    103,
+    103
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 192,
+  "block": 16,
+  "init_s": 0.0010631199984345585,
+  "train_s": 3.0748569070128724,
+  "run_s": 3.0886371480009984,
+  "save_s": 0.008616127975983545,
+  "hashes": {
+    "data.npz": "391b6c7be5867e498b2d68132d67a3cb1de55c17846029784ee5bd60e2e56199",
+    "policy.safetensors": "fec5d1a5a50671fa1dc616ee13bb57eb38cc61750e8f83c3fa30719f5bb9c60e",
+    "resume.msgpack": "1afdf67ffd8874f45a343df877b659767782e0a7fb54b4b0eeec477b5a4bd5a3"
+  }
+}

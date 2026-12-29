@@ -1,0 +1,46 @@
+{
+  "name": "701/balanced/3",
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "parent": "1ec0e20f967220c9033785ab404b5ff68a4bfdab9ce3ba23efc11594b9616c1a",
+  "stage": 0,
+  "targets": [
+    26,
+    25,
+    29
+  ],
+  "history": [
+    [
+      24,
+      24,
+      28
+    ],
+    [
+      25,
+      26,
+      27
+    ]
+  ],
+  "repeat": false,
+  "streams": [
+    226,
+    225,
+    229
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 160,
+  "block": 16,
+  "init_s": 0.000828796997666359,
+  "train_s": 2.4983589749899693,
+  "run_s": 2.634489421994658,
+  "save_s": 0.010702411993406713,
+  "hashes": {
+    "data.npz": "e32f5ec7f8d5502b18dec0244ba8bd9ccd0300a72aed07dbbd094c91f8d36a8e",
+    "policy.safetensors": "e83a4a902e691256e035e85aa63ad4d4af18b49fa199d3daeb63ba74554cd448",
+    "resume.msgpack": "8b4c9310f275c8d219f1d6a98394e288e2f6c91905cf71f4c95949ff7d18fa2e",
+    "selected.safetensors": "cd2d0e48cd6f02e241b7f5f2af33644589e93e291831a934a59b68199d375b91"
+  }
+}

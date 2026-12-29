@@ -1,0 +1,8 @@
+# Optional release downloads. Keep the five reusable checkpoints per seed in Git.
+/results/**/*.msgpack
+/results/pilot/**/*.safetensors
+/results/main/*/repeat2/*.safetensors
+/results/main/*/repeat3/*.safetensors
+/results/main/*/games/**/*.safetensors
+/results/main/*/increasing/**/*.safetensors
+/results/main/*/balanced/**/*.safetensors

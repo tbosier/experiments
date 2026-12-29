@@ -1,0 +1,35 @@
+{
+  "name": "701/games/26-six",
+  "seeds": [
+    701,
+    702,
+    703
+  ],
+  "parent": "6c364cfb58bc7a4742add992b04ad8cb3c46698a8c37700197482a1bac557c83",
+  "stage": 0,
+  "targets": [
+    26,
+    26,
+    26
+  ],
+  "history": null,
+  "repeat": false,
+  "streams": [
+    226,
+    226,
+    226
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 160,
+  "block": 16,
+  "init_s": 0.0007669699843972921,
+  "train_s": 2.4964064200758003,
+  "run_s": 2.5979724040080328,
+  "save_s": 0.01018948300043121,
+  "hashes": {
+    "data.npz": "1aaff8f9154af3b2c42a4572ff8e84b21e3be29c83af1fd7a7a829a8a19fcf9b",
+    "policy.safetensors": "da8df32e22f923fb73029533e1f328c8f4f1c333edff33d68a978c6102ccb76d",
+    "resume.msgpack": "918fdcd50a7232e25b1969f1daa3394b321b0d226cd4c26eb5e9ac7b646fb8d4",
+    "selected.safetensors": "ee15e4e90bdf6a2d2e64a4ca26f46298562e0f7045444b62216aff986ed9906d"
+  }
+}

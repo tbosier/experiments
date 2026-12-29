@@ -1,0 +1,35 @@
+{
+  "name": "704/games/25-eighteen",
+  "seeds": [
+    704,
+    705,
+    706
+  ],
+  "parent": "fec5d1a5a50671fa1dc616ee13bb57eb38cc61750e8f83c3fa30719f5bb9c60e",
+  "stage": 0,
+  "targets": [
+    25,
+    25,
+    25
+  ],
+  "history": null,
+  "repeat": false,
+  "streams": [
+    225,
+    225,
+    225
+  ],
+  "maps": "fcdad19c746829c3d89b838ff73b675aabc75a69c6bea9a794b6197e0670e2e6",
+  "budget": 160,
+  "block": 16,
+  "init_s": 0.0008105019805952907,
+  "train_s": 2.4999115830287337,
+  "run_s": 2.6020571469853166,
+  "save_s": 0.010262301017064601,
+  "hashes": {
+    "data.npz": "c63eb58681a5f6c9082abbce4b1c4d9cb51304f9730b7d1b8a15ed24bf97c623",
+    "policy.safetensors": "8043d88887ef39fe29753e639e42dea0fd4d6c3ac15eddd84e0fd13810af1738",
+    "resume.msgpack": "8feb388f51524d7920516bacfc61f9852d3609ca0860a77d3478bb1a77a488e9",
+    "selected.safetensors": "8a91ce0c641b5213559ec522df2a074ad069b1e517038a95133fb5ea4e369808"
+  }
+}
