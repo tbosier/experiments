@@ -2,6 +2,10 @@
 
 These studies follow one question from a shuffled maze to a pilot that learns two jobs. Pick any study. Each starts from saved inputs, so you can skip straight to the question you care about.
 
+**[Walking with a failed knee](quadruped/)** tests how much earlier practice is worth. Across six new seeds a short lesson on varied ground brought total training from 4.87 s to 2.90 s. A separate two-command knee check let a left-knee specialist switch sides mid-stride. [Replay the same failure with and without using the response](https://github.com/tbosier/experiments/releases/download/rl-walking-v1/walk.html).
+
+**[LunarLander in wind](lander/reliability/)** compares six frozen pilots across 54,656 development and test flights. Accounting for drift and rotation improved landings in wind from 52.6% to 64.8%. [See the impacts, exits, timeouts and costs](lander/reliability/REPORT.md).
+
 **[Adapting to new physics](lander/adaptation/)** asks when prior practice helps on the very first attempt. Sequential pilots averaged 8.67 further updates on weak thrust versus 69.33 from scratch. [Compare practice, sleep, mixed training and response memories](lander/adaptation/REPORT.md) or [replay the hidden-control tests](https://github.com/tbosier/experiments/releases/download/rl-lander-adaptation-v1/explorer.html).
 
 **[LunarLander control lessons](lander/causal/)** tests whether estimating the effect of each engine helps a pilot learn faster. Across six seeds, ordinary PPO with lessons used 60.8% fewer total actions than scratch PPO. The version with estimated engine effects saved 58.8%. [See the results](lander/causal/REPORT.md) or [reproduce the GPU experiment](lander/causal/REPRODUCE.md).

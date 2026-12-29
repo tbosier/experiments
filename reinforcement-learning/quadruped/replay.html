@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>One knee down · Simulation replay</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f5f5ef;color:#162f30;font-family:system-ui,sans-serif;-webkit-font-smoothing:antialiased}main{max-width:1180px;margin:auto;padding:38px 4vw}header{display:flex;align-items:center;justify-content:space-between;font-size:12px;letter-spacing:1.6px;font-weight:700;text-transform:uppercase;border-bottom:1px solid #bcc9c2;padding-bottom:15px}header span{color:#4e6966;letter-spacing:.7px}
+h1{font-size:clamp(30px,4.2vw,51px);line-height:1.08;letter-spacing:-.048em;margin:27px 0 12px}p{margin:.3em 0;line-height:1.55;max-width:830px;color:#3e5758}section{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:23px 0 12px}article{border-radius:15px;overflow:hidden;border:1px solid #cbd6d1;background:#fff}article>div{display:flex;align-items:center;justify-content:space-between;padding:14px 17px;gap:8px}article b{font-size:17px;letter-spacing:-.4px}article strong{font-size:23px;color:#00766b;letter-spacing:-.7px}#ref strong{color:#ae481e}canvas{display:block;width:100%;aspect-ratio:1.86;background:#e9efec}article footer{display:flex;justify-content:space-between;padding:12px 17px;color:#3d5656;font-size:14px;font-variant-numeric:tabular-nums}
+.controls{display:flex;align-items:center;gap:13px;padding:13px 0}button,select{cursor:pointer;font:inherit;font-weight:600;font-size:14px;border-radius:9px;border:1px solid #b7c9c1;background:#fff;color:inherit;padding:9px 12px}button{color:white;background:#123e3b;border:none;width:86px;height:39px}select{max-width:100%}input{cursor:pointer;width:100%;accent-color:#007668;margin:0}.slider{flex:1;position:relative;display:flex;align-items:center}.slider:before{position:absolute;content:"";height:20px;left:calc(24% + 4px);width:2px;pointer-events:none;background:#d65d25}output{font:600 15px ui-monospace,monospace;white-space:nowrap}.notes{display:grid;grid-template-columns:1fr 1fr;gap:29px;border-top:1px solid #bdcbc4;padding:20px 0;margin-top:12px;font-size:14px}.notes h2{font-size:15px;margin:0 0 6px}small{font-size:12px;color:#526662;display:block}#event{font-size:13px;color:#872f12;font-weight:650}.row{display:flex;align-items:center;justify-content:space-between;gap:15px}label{font-size:13px;font-weight:600}
+@media(max-width:700px){main{padding:18px 4vw}header{font-size:10px}h1{margin-top:18px}p{font-size:14px}section,.notes{grid-template-columns:1fr;gap:12px}.row{align-items:start;flex-direction:column}article>div,article footer{padding:9px 13px}article strong{font-size:19px}article b{font-size:15px}.controls{gap:8px}button{width:65px}select,button{font-size:13px;padding:8px}output{font-size:13px}canvas{aspect-ratio:2.2}section{margin:15px 0 0}}
+</style>
+<main>
+<header>Experiments &nbsp; / &nbsp; Quadruped <span>MuJoCo · 50 Hz</span></header>
+<h1>One knee stops working.</h1>
+<p>The front right motor cuts out 1.2 seconds into a walk. Both robots learned to walk with a failed <b>left</b> knee. Can a quick test tell the robot when to swap sides?</p>
+<section>
+<article id="ref"><div><b id="leftLabel">Two pulses alone</b><strong></strong></div>
+<canvas aria-label="Comparison robot replay"></canvas>
+<footer><span></span><span></span></footer></article>
+<article id="smart"><div><b>Two pulses + side selection</b><strong></strong></div>
+<canvas aria-label="Replay with the inferred side"></canvas>
+<footer><span></span><span></span></footer></article>
+</section>
+<div class="controls">
+<button id="play">Play</button><div class="slider"><input id="slider" aria-label="Time in seconds" type="range" min="0" max="5" value="3.12" step=".02"></div>
+<output id="clock">3.12 s</output>
+<select id="speed" aria-label="Playback speed"><option value=".25">¼ speed</option><option value=".5" selected>½ speed</option><option value="1">1× speed</option></select>
+</div>
+<div class="row"><label>Compare with &nbsp; <select id="mode"><option value="probe">Two pulses alone</option><option value="original">No test</option><option value="single">One pulse + side selection</option><option value="known_probe">Two pulses + known side</option></select></label><span id="event"></span></div>
+<div class="notes">
+<div><h2>How the test works</h2><p>At a scheduled check, both knees receive a flex command followed by an extension. Each lasts 20 ms. If the right knee responds much less, the controller mirrors the inputs and outputs of one existing network.</p></div>
+<div><h2>What counts as a pass</h2><p>Walk 2.5 m in five seconds, stay upright and inside the lane, and lift and plant at least three feet twice each. The percentages cover 3,072 trials per method. The replay shows the first right-knee trial from seed 51.</p></div>
+</div>
+<small>Recorded simulation poses · No new weight updates during the walk · A fall counts even if the robot gets back up.</small>
+</main>
+<script>
+const data=/*SIMULATION*/null
+const $=id=>document.getElementById(id), clock=$('clock'), seek=$('slider'), mode=$('mode')
+let opening=true, playing=false, time=+seek.value, last=0
+const add=(p,q)=>p.map((v,i)=>v+q[i]), mult=(p,s)=>p.map(v=>v*s)
+const C=Math.cos,S=Math.sin
+function draw(id,method,k){
+ const panel=$(id),canvas=panel.querySelector('canvas'),g=canvas.getContext('2d'),px=Math.min(2,devicePixelRatio||1)
+ const {width:W,height:H}=canvas.getBoundingClientRect()
+ if(canvas.width!==Math.round(px*W)||canvas.height!==Math.round(px*H)){canvas.width=Math.round(px*W);canvas.height=Math.round(px*H)}
+ g.setTransform(px,0,0,px,0,0);g.lineCap='round';g.lineJoin='round'
+ const pose=data.poses[method][k], [x,y,z,s,i,j,h]=pose,scale=Math.min(W/1.73,H/1.0)
+ const tilt=.39,az=.41,ca=C(az),sa=S(az),ct=C(tilt),st=S(tilt)
+ const center=.6*y
+ function project([a,b,c]){
+    const u=a-x,v=b-center
+    return [W*.47+scale*(ca*u+sa*v),H*.68-scale*(ct*c+st*(ca*v-sa*u)),ct*(sa*u-ca*v)+st*c]
+ }
+ function rotate([a,b,c]){
+   return [x+(1-2*(j*j+h*h))*a+2*(i*j-s*h)*b+2*(i*h+s*j)*c,
+    y+2*(i*j+s*h)*a+(1-2*(i*i+h*h))*b+2*(j*h-s*i)*c,
+    z+2*(i*h-s*j)*a+2*(j*h+s*i)*b+(1-2*(i*i+j*j))*c]
+ }
+ function line(p,q,w,color){g.strokeStyle=color;g.lineWidth=w;g.beginPath();g.moveTo(...project(p).slice(0,2));g.lineTo(...project(q).slice(0,2));g.stroke()}
+ function poly(pts,color){g.beginPath();pts.map(project).forEach(([a,b],n)=>n?g.lineTo(a,b):g.moveTo(a,b));g.closePath();g.fillStyle=color;g.fill();g.strokeStyle=color;g.lineWidth=.7;g.stroke()}
+ function circle(p,r,color){const [a,b]=project(p);g.beginPath();g.arc(a,b,r*scale,0,2*Math.PI);g.fillStyle=color;g.fill()}
+ const floor=g.createLinearGradient(0,0,0,H);floor.addColorStop(0,'#e3ece9');floor.addColorStop(1,'#eef3f1');g.fillStyle=floor;g.fillRect(0,0,W,H)
+ poly([[x-4,-.75,0],[x+4,-.75,0],[x+4,.75,0],[x-4,.75,0]],'#f2f7f5')
+ for(let l=Math.floor(x*4)-14;l<x*4+14;l++)line([l/4,-4,0],[l/4,4,0],l%4===0?1.5:.7,l%4===0?'#bfd1cc':'#d4e1dd')
+ for(let l=-16;l<16;l++)line([x-4,l/4,0],[x+4,l/4,0],Math.abs(l)===3?2:.7,Math.abs(l)===3?'#8baaa5':'#d4e1dd')
+ g.font='600 12px system-ui';g.fillStyle='#668681'
+ for(let l=Math.floor(x)-2;l<=x+2;l++){let [p,q]=project([l,.66,0]);g.fillText(l+' m',p+5,q)}
+ const [p,q]=project([x,y,0]);g.save();g.translate(p,q);g.rotate(.17);g.scale(1,.34)
+ const shadow=g.createRadialGradient(0,0,0,0,0,scale*.4);shadow.addColorStop(0,'#18343145');shadow.addColorStop(1,'#18343100');g.fillStyle=shadow;g.fillRect(-scale,-scale,scale*2,scale*2);g.restore()
+ const parts=[],queue=(pts,fn)=>parts.push([pts.map(a=>project(a)[2]).reduce((a,b)=>a+b,0)/pts.length,fn])
+ const orange='#ec6528',teal='#10877d',tone=id==='ref'?'#586f79':teal
+ function strut(p,q,r,color){queue([p,q],()=>{line(p,q,scale*r*2,'#132f35');line(p,q,scale*r*1.45,color);line(p,q,scale*r*.35,'#ffffff47')})}
+ for(let l=0;l<4;l++){
+    const side=l%2===0?1:-1, front=l<2?1:-1, [r,t,b]=pose.slice(7+3*l,10+3*l)
+    const hip=[front*.215,.108*side,0],start=add(hip,[0,side*.06*C(r),side*.06*S(r)])
+    const seg=a=>mult([-S(a),S(r)*C(a),-C(r)*C(a)],.205)
+    const kn=add(start,seg(t)),toe=add(kn,seg(t+b))
+    const [a0,a1,a2,a3]=[hip,start,kn,toe].map(rotate)
+    const bad=k>=60&&l===1
+    if(a3[2]<.055)circle([a3[0],a3[1],.005],.046,'#4e7c7555')
+    strut(a0,a1,.026,'#708787');strut(a1,a2,.022,tone);strut(a2,a3,.016,bad?orange:'#617c82')
+    queue([a1],()=>{circle(a1,.037,'#162f36');circle(a1,.024,'#c4d6d7')})
+    queue([a2],()=>{circle(a2,.036,'#173039');circle(a2,.026,bad?orange:'#c4d6d7');circle(a2,.011,'#354a54')})
+    queue([a3],()=>circle(a3,.031,'#142c32'))
+ }
+ const cube=[]
+ for(let v=0;v<8;v++)cube.push(rotate([v&1?.25:-.25,v&2?.105:-.105,v&4?.062:-.062]))
+ ;[[[0,1,3,2],'#284352'],[[0,1,5,4],tone],[[2,3,7,6],tone],[[0,2,6,4],'#253943'],[[1,3,7,5],'#234754'],[[4,5,7,6],'#46666c']].forEach(([ix,color],n)=>{
+    const pts=ix.map(v=>cube[v]);queue(pts,()=>{poly(pts,color);if(n===5){
+       poly([[-.19,-.08,.063],[.12,-.08,.063],[.12,.08,.063],[-.19,.08,.063]].map(rotate),'#d2e3e1')
+       poly([[.145,-.053,.064],[.215,0,.064],[.145,.053,.064]].map(rotate),'#ffffff')
+    }if(n===4)line(rotate([.251,-.06,.02]),rotate([.251,.06,.02]),3,'#fbf5c4')})
+ })
+ parts.sort((a,b)=>a[0]-b[0]).forEach(p=>p[1]())
+ const fallen=data.poses[method].slice(0,k+1).find(a=>a[2]<.19||1-2*(a[4]*a[4]+a[5]*a[5])<.62)
+ panel.querySelector('strong').textContent=(data.hits[method]*100/3072).toFixed(1)+'% pass'
+ const status=panel.querySelectorAll('footer span')
+ status[0].textContent=fallen?'Fell':k===250?'Upright at finish':'Upright'
+ status[0].style.color=fallen?'#ab451e':'#08796e'
+ status[1].textContent=fallen?fallen[0].toFixed(2)+" m at fall":x.toFixed(2)+" m forward"
+}
+function render(){
+ const k=Math.round(time*50)
+ clock.textContent=(k/50).toFixed(2)+' s'
+ seek.value=k/50
+ $('event').textContent=k<60?'Motor working':k<62?'Motor off · testing response':'Right knee off · mirrored control active'
+ $('leftLabel').textContent=mode.selectedOptions[0].text
+ draw('ref',mode.value,k);draw('smart','infer',k)
+}
+function pause(){playing=false;$('play').textContent=time>=5?'Replay':'Play'}
+function tick(now){
+ if(!playing)return
+ time=Math.min(5,time+Math.min(now-last,100)*.001*Number($('speed').value));last=now;render()
+ if(time>=5)pause();else requestAnimationFrame(tick)
+}
+$('play').onclick=()=>{if(playing){pause();return}if(time>=5||opening)time=0;opening=false;playing=true;$('play').textContent='Pause';last=performance.now();requestAnimationFrame(tick)}
+seek.oninput=()=>{opening=false;time=+seek.value;pause();render()};mode.onchange=render;window.addEventListener('resize',render)
+if(data)render();else document.querySelector("main").textContent="Build the replay with viewer.py or open walk.html from the study release."
+</script></html>

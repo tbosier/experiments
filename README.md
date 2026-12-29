@@ -14,6 +14,10 @@ Did that practice help the model [learn *War and Peace*](llm-compression/book/)?
 
 Why should an agent start over every time the world changes?
 
+**[Walking with a failed knee](reinforcement-learning/quadruped/)** tests how much earlier practice is worth. Across six new seeds a short lesson on varied ground brought total training from 4.87 s to 2.90 s. A separate two-command knee check let a left-knee specialist switch sides mid-stride. [Replay the same failure with and without using the response](https://github.com/tbosier/experiments/releases/download/rl-walking-v1/walk.html).
+
+**[LunarLander in wind](reinforcement-learning/lander/reliability/)** compares six frozen pilots across 54,656 development and test flights. Accounting for drift and rotation improved landings in wind from 52.6% to 64.8%. [See the impacts, exits, timeouts and costs](reinforcement-learning/lander/reliability/REPORT.md).
+
 In **[Adapting to new physics](reinforcement-learning/lander/adaptation/)** a pilot that practiced changing gravity and wind landed 89.6% of its first flights on a weaker engine. A home-trained pilot landed 62.0%. With three engine buttons shuffled, a 36-byte memory helped the pilot identify the controls in four actions. [Replay the flights](https://github.com/tbosier/experiments/releases/download/rl-lander-adaptation-v1/explorer.html).
 
 In **[LunarLander control lessons](reinforcement-learning/lander/causal/)** a pilot practiced steering and throttle separately. Ordinary PPO took 2.28 s including practice, versus 28.18 s from scratch. Estimating what each engine caused during training took 2.96 s with the same lessons. [See all six comparisons and the follow-up](reinforcement-learning/lander/causal/REPORT.md).

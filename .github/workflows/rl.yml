@@ -75,6 +75,18 @@ jobs:
           for file in REPORT.md trials.csv curve.csv sleep.csv history.csv differences.csv learning.svg explorer.html; do
             diff -u "unlock-pickup/$file" "runs/reports/unlock-pickup/$file"
           done
+      - name: Verify saved quadruped trials and LunarLander reliability tests
+        run: |
+          python quadruped/report.py --out runs/reports/quadruped
+          python quadruped/viewer.py --out runs/reports/quadruped/walk.html
+          test -s runs/reports/quadruped/walk.html
+          for file in REPORT.md trials.csv curves.csv diagnosis.csv; do
+            diff -u "quadruped/$file" "runs/reports/quadruped/$file"
+          done
+          python lander/reliability/report.py --out runs/reports/lander/reliability
+          for file in REPORT.md scores.csv; do
+            diff -u "lander/reliability/$file" "runs/reports/lander/reliability/$file"
+          done
       - name: Check language-model compression and rebuild WikiText and novel reports
         working-directory: llm-compression
         run: |
