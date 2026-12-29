@@ -30,4 +30,14 @@ done
         cmp "$file" "$work/knees/$file"
     done
 )
+(
+    cd controller
+    python3 report.py --out "$work/controller"
+    python3 plot.py --dir "$work/controller"
+    python3 rescue.py --audit
+    python3 checks.py
+    for file in costs.csv outcomes.csv paired.csv pilots.csv comparison.svg; do
+        cmp "$file" "$work/controller/$file"
+    done
+)
 echo "Verified saved reports against independent rebuilds in $work."

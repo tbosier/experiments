@@ -4,6 +4,8 @@ Imagine asking for water in a kitchen the robot has never seen. It can already w
 
 We want a robot that can use familiar skills immediately, investigate a change when the answer affects its next move, and decide what to remember afterwards. Below is the original research plan and its exact toy example.
 
+**[What if steering reverses mid-flight?](controller/)** Three observations of the side jets raised LunarLander success from 0.23% to 41.16% on paired faults. The same rule can mistake a delay for a reversal. [See the five proposals and why candidates were cut](controller/REVIEW.md).
+
 **[First results](RESULTS.md)** cover a [576-design steering tournament](driving/gates/), [PPO transfer on Stretch](stretch/), [unscheduled knee failures](../quadruped/unscheduled/), [dispenser training](transfer/) and [linked memories and sleep](memory/). [Filter the offline leaderboard](https://github.com/tbosier/experiments/releases/download/rl-transfer-lab-v1/tournament.html).
 
 [First experiment](PROTOCOL.md) · [Download interactive example](https://github.com/tbosier/experiments/releases/download/rl-research-plan-v1/pour.html) · [Related work](RELATED.md) · [Simulation and hardware](HARDWARE.md)

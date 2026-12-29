@@ -39,7 +39,7 @@ import re
 from pathlib import Path
 
 s = Path("rescue.py").read_text()
-collector = s[:s.index("def ridge(")] + s[s.index("def main("):]
+collector = s[: s.index("def ridge(")] + s[s.index("def main(") :]
 source = re.sub(r"  # noqa: \w+", "", collector).encode()
 run = json.loads(Path("results/b/run.json").read_text())
 assert hashlib.sha256(source).hexdigest() == run["script_sha256"]

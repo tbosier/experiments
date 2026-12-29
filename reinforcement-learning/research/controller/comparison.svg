@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 525" role="img" aria-labelledby="title desc">
+<title id="title">Changes in LunarLander success, in percentage points</title>
+<desc id="desc">All six pilots benefit from steering correction. For weak thrust, individual differences between prior training and scratch vary widely. Five of six favor scratch after steering reversal.</desc>
+<rect width="980" height="525" rx="16" fill="#f6f8fa"/>
+<g font-family="system-ui,sans-serif" fill="#192a39">
+<text x="26" y="40" font-size="25" font-weight="720" text-anchor="start" fill="#192a39">How much did landing rates change?</text>
+<text x="26" y="68" font-size="15" font-weight="400" text-anchor="start" fill="#192a39">Each dot represents a pilot or a pair of pilots with the same training seed. The black diamond marks the mean.</text>
+<text x="26" y="112" font-size="18" font-weight="680" text-anchor="start" fill="#006965">Adding the three-reading rule to the same pilot</text>
+<text x="26" y="340" font-size="18" font-weight="680" text-anchor="start" fill="#78452f">Prior training compared with training from scratch, both using the rule</text>
+<path d="M378.0 130V300" stroke="#d5dfe5" stroke-width="1"/>
+<path d="M378.0 353V444" stroke="#d5dfe5" stroke-width="1"/>
+<text x="378.0" y="468" font-size="13" font-weight="520" text-anchor="middle" fill="#455668">-40</text>
+<path d="M469.0 130V300" stroke="#d5dfe5" stroke-width="1"/>
+<path d="M469.0 353V444" stroke="#d5dfe5" stroke-width="1"/>
+<text x="469.0" y="468" font-size="13" font-weight="520" text-anchor="middle" fill="#455668">-20</text>
+<path d="M560.0 130V300" stroke="#8294a4" stroke-width="1.7"/>
+<path d="M560.0 353V444" stroke="#8294a4" stroke-width="1.7"/>
+<text x="560.0" y="468" font-size="13" font-weight="520" text-anchor="middle" fill="#455668">0</text>
+<path d="M651.0 130V300" stroke="#d5dfe5" stroke-width="1"/>
+<path d="M651.0 353V444" stroke="#d5dfe5" stroke-width="1"/>
+<text x="651.0" y="468" font-size="13" font-weight="520" text-anchor="middle" fill="#455668">+20</text>
+<path d="M742.0 130V300" stroke="#d5dfe5" stroke-width="1"/>
+<path d="M742.0 353V444" stroke="#d5dfe5" stroke-width="1"/>
+<text x="742.0" y="468" font-size="13" font-weight="520" text-anchor="middle" fill="#455668">+40</text>
+<path d="M833.0 130V300" stroke="#d5dfe5" stroke-width="1"/>
+<path d="M833.0 353V444" stroke="#d5dfe5" stroke-width="1"/>
+<text x="833.0" y="468" font-size="13" font-weight="520" text-anchor="middle" fill="#455668">+60</text>
+<text x="26" y="153" font-size="15" font-weight="400" text-anchor="start" fill="#192a39">Steering reversed</text>
+<circle cx="700.41" cy="140" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 41, +30.86 points</title></circle>
+<circle cx="670.2" cy="150" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 42, +24.22 points</title></circle>
+<circle cx="792.83" cy="157" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 43, +51.17 points</title></circle>
+<circle cx="803.5" cy="145" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 44, +53.52 points</title></circle>
+<circle cx="775.95" cy="155" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 45, +47.46 points</title></circle>
+<circle cx="821.27" cy="138" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 46, +57.42 points</title></circle>
+<path d="M760.69 139l8 9-8 9-8-9Z" fill="#152738" stroke="#fff" stroke-width="1.5"/>
+<text x="952" y="154" font-size="18" font-weight="700" text-anchor="end" fill="#192a39">+44.1</text>
+<text x="26" y="198" font-size="15" font-weight="400" text-anchor="start" fill="#192a39">Reversed with one tick of lag</text>
+<circle cx="675.53" cy="185" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 41, +25.39 points</title></circle>
+<circle cx="632.87" cy="195" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 42, +16.02 points</title></circle>
+<circle cx="753.73" cy="202" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 43, +42.58 points</title></circle>
+<circle cx="758.17" cy="190" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 44, +43.55 points</title></circle>
+<circle cx="784.83" cy="200" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 45, +49.41 points</title></circle>
+<circle cx="785.72" cy="183" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 46, +49.61 points</title></circle>
+<path d="M731.81 184l8 9-8 9-8-9Z" fill="#152738" stroke="#fff" stroke-width="1.5"/>
+<text x="952" y="199" font-size="18" font-weight="700" text-anchor="end" fill="#192a39">+37.8</text>
+<text x="26" y="243" font-size="15" font-weight="400" text-anchor="start" fill="#192a39">Reversed with two ticks of lag</text>
+<circle cx="648.87" cy="230" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 41, +19.53 points</title></circle>
+<circle cx="634.65" cy="240" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 42, +16.41 points</title></circle>
+<circle cx="748.4" cy="247" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 43, +41.41 points</title></circle>
+<circle cx="744.84" cy="235" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 44, +40.62 points</title></circle>
+<circle cx="773.28" cy="245" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 45, +46.88 points</title></circle>
+<circle cx="730.62" cy="228" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 46, +37.50 points</title></circle>
+<path d="M713.44 229l8 9-8 9-8-9Z" fill="#152738" stroke="#fff" stroke-width="1.5"/>
+<text x="952" y="244" font-size="18" font-weight="700" text-anchor="end" fill="#192a39">+33.7</text>
+<text x="26" y="288" font-size="15" font-weight="400" text-anchor="start" fill="#192a39">Steering restored after 65 ticks</text>
+<circle cx="655.98" cy="275" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 41, +21.09 points</title></circle>
+<circle cx="616.88" cy="285" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 42, +12.50 points</title></circle>
+<circle cx="769.73" cy="292" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 43, +46.09 points</title></circle>
+<circle cx="759.06" cy="280" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 44, +43.75 points</title></circle>
+<circle cx="702.19" cy="290" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 45, +31.25 points</title></circle>
+<circle cx="791.05" cy="273" r="5.5" fill="#007875" stroke="#fff" stroke-width="1"><title>Seed 46, +50.78 points</title></circle>
+<path d="M715.81 274l8 9-8 9-8-9Z" fill="#152738" stroke="#fff" stroke-width="1.5"/>
+<text x="952" y="289" font-size="18" font-weight="700" text-anchor="end" fill="#192a39">+34.2</text>
+<text x="26" y="380" font-size="15" font-weight="400" text-anchor="start" fill="#192a39">Weak engine</text>
+<circle cx="538.67" cy="364" r="5.5" fill="#a65024" stroke="#fff" stroke-width="1"><title>Seed 41, -4.69 points</title></circle>
+<circle cx="677.3" cy="376" r="5.5" fill="#a65024" stroke="#fff" stroke-width="1"><title>Seed 42, +25.78 points</title></circle>
+<circle cx="528.01" cy="384" r="5.5" fill="#a65024" stroke="#fff" stroke-width="1"><title>Seed 43, -7.03 points</title></circle>
+<circle cx="830.16" cy="371" r="5.5" fill="#a65024" stroke="#fff" stroke-width="1"><title>Seed 44, +59.38 points</title></circle>
+<circle cx="545.78" cy="385" r="5.5" fill="#a65024" stroke="#fff" stroke-width="1"><title>Seed 45, -3.12 points</title></circle>
+<circle cx="538.67" cy="375" r="5.5" fill="#a65024" stroke="#fff" stroke-width="1"><title>Seed 46, -4.69 points</title></circle>
+<path d="M609.77 366l8 9-8 9-8-9Z" fill="#152738" stroke="#fff" stroke-width="1.5"/>
+<text x="952" y="381" font-size="18" font-weight="700" text-anchor="end" fill="#192a39">+10.9</text>
+<text x="26" y="426" font-size="15" font-weight="400" text-anchor="start" fill="#192a39">Weak engine and reversed steering</text>
+<circle cx="368.05" cy="411" r="5.5" fill="#a65024" stroke="#fff" stroke-width="1"><title>Seed 41, -42.19 points</title></circle>
+<circle cx="506.68" cy="423" r="5.5" fill="#a65024" stroke="#fff" stroke-width="1"><title>Seed 42, -11.72 points</title></circle>
+<circle cx="378.71" cy="430" r="5.5" fill="#a65024" stroke="#fff" stroke-width="1"><title>Seed 43, -39.84 points</title></circle>
+<circle cx="691.52" cy="417" r="5.5" fill="#a65024" stroke="#fff" stroke-width="1"><title>Seed 44, +28.91 points</title></circle>
+<circle cx="464.02" cy="433" r="5.5" fill="#a65024" stroke="#fff" stroke-width="1"><title>Seed 45, -21.09 points</title></circle>
+<circle cx="392.93" cy="416" r="5.5" fill="#a65024" stroke="#fff" stroke-width="1"><title>Seed 46, -36.72 points</title></circle>
+<path d="M466.99 412l8 9-8 9-8-9Z" fill="#152738" stroke="#fff" stroke-width="1.5"/>
+<text x="952" y="427" font-size="18" font-weight="700" text-anchor="end" fill="#192a39">-20.4</text>
+<text x="607" y="500" font-size="15" font-weight="550" text-anchor="middle" fill="#192a39">Change in landing success (percentage points)</text>
+</g>
+</svg>

@@ -13,6 +13,7 @@ from pathlib import Path
 
 import numpy as np
 from belief import Belief, diagnostic_filters
+from gates import allow, schedule
 from sign import SIDE, SWAP, Wiring, diagnostic
 from single import Single
 
@@ -20,17 +21,6 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "lander/reliability
 from flights import NORMAL, engine, load_pilots, make
 from router import GAINS, Pilot
 
-WORLDS = (
-    "reverse",
-    "combined",
-    "wind",
-    "late",
-    "restore",
-    "two",
-    "home",
-    "weak",
-    "weak_swap",
-)
 HEADER = [
     "world",
     "pilot",
@@ -229,65 +219,6 @@ def task(args):
     return rows, cost.tolist()
 
 
-def schedule(stage, root, winner):
-    if stage == "screen":
-        designs = [(WORLDS[:2], ["drift", "known"], 64)]
-        base = 172000000
-    elif stage == "dev":
-        designs = [(WORLDS[:5], ["drift", "known", "three", "best", "vote"], 96)]
-        base = 173000000
-    elif stage == "pair":
-        designs = [(WORLDS[:5], [winner], 96)]
-        base = 173000000
-    elif stage == "fresh":
-        designs = [
-            (WORLDS[:2], ["three", winner], 512),
-            (("home", "wind", "late"), ["three", winner], 128),
-        ]
-        base = 177000000
-    elif stage == "filters":
-        designs = [(WORLDS[:5], ["hmm", "imm"], 96)]
-        base = 173000000
-    elif stage == "confirm":
-        designs = [
-            (WORLDS[:2], [winner], 512),
-            (("home", "wind", "late", "restore", "two"), [winner], 128),
-        ]
-        base = 175000000
-    elif stage == "transfer":
-        designs = [(("weak", "weak_swap"), [winner], 128)]
-        base = 176000000
-    elif stage == "test":
-        controls = ["drift", "three", "best", "vote"]
-        arms = controls[: controls.index(winner) + 1]
-        designs = [
-            (WORLDS[:2], arms + ["known"], 512),
-            (("home", "wind", "late", "restore", "two"), ["drift", winner], 128),
-        ]
-        base = 175000000
-    else:
-        designs = [
-            (("weak", "weak_swap"), ["drift", winner] if winner else ["drift"], 128)
-        ]
-        base = 176000000
-    for worlds, arms, count in designs:
-        for w in worlds:
-            for slot in range(6):
-                for arm in arms:
-                    for scratch in (
-                        [False, True] if stage in ("context", "transfer") else [False]
-                    ):
-                        yield (
-                            root,
-                            scratch,
-                            slot,
-                            arm,
-                            w,
-                            base + 10000 * WORLDS.index(w),
-                            count,
-                        )
-
-
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
@@ -319,12 +250,7 @@ def main():
     prefix = out / args.stage
     if prefix.with_suffix(".json").exists() or prefix.with_suffix(".csv.gz").exists():
         raise FileExistsError(prefix)
-    if args.stage == "test" and args.winner is None:
-        parser.error("specify the qualifying controller")
-    if args.stage in ("pair", "fresh") and args.winner not in ("repeat", "feasible"):
-        parser.error("specify a passing first-response rule")
-    if args.stage in ("confirm", "transfer") and args.winner not in ("hmm", "imm"):
-        parser.error("specify the qualifying filter")
+    allow(out, args.stage, args.winner)
     checks = diagnostic() + "; " + diagnostic_filters()
     start = time.perf_counter()
     meta = {
