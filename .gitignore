@@ -10,6 +10,8 @@ runs/
 .env.*
 
 # Optional release downloads
+/reinforcement-learning/lander/selection/screen/*/actors.safetensors
+/reinforcement-learning/lander/selection/confirm/*/actors.safetensors
 /reinforcement-learning/childhood/eleven/wake/249-*.safetensors
 /reinforcement-learning/childhood/eleven/tune16/249-*.safetensors
 /reinforcement-learning/childhood/eleven/cue*/249-*.safetensors

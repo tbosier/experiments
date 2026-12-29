@@ -6,6 +6,8 @@ I split the controls into steering and throttle. A planner designed two simplifi
 
 In [the return to LunarLander](return/), we tested each lesson separately, let pilots pass before the first update and measured what survived a second game. A pilot that had forgotten how to land could recover from 6 KiB of saved examples.
 
+We then [gave those same examples to a newcomer](selection/) and tested whether a pilot could choose useful reminders from its own gameplay.
+
 From the [RL folder](../#quick-start), run the full CPU comparison with the saved plan.
 
 ```sh

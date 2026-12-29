@@ -1,0 +1,82 @@
+{
+  "verified_steps": [
+    64,
+    512
+  ],
+  "parent_sha": "0f025f7cde67c76ba5ed13d23db6d5bdea690535eb40f662ba455ba78748b224",
+  "notes_sha": "18de5000421beca1c49c4f832347309c921eb3f6767ba99b62a89cc98a728489",
+  "setup_s": 2.57651482601068,
+  "target_s": 0.0030021080165170133,
+  "peak_cuda": 655099392,
+  "batch_size": 1,
+  "actors_sha": "b4310644b0244c857cd8bba818e8ea539577ee2e1eb008c4586012843cc16896",
+  "actor_bytes": 20500,
+  "device": "NVIDIA GeForce RTX 5090",
+  "torch": "2.14.1+cu130",
+  "rows": [
+    {
+      "seed": 43,
+      "history": "former",
+      "source": "exact",
+      "steps": 128,
+      "index": 0,
+      "seconds": 0.019081352016655728
+    },
+    {
+      "seed": 43,
+      "history": "former",
+      "source": "exact",
+      "steps": 256,
+      "index": 1,
+      "seconds": 0.038094655028544366
+    },
+    {
+      "seed": 43,
+      "history": "fresh",
+      "source": "exact",
+      "steps": 128,
+      "index": 2,
+      "seconds": 0.019122950005112216
+    },
+    {
+      "seed": 43,
+      "history": "fresh",
+      "source": "exact",
+      "steps": 256,
+      "index": 3,
+      "seconds": 0.03823584099882282
+    },
+    {
+      "seed": 43,
+      "history": "reset",
+      "source": "exact",
+      "steps": 128,
+      "index": 4,
+      "seconds": 0.019250673009082675
+    },
+    {
+      "seed": 43,
+      "history": "reset",
+      "source": "exact",
+      "steps": 256,
+      "index": 5,
+      "seconds": 0.038081362028606236
+    },
+    {
+      "seed": 43,
+      "history": "flight",
+      "source": "exact",
+      "steps": 128,
+      "index": 6,
+      "seconds": 0.019346572982612997
+    },
+    {
+      "seed": 43,
+      "history": "flight",
+      "source": "exact",
+      "steps": 256,
+      "index": 7,
+      "seconds": 0.03822326796944253
+    }
+  ]
+}

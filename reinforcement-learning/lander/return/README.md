@@ -2,6 +2,8 @@
 
 [Design and reuse](DESIGN.md) · [Full results](REPORT.md) · [Per-trial metrics](scores.csv) · [Saved weights and notes](checkpoints.csv)
 
+**Could a novice do the same thing?** In the [follow-up](../selection/) we gave a fresh network the exact same 256 examples. We also tested which examples to save with a much tighter memory budget.
+
 **Five of six pilots passed before taking a single training action in LunarLander.** They had already practiced steering and throttle in separate simplified worlds. The sixth took eight PPO updates. Starting from scratch took 68 updates on average, counting one pilot that hit the limit.
 
 ![First learning costs and retention of both skills after switching tasks](comparison.svg)

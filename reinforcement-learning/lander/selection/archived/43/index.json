@@ -1,0 +1,238 @@
+{
+  "inputs_s": 0.0023155479866545647,
+  "setup_s": 4.933723285008455,
+  "notes_sha": "18de5000421beca1c49c4f832347309c921eb3f6767ba99b62a89cc98a728489",
+  "flight_sha": "0e27610249c9b5e17f986f89e98aa5b4b141cf9706c199f6a35deef22ea66346",
+  "peak_cuda": 768141824,
+  "replicated": true,
+  "actors_sha": "0f025f7cde67c76ba5ed13d23db6d5bdea690535eb40f662ba455ba78748b224",
+  "actor_bytes": 20500,
+  "device": "NVIDIA GeForce RTX 5090",
+  "torch": "2.14.1+cu130",
+  "rows": [
+    {
+      "seed": 43,
+      "history": "former",
+      "source": "start",
+      "steps": 0,
+      "index": 0,
+      "seconds": 0.0
+    },
+    {
+      "seed": 43,
+      "history": "reset",
+      "source": "start",
+      "steps": 0,
+      "index": 1,
+      "seconds": 0.0
+    },
+    {
+      "seed": 43,
+      "history": "fresh",
+      "source": "start",
+      "steps": 0,
+      "index": 2,
+      "seconds": 0.0
+    },
+    {
+      "seed": 43,
+      "history": "flight",
+      "source": "start",
+      "steps": 0,
+      "index": 3,
+      "seconds": 0.0
+    },
+    {
+      "seed": 43,
+      "history": "former",
+      "source": "exact",
+      "steps": 64,
+      "index": 4,
+      "seconds": 0.008539184025721624
+    },
+    {
+      "seed": 43,
+      "history": "former",
+      "source": "exact",
+      "steps": 512,
+      "index": 5,
+      "seconds": 0.06712564904592
+    },
+    {
+      "seed": 43,
+      "history": "former",
+      "source": "exact",
+      "steps": 3072,
+      "index": 6,
+      "seconds": 0.4018908480356913
+    },
+    {
+      "seed": 43,
+      "history": "fresh",
+      "source": "exact",
+      "steps": 64,
+      "index": 7,
+      "seconds": 0.00851609098026529
+    },
+    {
+      "seed": 43,
+      "history": "fresh",
+      "source": "exact",
+      "steps": 512,
+      "index": 8,
+      "seconds": 0.0667288399708923
+    },
+    {
+      "seed": 43,
+      "history": "fresh",
+      "source": "exact",
+      "steps": 3072,
+      "index": 9,
+      "seconds": 0.39864717796444893
+    },
+    {
+      "seed": 43,
+      "history": "reset",
+      "source": "exact",
+      "steps": 64,
+      "index": 10,
+      "seconds": 0.00845394199131988
+    },
+    {
+      "seed": 43,
+      "history": "reset",
+      "source": "exact",
+      "steps": 512,
+      "index": 11,
+      "seconds": 0.066603352985112
+    },
+    {
+      "seed": 43,
+      "history": "reset",
+      "source": "exact",
+      "steps": 3072,
+      "index": 12,
+      "seconds": 0.40071265198639594
+    },
+    {
+      "seed": 43,
+      "history": "flight",
+      "source": "exact",
+      "steps": 64,
+      "index": 13,
+      "seconds": 0.0085553849930875
+    },
+    {
+      "seed": 43,
+      "history": "flight",
+      "source": "exact",
+      "steps": 512,
+      "index": 14,
+      "seconds": 0.0671562270144932
+    },
+    {
+      "seed": 43,
+      "history": "flight",
+      "source": "exact",
+      "steps": 3072,
+      "index": 15,
+      "seconds": 0.39873295702273026
+    },
+    {
+      "seed": 43,
+      "history": "former",
+      "source": "shuffled",
+      "steps": 64,
+      "index": 16,
+      "seconds": 0.008532692008884624
+    },
+    {
+      "seed": 43,
+      "history": "former",
+      "source": "shuffled",
+      "steps": 512,
+      "index": 17,
+      "seconds": 0.0671151900314726
+    },
+    {
+      "seed": 43,
+      "history": "former",
+      "source": "shuffled",
+      "steps": 3072,
+      "index": 18,
+      "seconds": 0.402421172009781
+    },
+    {
+      "seed": 43,
+      "history": "former",
+      "source": "none",
+      "steps": 64,
+      "index": 19,
+      "seconds": 0.005686871998477727
+    },
+    {
+      "seed": 43,
+      "history": "former",
+      "source": "none",
+      "steps": 512,
+      "index": 20,
+      "seconds": 0.044252074003452435
+    },
+    {
+      "seed": 43,
+      "history": "former",
+      "source": "none",
+      "steps": 3072,
+      "index": 21,
+      "seconds": 0.2640615840209648
+    },
+    {
+      "seed": 43,
+      "history": "fresh",
+      "source": "shuffled",
+      "steps": 64,
+      "index": 22,
+      "seconds": 0.008514026994816959
+    },
+    {
+      "seed": 43,
+      "history": "fresh",
+      "source": "shuffled",
+      "steps": 512,
+      "index": 23,
+      "seconds": 0.06708784797228873
+    },
+    {
+      "seed": 43,
+      "history": "fresh",
+      "source": "shuffled",
+      "steps": 3072,
+      "index": 24,
+      "seconds": 0.40237029595300555
+    },
+    {
+      "seed": 43,
+      "history": "fresh",
+      "source": "none",
+      "steps": 64,
+      "index": 25,
+      "seconds": 0.005691658996511251
+    },
+    {
+      "seed": 43,
+      "history": "fresh",
+      "source": "none",
+      "steps": 512,
+      "index": 26,
+      "seconds": 0.044229118997463956
+    },
+    {
+      "seed": 43,
+      "history": "fresh",
+      "source": "none",
+      "steps": 3072,
+      "index": 27,
+      "seconds": 0.2621882809908129
+    }
+  ]
+}

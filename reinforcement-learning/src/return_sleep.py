@@ -55,9 +55,10 @@ class Replay:
 
     def __init__(self, template, device):
         self.net = {k: torch.nn.Parameter(v.clone()) for k, v in template.items()}
-        self.obs = torch.zeros(1, 2 * BATCH, 9, device=device)
-        self.fly = torch.zeros(1, BATCH, device=device)
-        self.land = torch.zeros(1, BATCH, 4, device=device)
+        n = len(template["w0"])
+        self.obs = torch.zeros(n, 2 * BATCH, 9, device=device)
+        self.fly = torch.zeros(n, BATCH, device=device)
+        self.land = torch.zeros(n, BATCH, 4, device=device)
         self.lr = torch.tensor(0.002, device=device)
         gpu = device.type == "cuda"
         self.opt = torch.optim.Adam(
@@ -94,7 +95,7 @@ class Replay:
             for t in self.opt.state[p].values():
                 t.zero_()
 
-    def run(self, inputs, steps=CHECKS[-1]):
+    def run(self, inputs, steps=CHECKS[-1], *, checks=CHECKS):
         x, flight, land = inputs
         for i in range(steps):
             self.obs.copy_(x[i])
@@ -105,7 +106,7 @@ class Replay:
                 self.step()
             else:
                 self.graph.replay()
-            if i + 1 in CHECKS or i + 1 == steps:
+            if i + 1 in checks or i + 1 == steps:
                 yield i + 1
 
 

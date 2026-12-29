@@ -1,0 +1,17 @@
+{
+  "seed": 215,
+  "actions": 65536,
+  "seconds": 8.729365883977152,
+  "curve": [
+    {
+      "actions": 32768,
+      "sha": "81e7eaf64e410cc0a20a66e5dbb2ae50b617af2ae89a62dcac179c812f2ee48f",
+      "seconds": 4.39796750198002
+    },
+    {
+      "actions": 65536,
+      "sha": "df91bc4bbf9f5906520bbb831889ce924b7cbb8fe6e3e18541c6c79ac907879a",
+      "seconds": 8.729365883977152
+    }
+  ]
+}

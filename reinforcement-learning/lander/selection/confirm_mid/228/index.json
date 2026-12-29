@@ -1,0 +1,109 @@
+{
+  "verified_steps": [
+    64,
+    512
+  ],
+  "parent_sha": "0d97e70fd66dc2cfc2085d98e13ecf1a8adaf3f8a3c3299105e2d7b87f9624c6",
+  "notes_sha": {
+    "real": "3d442a594181d0de78c9b937d3e4232bcd0acab516db0c138492fe5dcce8c36e",
+    "synthetic": "59d14beaf5775d1b181f8d97171f720ac90d7a897f7f7189e8da04d7acfb518d"
+  },
+  "setup_s": 0.03143096200074069,
+  "target_s": 0.005481699015945196,
+  "peak_cuda": 606054400,
+  "batch_size": 25,
+  "actors_sha": "96c7161f019e8806f73fd7dadc626a757e91c17ad8e04127643946e9ff426ab7",
+  "actor_bytes": 20500,
+  "device": "NVIDIA GeForce RTX 5090",
+  "torch": "2.14.1+cu130",
+  "rows": [
+    {
+      "seed": 228,
+      "history": "former",
+      "source": "synthetic",
+      "method": "uniform",
+      "draw": 0,
+      "k": 256,
+      "steps": 128,
+      "index": 0,
+      "seconds": 0.02958033001050353
+    },
+    {
+      "seed": 228,
+      "history": "fresh",
+      "source": "synthetic",
+      "method": "uniform",
+      "draw": 0,
+      "k": 256,
+      "steps": 128,
+      "index": 1,
+      "seconds": 0.02958033001050353
+    },
+    {
+      "seed": 228,
+      "history": "reset",
+      "source": "synthetic",
+      "method": "uniform",
+      "draw": 0,
+      "k": 256,
+      "steps": 128,
+      "index": 2,
+      "seconds": 0.02958033001050353
+    },
+    {
+      "seed": 228,
+      "history": "flight",
+      "source": "synthetic",
+      "method": "uniform",
+      "draw": 0,
+      "k": 256,
+      "steps": 128,
+      "index": 3,
+      "seconds": 0.02958033001050353
+    },
+    {
+      "seed": 228,
+      "history": "former",
+      "source": "synthetic",
+      "method": "uniform",
+      "draw": 0,
+      "k": 256,
+      "steps": 256,
+      "index": 4,
+      "seconds": 0.05867844002204947
+    },
+    {
+      "seed": 228,
+      "history": "fresh",
+      "source": "synthetic",
+      "method": "uniform",
+      "draw": 0,
+      "k": 256,
+      "steps": 256,
+      "index": 5,
+      "seconds": 0.05867844002204947
+    },
+    {
+      "seed": 228,
+      "history": "reset",
+      "source": "synthetic",
+      "method": "uniform",
+      "draw": 0,
+      "k": 256,
+      "steps": 256,
+      "index": 6,
+      "seconds": 0.05867844002204947
+    },
+    {
+      "seed": 228,
+      "history": "flight",
+      "source": "synthetic",
+      "method": "uniform",
+      "draw": 0,
+      "k": 256,
+      "steps": 256,
+      "index": 7,
+      "seconds": 0.05867844002204947
+    }
+  ]
+}

@@ -60,6 +60,16 @@ def report_copy(out):
             for old in ("REPORT.md", "scores.csv", "checkpoints.csv", "comparison.svg"):
                 (folder / "return" / old).unlink(missing_ok=True)
             script("return_report", folder / "return")
+            for old in (
+                "REPORT.md",
+                "scores.csv",
+                "differences.csv",
+                "contents.csv",
+                "comparison.svg",
+                "explorer.html",
+            ):
+                (folder / "selection" / old).unlink(missing_ok=True)
+            script("selection_report", folder / "selection")
         script(program, folder)
         if not (folder / "REPORT.md").is_file():
             raise RuntimeError(f"Report missing for {name}")
@@ -93,6 +103,29 @@ def revisit(out, device):
     script("return_report", out)
     for file in ("README.md", "DESIGN.md"):
         shutil.copyfile(ROOT / "lander/return" / file, out / file)
+
+
+def notebooks(out):
+    """Repeat the selection study with CUDA and one serial Box2D driver."""
+    template = ROOT / "lander/selection"
+    (out / "confirm").mkdir(parents=True)
+    shutil.copyfile(template / "protocol.json", out / "confirm/protocol.json")
+    script("selection_replay", out)
+    script("selection_eval", out / "archived")
+    script("selection_pick", out)
+    script("selection_train", out, "screen")
+    script("selection_eval", out / "screen")
+    script("selection_prepare", out)
+    script("selection_train", out, "confirm")
+    script("selection_reference", out)
+    for split in ("confirm", "reference"):
+        script("selection_eval", out / split)
+    script("selection_curve", out)
+    for split in ("archived_mid", "confirm_mid"):
+        script("selection_eval", out / split)
+    script("selection_report", out)
+    for name in ("PLAN.md", "DESIGN.md", "FOLLOWUP.md", "protocol.json"):
+        shutil.copyfile(template / name, out / name)
 
 
 def study(name, out, opts):
@@ -180,6 +213,7 @@ def main():
             "bench",
             "eleven",
             "revisit",
+            "notebooks",
             *STUDIES,
             "all",
         ],
@@ -187,7 +221,7 @@ def main():
     p.add_argument(
         "--device",
         choices=("cpu", "cuda"),
-        help="Training device. Eleven and revisit default to CUDA. Childhood uses CUDA when available. Other studies default to CPU.",
+        help="Notebooks requires CUDA. Eleven and revisit default to CUDA. Childhood uses CUDA when available. Other studies default to CPU.",
     )
     p.add_argument(
         "--workers",
@@ -208,6 +242,8 @@ def main():
     opts = p.parse_args()
     if opts.workers < 1:
         p.error("Need at least one simulation worker.")
+    if opts.action == "notebooks" and opts.device == "cpu":
+        p.error("Notebooks uses CUDA graphs. Use reports for CPU-only analysis.")
     os.environ.update(
         OMP_NUM_THREADS="1",
         OPENBLAS_NUM_THREADS="1",
@@ -250,11 +286,15 @@ def main():
         town_eleven(out, opts.device)
     elif opts.action == "revisit":
         revisit(out, opts.device)
+    elif opts.action == "notebooks":
+        notebooks(out)
     elif opts.action == "all":
         for name in STUDIES:
             study(name, out / name, opts)
         town_eleven(out / "childhood/eleven", opts.device)
         revisit(out / "lander/return", opts.device)
+        if opts.device == "cuda":
+            notebooks(out / "lander/selection")
     else:
         study(opts.action, out, opts)
     print("Done", out)

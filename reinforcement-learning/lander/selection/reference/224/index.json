@@ -1,0 +1,37 @@
+{
+  "setup_s": 2.1909125600068364,
+  "target_s": 0.004274356993846595,
+  "peak_cuda": 714304512,
+  "batch_size": 1,
+  "full_bytes": 19984,
+  "actors_sha": "c03dac2ce0c78759cdd4aebd833bf6579be43a7c1bd39915716af6ab10cb1e72",
+  "actor_bytes": 20500,
+  "device": "NVIDIA GeForce RTX 5090",
+  "torch": "2.14.1+cu130",
+  "rows": [
+    {
+      "seed": 224,
+      "source": "separate",
+      "history": "former",
+      "steps": 0,
+      "index": 0,
+      "seconds": 0.0
+    },
+    {
+      "seed": 224,
+      "source": "teacher",
+      "history": "former",
+      "steps": 512,
+      "index": 1,
+      "seconds": 0.06705805601086468
+    },
+    {
+      "seed": 224,
+      "source": "teacher",
+      "history": "former",
+      "steps": 3072,
+      "index": 2,
+      "seconds": 0.4010257940099109
+    }
+  ]
+}

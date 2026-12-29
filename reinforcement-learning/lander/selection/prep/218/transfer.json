@@ -1,0 +1,12 @@
+{
+  "seed": 218,
+  "histories": [
+    "former",
+    "fresh",
+    "reset",
+    "flight"
+  ],
+  "sha": "cd15f2fe48bc16c8f39b2021b15e4f2a001954e36b0f49a702130b84dafe2820",
+  "teacher_sha": "53fff654fe17ffdc87c83b6be2749da8480aed0dff5d346159670684b5f58486",
+  "source_sha": "2cf2d17caf4597c6a1b11cdb3b0e5608814cd52ee723478b374713154d8bebfa"
+}
