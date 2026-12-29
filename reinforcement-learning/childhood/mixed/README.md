@@ -4,6 +4,8 @@
 
 The larger network earned its extra space early. It took about half the time to pass every town. With more practice, the smaller one scored higher.
 
+[Continue to town eleven](../eleven/) to try these policies on a new rule without practicing in the old towns again. The follow-up includes reusable checkpoints for both widths.
+
 [Full results](REPORT.md) · [Training code](../../src/child_mixed.py) · [Fixed budget data](scores.csv) · [Stopping data](stop/scores.csv) · [How the towns work](../DESIGN.md)
 
 ## How fast did one model learn?

@@ -6,6 +6,8 @@ Start with **[Artificial Childhood](childhood/)** for ten new towns, a shorter c
 
 With all ten towns available at once, [one joint model](childhood/mixed/) needed only 30 KB of weights to reach 98.55% success. A 302 KB version reached the initial target faster.
 
+We [saved those starting models and moved to town eleven](childhood/eleven/). One reversed rule was enough to break ordinary transfer. The follow-up compares learning a tiny table with integrating it into the weights through offline replay.
+
 ## Quick start
 
 The tested setup is Linux x86-64 and Python 3.12. Run from a terminal with Git and Python installed.
@@ -50,7 +52,8 @@ Run these commands from this folder with the environment active. Each writes to 
 | `python run.py timing --device cuda --workers 4` | [Time one flight pilot at a time and check retention at three sleep checkpoints](timing/). Use `--device cpu` for a CPU run. |
 | `python run.py lifetime --workers 4` | [Ten tasks, skill libraries, replay, compression and restarts](lifetime/) |
 | `python run.py childhood --device cuda` | [Six lessons, ten towns, repeated practice and offline replay](childhood/). Uses CUDA when available. |
-| `python run.py all` | Train all ten studies using each study’s bundled starting state. |
+| `python run.py eleven --device cuda` | [Town eleven](childhood/eleven/) from the cached ten-town models. Defaults to CUDA. |
+| `python run.py all` | Train all ten studies and the town-eleven follow-up using each study’s bundled starting state. |
 
 The full workloads are much larger than the smoke run. For a CPU-only reproduction of all studies, use `python run.py all --device cpu`. The childhood study will take considerably longer on CPU. For accelerated training, install a CUDA-enabled build of PyTorch 2.14.1 instead of the CPU wheel above, then use e.g. `python run.py relay --device cuda`. The original runs used a 5090 with CUDA 13.0 and a Ryzen 9 5900X. The Box2D studies use Linux process workers on CPU. Reduce `--workers` if memory is limited. The source is shared in [src](src/). Each study links its main scripts.
 

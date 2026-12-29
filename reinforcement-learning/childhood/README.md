@@ -8,6 +8,8 @@ I built ten little ferry towns. An agent needs to walk to the landing, handle th
 
 **When all ten are available from day one**, [one jointly trained network](mixed/) reached 98.55% in 0.344 seconds with 19,200 training actions. Its weights took exactly the same 30,224 bytes as the childhood policy. A larger network reached the 80% target sooner. The comparison includes both time to target and scores after equal practice.
 
+**What happens in [town eleven](eleven/)?** The small network learned a new ferry rule about seven times faster than scratch. One reversed permit rule broke ordinary fine-tuning. We saved the models before and after each experiment so you can try another sleep length without playing again.
+
 [Design](DESIGN.md) · [Full results](REPORT.md) · [Practice and sleep](PRACTICE.md) · [Results by position](scores.csv) · [Run it](#reproduce)
 
 ![Learning speed and retention over ten towns](comparison.png)

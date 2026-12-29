@@ -18,6 +18,8 @@ In **[Artificial Childhood](reinforcement-learning/childhood/)**, a short curric
 
 What if all ten towns are available from the beginning? [One 30 KB model trained on all ten together](reinforcement-learning/childhood/mixed/) reached 98.55% success in 0.344 seconds. A 302 KB version reached the initial target about twice as fast.
 
+In [town eleven](reinforcement-learning/childhood/eleven/), the small network learned familiar rules about seven times faster than a fresh one. Reversing one rule made fine-tuning fail on every seed. A 40-byte table learned the exceptions in one update. We measured how long it took to absorb them into the original network.
+
 I saved a LunarLander pilot, gave it a different flying problem, and let an LLM connect three old networks. The combination hit the target in about a fifth as many training moves as a fresh agent. Then a much simpler idea worked almost as well. The [flight experiment](reinforcement-learning/relay/) includes that control and the comparison after a full training budget.
 
 ![What the pilot learned and what it forgot](reinforcement-learning/relay/comparison.png)

@@ -27,6 +27,8 @@ jobs:
           python -m pip install torch==2.14.1 --index-url https://download.pytorch.org/whl/cpu
           python -m pip install -r requirements.txt
       - run: python run.py test
+      - name: Replay saved town-eleven policies on a small seed sample
+        run: python src/eleven_verify.py --device cpu --widths 64 --seeds 1201 1202
       - run: python run.py smoke
       - name: Rebuild the reports and check the measured results
         run: |
@@ -37,6 +39,9 @@ jobs:
           diff -u childhood/PRACTICE.md runs/reports/childhood/PRACTICE.md
           for file in REPORT.md scores.csv stop/scores.csv; do
             diff -u "childhood/mixed/$file" "runs/reports/childhood/mixed/$file"
+          done
+          for file in REPORT.md scores.csv checkpoints.csv; do
+            diff -u "childhood/eleven/$file" "runs/reports/childhood/eleven/$file"
           done
       - name: Check language-model compression and rebuild WikiText and novel reports
         working-directory: llm-compression

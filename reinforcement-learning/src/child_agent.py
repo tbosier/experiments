@@ -65,7 +65,7 @@ class Fit:
     def __init__(self, w, lr=LR):
         self.w = {k: nn.Parameter(v.clone()) for k, v in w.items()}
         self.opt = torch.optim.Adam(
-            self.w.values(), lr=lr, eps=1e-5, fused=w["w0"].is_cuda
+            self.w.values(), lr=lr, eps=1e-5, fused=next(iter(self.w.values())).is_cuda
         )
 
     def optimize(self, loss):
@@ -94,11 +94,16 @@ class Learner(Fit):
     def __init__(self, w, world):
         super().__init__(w)
         self.world = world
-        self.count = torch.zeros(len(w["w0"]), len(world.x), device=world.device)
+        self.count = torch.zeros(
+            len(next(iter(self.w.values()))), len(world.x), device=world.device
+        )
+
+    def policy_logits(self):
+        return logits(self.w, self.world)
 
     def update(self, trip, coins):
         with torch.no_grad():
-            logp = logits(self.w, self.world).log_softmax(2)
+            logp = self.policy_logits().log_softmax(2)
             cdf = logp.exp().cumsum(-1)[:, :, :3]
             cdf[:, :, 1:].masked_fill_((self.world.mask[:, 2] < 0)[None, :, None], 1.0)
             idx, act, rew, valid = simulate(self.world, trip, cdf, coins, record=True)
@@ -113,7 +118,7 @@ class Learner(Fit):
             old = logp.flatten(1).gather(1, ids)
             n = used.sum(1)
         for _ in range(EPOCHS):
-            lp = logits(self.w, self.world).log_softmax(2)
+            lp = self.policy_logits().log_softmax(2)
             ratio = (lp.flatten(1).gather(1, ids) - old).exp()
             gain = torch.minimum(ratio * adv, ratio.clamp(1 - CLIP, 1 + CLIP) * adv)
             h = -(lp.exp() * lp).sum(2).gather(1, idx.flatten(1))

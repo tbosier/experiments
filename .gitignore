@@ -10,6 +10,9 @@ runs/
 .env.*
 
 # Optional release downloads
+/reinforcement-learning/childhood/eleven/wake/249-*.safetensors
+/reinforcement-learning/childhood/eleven/tune16/249-*.safetensors
+/reinforcement-learning/childhood/eleven/cue*/249-*.safetensors
 /reinforcement-learning/mazes/skills/A/gates_logic.safetensors
 /reinforcement-learning/mazes/skills/A/gates_reader.safetensors
 /reinforcement-learning/mazes/skills/A/gates_scratch.safetensors

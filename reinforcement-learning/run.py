@@ -53,9 +53,34 @@ def report_copy(out):
         if name == "childhood":
             for old in ("REPORT.md", "scores.csv", "stop/scores.csv"):
                 (folder / "mixed" / old).unlink(missing_ok=True)
+            for old in ("REPORT.md", "scores.csv", "checkpoints.csv"):
+                (folder / "eleven" / old).unlink(missing_ok=True)
+            script("eleven_report", folder / "eleven")
         script(program, folder)
         if not (folder / "REPORT.md").is_file():
             raise RuntimeError(f"Report missing for {name}")
+
+
+def town_eleven(out, device):
+    published = ROOT / "childhood/eleven"
+    shutil.copytree(published / "bases", out / "bases")
+    common = ("--device", device or "cuda", "--bases", out / "bases")
+    script("eleven", out / "wake", *common)
+    script("eleven_local", out / "local", *common)
+    script("eleven_sleep", out / "tune16", *common, "--wake", out / "wake")
+    for steps in (16, 64, 128, 256):
+        script(
+            "eleven_sleep",
+            out / f"cue{steps}",
+            *common,
+            "--wake",
+            out / "local",
+            "--steps",
+            steps,
+        )
+    script("eleven_verify", out, "--device", device or "cuda")
+    script("eleven_report", out)
+    shutil.copyfile(published / "README.md", out / "README.md")
 
 
 def study(name, out, opts):
@@ -135,12 +160,13 @@ def study(name, out, opts):
 def main():
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument(
-        "action", choices=["test", "smoke", "reports", "bench", *STUDIES, "all"]
+        "action",
+        choices=["test", "smoke", "reports", "bench", "eleven", *STUDIES, "all"],
     )
     p.add_argument(
         "--device",
         choices=("cpu", "cuda"),
-        help="Training device. Childhood uses CUDA when available. Other studies default to CPU.",
+        help="Training device. Eleven defaults to CUDA. Childhood uses CUDA when available. Other studies default to CPU.",
     )
     p.add_argument(
         "--workers",
@@ -199,9 +225,12 @@ def main():
         report_copy(out)
     elif opts.action == "bench":
         script("sleep_bench", out)
+    elif opts.action == "eleven":
+        town_eleven(out, opts.device)
     elif opts.action == "all":
         for name in STUDIES:
             study(name, out / name, opts)
+        town_eleven(out / "childhood/eleven", opts.device)
     else:
         study(opts.action, out, opts)
     print("Done", out)

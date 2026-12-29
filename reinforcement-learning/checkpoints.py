@@ -1,4 +1,4 @@
-"""Verify and import optional rl-v1 ZIPs from GitHub Releases, without network access."""
+"""Verify and import optional checkpoint ZIPs from GitHub Releases, offline."""
 
 import argparse
 import hashlib
