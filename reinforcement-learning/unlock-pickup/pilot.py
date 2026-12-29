@@ -136,10 +136,10 @@ def blank(board):
     return Carry(board, j.zeros((n, H)), j.full(n, 6, j.int32), j.zeros(n))
 
 
-def start(p, rng, bank, tasks):
+def start(p, rng, bank, tasks, env=w):
     rng, k = R.split(rng)
     return Train(
-        p, OPT.init(p), blank(w.sample(bank, tasks, R.uniform(k, (LANES,)))), rng
+        p, OPT.init(p), blank(env.sample(bank, tasks, R.uniform(k, (LANES,)))), rng
     )
 
 
@@ -150,19 +150,19 @@ def probs(logits, a):
     )
 
 
-def rollout(p, carry, bank, key):
+def rollout(p, carry, bank, key, env=w):
     g, u = R.split(key)
     noise = R.gumbel(g, (HORIZON, LANES, 6))
     draws = R.uniform(u, (HORIZON, LANES))
 
     def play(c, t):
         gumbel, unif = t
-        obs = w.observe(c.board)
+        obs = env.observe(c.board)
         h, logits, val = act(p, c.h, obs, c.prev, c.reward)
         a = j.argmax(logits + gumbel, -1).astype(j.int32)
         lp, _ = probs(logits, a)
-        nxt, r, done, _ = w.step(c.board, a)
-        b = w.where(done, w.sample(bank, c.board.task, unif), nxt)
+        nxt, r, done, _ = env.step(c.board, a)
+        b = w.where(done, env.sample(bank, c.board.task, unif), nxt)
         nc = Carry(
             b,
             j.where(done[:, None], 0.0, h),
@@ -172,7 +172,7 @@ def rollout(p, carry, bank, key):
         return nc, Samples(obs, c.prev, c.reward, c.h, a, val, lp, r, done)
 
     last, buf = jax.lax.scan(play, carry, (noise, draws))
-    _, _, end = act(p, last.h, w.observe(last.board), last.prev, last.reward)
+    _, _, end = act(p, last.h, env.observe(last.board), last.prev, last.reward)
 
     def gae(acc, trans):
         adv, v = acc
@@ -200,9 +200,9 @@ def loss(p, h, obs, prev, reward, action, v, lp, adv, ret):
     return pi + 0.5 * vf - ENTROPY * entropy.mean()
 
 
-def learn(state, lr, bank):
+def learn(state, lr, bank, env=w):
     key, k1, k2 = R.split(state.rng, 3)
-    carry, (buf, adv, ret) = rollout(state.params, state.carry, bank, k1)
+    carry, (buf, adv, ret) = rollout(state.params, state.carry, bank, k1, env)
 
     def chunk(x):
         return (
@@ -234,9 +234,9 @@ def learn(state, lr, bank):
     return Train(p, opt, carry, key), metrics
 
 
-def train_block(states, bank, rates):
+def train_block(states, bank, rates, env=w):
     def body(s, r):
-        return jax.vmap(learn, in_axes=(0, 0, None))(s, r, bank)
+        return jax.vmap(lambda a, b: learn(a, b, bank, env))(s, r)
 
     return jax.lax.scan(body, states, rates)
 
