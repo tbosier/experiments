@@ -26,3 +26,5 @@ TRIALS = {
 BUDGET = (192, LESSONS, LIMIT, LIMIT)
 VAL_NOISE = 50731
 TEST_NOISE = 82321
+# Independent follow-up. One policy at a time with early stopping.
+SOLO = tuple(range(1801, 1817))

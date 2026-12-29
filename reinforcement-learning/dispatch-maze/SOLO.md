@@ -1,0 +1,5 @@
+# Single-agent wall time
+
+This follow-up was planned after seeing the four-at-once results. Use fresh training seeds 1801–1816 on the same splits and noise. Run the primary comparison only, on freight with distance feedback. Do one policy at a time on the same GPU, keeping the 128 parallel environment lanes of PPO. Relearn the original note reader for every seed, following its original 256-update schedule, then measure transfer versus scratch in alternating order across pairs.
+
+The clock covers the warm training loop with synchronized validation, including the initial check. Stop on the second 90% check or at the same 512-update limit. Save and evaluate that model. Report attainment, steps, new-task seconds, total seconds including reader training and held-out success. Also compare seeds where both pass. Exclude process launch, input and parameter setup, compilation, warmup, test scoring and file writes. This checks timings under a second execution schedule. It shares environments, so it cannot check generality to other tasks.
