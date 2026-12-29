@@ -14,6 +14,8 @@ Did that practice help the model [learn *War and Peace*](llm-compression/book/)?
 
 Why should an agent start over every time the world changes?
 
+In **[Dispatch maze](reinforcement-learning/dispatch-maze/)** a courier learned to pick up and deliver four orders. A Transformer that already knew how to read customer notes saved 30% of new practice and 17% of warm training time including the reading lesson. [Replay both couriers side by side](https://github.com/tbosier/experiments/releases/download/rl-dispatch-v1/explorer.html).
+
 In **[Delayed recall](reinforcement-learning/delayed-recall/)** a Transformer learned to recall customer codes after 100 other decisions with 97.65% accuracy. I gave it a four-byte notebook, then restarted it. What should it keep? [Change a code and inspect its saved notes](https://github.com/tbosier/experiments/releases/download/rl-recall-v1/explorer.html).
 
 In **[Skill growth](reinforcement-learning/skill-growth/)** I gave an agent 24 exercises and tested it on nine new combinations. It won 87.35% before practicing those games. Repeating six exercises for the same budget gave 12.24%. After paying for the lessons, the 18-exercise checkpoint had the lowest total training cost. [Explore the learning curves](https://github.com/tbosier/experiments/releases/download/rl-growth-v1/explorer.html).

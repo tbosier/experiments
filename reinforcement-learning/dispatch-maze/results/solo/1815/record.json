@@ -1,0 +1,21 @@
+{
+  "seed": 1815,
+  "order": [
+    "reader",
+    "scratch"
+  ],
+  "maps": "19a99b2ee2d9502ba00365e56dd3e0c8766f722281d945cdf48fbbff2b83f1a0",
+  "files": {
+    "prior.safetensors": "ab77fe11d7b53b1b04c963db6dcb000a8f5f9059a3186859a5e1814883c05ddd",
+    "prior.msgpack": "57c9b625434ff18c2ce578ce73fb68a968fe2eb6a792e0dde2dad7d79e656392",
+    "reader.safetensors": "51ea04fd7943414e00f0914b2932595dfad52c1449f85975cf8b373965d64ef5",
+    "reader.msgpack": "bf30eb9854c177f4bb7d39ff89c862624ca3eb1991ab4af345c38a97ef54f8c9",
+    "scratch.safetensors": "922219fa28f1208c6e4ae772588fe4c1ba1e6ab67cce524ce84a36719e20de56",
+    "scratch.msgpack": "e0f3e61f8a51413ac86c82466cc60b9dfe7030788365a49dfd6c3370463123e5",
+    "data.npz": "307bdc2997e96a7892e3b284666d81a368b4be3663b80b61a2931f2d2c208ceb"
+  },
+  "pre_s": 0.21265349100576714,
+  "pre_actions": 294912,
+  "reader_s": 0.9853117100137752,
+  "scratch_s": 1.732812339992961
+}

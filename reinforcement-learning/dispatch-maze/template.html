@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dispatch maze · Policy replays</title>
+<style>
+:root{color-scheme:light;--ink:#183438;--muted:#526970;--line:#d4ded8;--paper:#f6f7f3;--teal:#007463;--brick:#b4482b}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.45 system-ui,sans-serif}
+main{max-width:980px;margin:auto;padding:32px 24px 48px}
+header{display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:12px;gap:12px}
+small,.caps{letter-spacing:1.5px;font-size:12px;text-transform:uppercase;font-weight:720;color:var(--teal)}
+a{color:var(--teal)}h1,h2{line-height:1.12;letter-spacing:-.035em}
+h1{font-size:clamp(29px,4vw,43px);margin:23px 0 9px}
+h2{margin:0 0 6px;font-size:21px}p{margin:6px 0;color:var(--muted);max-width:76ch}
+.choices{display:grid;grid-template-columns:1.4fr 1.1fr 1.2fr .7fr .6fr;gap:10px;margin:22px 0 18px}
+label{font-size:13px;font-weight:640}
+select,button{background:white;font:inherit;font-size:15px;padding:9px 10px;min-height:41px;border:1px solid #bccdc5;color:var(--ink);border-radius:8px;cursor:pointer}
+select{margin-top:5px;width:100%;font-weight:500}
+.info,.bar,.stats,.notes,.foot{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+.info{font-size:14px;color:var(--muted);padding:0 0 14px}
+.notes span{font-weight:620;padding:4px 10px;border:1px solid var(--line);border-radius:7px;background:white;color:var(--ink)}
+.panels{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;}
+article{background:white;border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:14px;padding:18px 22px 16px}
+article h2{color:var(--accent)}article svg{display:block;margin:12px auto;width:100%;max-width:326px}
+.stats,.foot{font-size:14px;color:var(--muted);gap:4px}
+.status{font-size:16px;font-weight:650;min-height:24px}
+.foot{padding-top:10px;margin-top:10px;border-top:1px solid var(--line);font-variant-numeric:tabular-nums}
+.bar{margin:14px 0 8px;flex-wrap:nowrap}
+button{font-weight:600}
+#play{background:var(--ink);color:white;min-width:85px;border-color:var(--ink)}
+input{width:100%;min-width:50px;accent-color:var(--teal)}output{font-size:14px;font-variant-numeric:tabular-nums;min-width:76px;text-align:right}
+#hint,.note{font-size:14px}
+section{margin-top:30px;padding-top:20px;border-top:1px solid var(--line)}
+section svg{display:block;width:100%;height:auto;margin:12px auto}
+@media(max-width:740px){main{padding:18px 12px}.choices{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.choices label:first-child{grid-column:1/3}
+article{padding:13px 8px 9px}.panels{gap:6px}article h2{font-size:17px;min-height:38px}.status{font-size:14px;min-height:42px}.bar{gap:6px}
+.notes{gap:4px}.notes span{padding:3px 6px}#play{min-width:66px}button{padding:8px}.foot,.stats{font-size:12px}.stats span,.foot span{width:100%}
+output{font-size:12px;min-width:58px}header{font-size:13px}small{font-size:10px}}
+</style>
+</head>
+<body><main>
+<header><small>Reinforcement learning &nbsp; / &nbsp; Dispatch maze</small><a href="https://github.com/tbosier/experiments/tree/main/reinforcement-learning/dispatch-maze">Study &amp; data</a></header>
+<h1>Two agents, the same four orders</h1>
+<p>Each agent has to collect a parcel at the gold square, look up the customer’s dock, and deliver it. Both get the same notes. Change the skill on the right to see how prior practice affects the route.</p>
+<div class="choices">
+<label>Training feedback<select id="game"><option value="freight">Progress and stops</option><option value="events">Stops only</option></select></label>
+<label>Compare scratch with<select id="arm"><option value="reader">Old reader</option><option value="frozen">Frozen reader</option><option value="both">Both skills</option><option value="nav">Navigator</option></select></label>
+<label>Checkpoint<select id="stage"><option value="selected">Pass or cap</option><option value="before">Before training</option><option value="end">Full budget</option></select></label>
+<label>Seed<select id="seed"></select></label>
+<label>Map<select id="map"></select></label>
+</div>
+<div class="info"><div class="notes" id="notes"></div><span id="opt"></span></div>
+<div class="panels"><article id="left" style="--accent:var(--brick)"></article><article id="right" style="--accent:var(--teal)"></article></div>
+<div class="bar"><button id="play">Play</button><button id="reset">Reset</button><input aria-label="Replay move" id="tick" type="range" min="0" value="0"><output id="time" for="tick"></output></div>
+<p id="hint">The large dot is the agent. Numbered circles are docks. Its trail shows the last 12 moves. The clock stops at delivery four or when time runs out.</p>
+<p class="note" id="detail"></p>
+<section><h2>How quickly did they learn?</h2>
+<p>Each point measures success on 1,024 validation maps. The old reader had 294,912 actions of prior practice. The horizontal axis starts when dispatch training begins.</p>
+<!--CURVES-->
+<p class="note">Replays show recorded moves on the first 32 of 4,096 test layouts. Each percentage above a map covers the full test set for that seed. The pass rule uses two consecutive validation scores of at least 90%. The selected models can have different training budgets. Full budget compares both after 512 updates.</p>
+</section></main>
+<script>
+const data=/*DATA*/;
+const el=id=>document.getElementById(id);
+const dirs=[[-1,0],[1,0],[0,-1],[0,1]];
+const letters="ABCD";
+const names={scratch:"From scratch",reader:"Old reader",frozen:"Frozen reader",nav:"Navigator",both:"Both skills"};
+for(let seed=801;seed<=816;seed++)el('seed').add(new Option(seed,seed));
+data.maps.forEach((_,i)=>el('map').add(new Option(i+1,i)));
+const xy=p=>p.map(v=>v*36+18);
+const passable=([x,y],m)=>x>=0&&x<9&&y>=0&&y<9&&(x!==2||y===m.gates[0])&&(x!==6||y===m.gates[1]);
+const eq=(p,q)=>p[0]===q[0]&&p[1]===q[1];
+function decode(m,[actions,stops,bumps]){
+  let pos=m.start,s=0,b=0;
+  const states=[{pos,s,b}];
+  for(const a of actions){
+    const next=pos.map((v,i)=>v+dirs[a][i]);
+    if(passable(next,m))pos=next;else b++;
+    const order=Math.floor(s/2);
+    const target=s%2?m.docks[m.book[m.orders[order]]]:m.pickups[order];
+    if(eq(pos,target))s++;
+    states.push({pos,s,b});
+  }
+  if(s!==stops||b!==bumps)throw Error('Replay mismatch');
+  return states;
+}
+let selected, m, timer;
+function base(m){
+  let g='<rect width="324" height="324" fill="#edf2ee" rx="7"/>';
+  for(let x=0;x<9;x++)for(let y=0;y<9;y++){
+    if(!passable([x,y],m))g+='<rect x="'+(x*36+1)+'" y="'+(y*36+1)+'" width="34" height="34" rx="4" fill="#597074"/>';
+    else g+='<circle cx="'+(x*36+18)+'" cy="'+(y*36+18)+'" r="1.7" fill="#c2d2c9"/>';
+  }
+  m.docks.forEach((p,i)=>{
+    const [x,y]=xy(p);
+    g+='<circle cx="'+x+'" cy="'+y+'" r="14" fill="white" stroke="#36585d" stroke-width="2"/><text x="'+x+'" y="'+(y+6)+'" text-anchor="middle" font-size="17" font-weight="700" fill="#214348">'+(i+1)+'</text>';
+  });
+  return g;
+}
+function draw(){
+  const step=Number(el('tick').value);
+  el('time').value=step+' / '+el('tick').max;
+  for(const player of selected){
+    const {id,states}=player;
+    const t=Math.min(step,states.length-1);
+    const {s,pos,b}=states[t],order=Math.floor(s/2);
+    let svg=player.base;
+    const path=states.slice(Math.max(0,t-12),t+1).map(f=>xy(f.pos).join(',')).join(' ');
+    svg+='<polyline points="'+path+'" fill="none" stroke="var(--accent)" stroke-width="6" stroke-linecap="round" stroke-linejoin="round" opacity=".52"/>';
+    if(s%2===0&&s<8){
+      const [x,y]=xy(m.pickups[order]);
+      svg+='<rect x="'+(x-11)+'" y="'+(y-11)+'" width="22" height="22" rx="4" stroke="#956419" fill="#f4ba47"/>';
+    }
+    const [x,y]=xy(pos);
+    svg+='<circle cx="'+x+'" cy="'+y+'" r="10" fill="var(--accent)" stroke="white" stroke-width="3"/>';
+    el(id+'svg').innerHTML=svg;
+    el(id+'status').textContent=s===8?'All delivered in '+t+' moves':t===states.length-1?'Out of time after '+t+' moves':s%2?'Deliver to '+letters[m.orders[order]]+' · dock '+(1+m.book[m.orders[order]]):'Collect for '+letters[m.orders[order]];
+    el(id+'stops').textContent=order+' / 4 delivered';
+    el(id+'bumps').textContent=b+' blocked moves';
+  }
+}
+function pause(){clearInterval(timer);timer=null;el('play').textContent='Play'}
+function choose(){
+  pause();
+  const game=el('game').value,seed=el('seed').value,stage=el('stage').value,i=Number(el('map').value);
+  el('arm').querySelector('[value=nav]').disabled=game==='events';
+  if(game==='events'&&el('arm').value==='nav')el('arm').value='reader';
+  const other=el('arm').value;
+  m=data.maps[i];
+  el('notes').innerHTML='Notes '+m.book.map((v,k)=>'<span>'+letters[k]+' → '+(v+1)+'</span>').join('');
+  el('opt').textContent='Shortest path '+m.opt+' moves · limit '+(m.opt+Math.ceil(m.opt/2)+4);
+  selected=['scratch',other].map((arm,k)=>{
+    const id=k?'right':'left';
+    const [count,rate,cases]=data.runs[[game,arm,seed,stage].join('-')];
+    el(id).innerHTML='<h2>'+names[arm]+'</h2><div class="stats"><span>'+count+' updates</span><span>'+rate.toFixed(2)+'% test success</span></div><svg role="img" aria-label="'+names[arm]+' route" viewBox="0 0 324 324" id="'+id+'svg"></svg><div class="status" id="'+id+'status"></div><div class="foot"><span id="'+id+'stops"></span><span id="'+id+'bumps"></span></div>';
+    return {states:decode(m,cases[i]),base:base(m),id};
+  });
+  el('tick').max=Math.max(...selected.map(p=>p.states.length))-1;
+  el('tick').value=0;
+  el('detail').textContent={reader:'The right agent starts with a trained Transformer and can change it.',frozen:'The right agent keeps the pretrained Transformer frozen while it learns to navigate.',both:'The right agent has practiced reading notes and reaching a single visible dock.',nav:'The right agent has practiced driving to a single visible dock. Its reader starts fresh.'}[other];
+  draw();
+}
+document.querySelectorAll('select').forEach(s=>s.onchange=choose);
+el('tick').oninput=()=>{pause();draw()};
+el('reset').onclick=()=>{pause();el('tick').value=0;draw()};
+el('play').onclick=()=>{
+  if(timer){pause();return}
+  const t=el('tick');
+  if(t.value===t.max)t.value=0;
+  el('play').textContent='Pause';
+  timer=setInterval(()=>{t.stepUp();draw();if(t.value===t.max)pause()},125);
+};
+choose();
+</script>
+</body>
+</html>

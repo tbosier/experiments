@@ -1,0 +1,12 @@
+{
+  "dispatch-selected.zip": {
+    "sha256": "103d1ffba36494c443257e80d58fe1911fa3d4e3d304bf9b783489ac34aaf7b7",
+    "bytes": 29393350,
+    "count": 56
+  },
+  "dispatch-states.zip": {
+    "sha256": "e67f13576ef0e8ef2efb80dbc3f37620b268c394d66e3d05794c6668d339d43b",
+    "bytes": 106365262,
+    "count": 104
+  }
+}

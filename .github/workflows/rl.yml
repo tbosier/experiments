@@ -49,6 +49,10 @@ jobs:
           for file in REPORT.md scores.csv differences.csv contents.csv checkpoints.csv comparison.svg explorer.html; do
             diff -u "lander/selection/$file" "runs/reports/lander/selection/$file"
           done
+          python dispatch-maze/archive.py
+          for file in REPORT.md trials.csv solo.csv curve.csv summary.csv differences.csv comparison.svg explorer.html; do
+            diff -u "dispatch-maze/$file" "runs/reports/dispatch-maze/$file"
+          done
           python delayed-recall/archive.py
           for file in REPORT.md trials.csv curve.csv writers.csv differences.csv comparison.svg explorer.html; do
             diff -u "delayed-recall/$file" "runs/reports/delayed-recall/$file"

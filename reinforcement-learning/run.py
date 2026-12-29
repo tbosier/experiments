@@ -45,6 +45,7 @@ def script(name, *args):
 
 
 def report_copy(out):
+    execute("dispatch-maze/report.py", "--out", out / "dispatch-maze")
     execute("delayed-recall/report.py", "--out", out / "delayed-recall")
     execute("skill-growth/report.py", "--out", out / "skill-growth")
     execute("unlock-pickup/report.py", "--out", out / "unlock-pickup")

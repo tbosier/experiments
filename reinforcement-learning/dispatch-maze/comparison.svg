@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 470" width="1000" height="470" role="img" aria-labelledby="t desc">
+<title id="t">Learning the dispatch maze</title>
+<desc id="desc">Validation success on new routes as the agents gain experience. Reusing the note reader gives an early lead, especially with rewards only at stops.</desc>
+<rect width="1000" height="470" rx="18" fill="#f5f7f2"/>
+<g font-family="Inter, DejaVu Sans, sans-serif">
+<text x="32" y="45" font-size="27" text-anchor="start" font-weight="700" fill="#183438">Learning to make four deliveries</text>
+<text x="32" y="76" font-size="17" text-anchor="start" font-weight="400" fill="#516c71">Mean validation success over 16 seeds</text>
+<rect x="635" y="35" width="24" height="5" rx="2" fill="#b4482b"/>
+<text x="667" y="43" font-size="17" text-anchor="start" font-weight="650" fill="#b4482b">Scratch</text>
+<rect x="786" y="35" width="24" height="5" rx="2" fill="#007463"/>
+<text x="818" y="43" font-size="17" text-anchor="start" font-weight="650" fill="#007463">Old reader</text>
+<text x="72" y="126" font-size="19" text-anchor="start" font-weight="650" fill="#183438">Progress and stop rewards</text>
+<path d="M72 368.0h395" stroke="#d1dbd5" stroke-dasharray="none"/>
+<text x="62" y="373.0" font-size="13" text-anchor="end" font-weight="400" fill="#516c71">0%</text>
+<path d="M72 313.0h395" stroke="#d1dbd5" stroke-dasharray="none"/>
+<text x="62" y="318.0" font-size="13" text-anchor="end" font-weight="400" fill="#516c71">25%</text>
+<path d="M72 258.0h395" stroke="#d1dbd5" stroke-dasharray="none"/>
+<text x="62" y="263.0" font-size="13" text-anchor="end" font-weight="400" fill="#516c71">50%</text>
+<path d="M72 203.0h395" stroke="#d1dbd5" stroke-dasharray="none"/>
+<text x="62" y="208.0" font-size="13" text-anchor="end" font-weight="400" fill="#516c71">75%</text>
+<path d="M72 170.0h395" stroke="#80948a" stroke-dasharray="5 4"/>
+<text x="62" y="175.0" font-size="13" text-anchor="end" font-weight="400" fill="#516c71">90%</text>
+<path d="M72 148.0h395" stroke="#d1dbd5" stroke-dasharray="none"/>
+<text x="62" y="153.0" font-size="13" text-anchor="end" font-weight="400" fill="#516c71">100%</text>
+<text x="72.0" y="393" font-size="14" text-anchor="middle" font-weight="400" fill="#516c71">0</text>
+<text x="170.75" y="393" font-size="14" text-anchor="middle" font-weight="400" fill="#516c71">128</text>
+<text x="269.5" y="393" font-size="14" text-anchor="middle" font-weight="400" fill="#516c71">256</text>
+<text x="368.25" y="393" font-size="14" text-anchor="middle" font-weight="400" fill="#516c71">384</text>
+<text x="467.0" y="393" font-size="14" text-anchor="middle" font-weight="400" fill="#516c71">512</text>
+<polyline points="72.00,368.00 84.34,368.00 96.69,368.00 109.03,367.99 121.38,367.97 133.72,367.73 146.06,364.47 158.41,352.05 170.75,323.89 183.09,292.24 195.44,266.69 207.78,243.62 220.12,233.51 232.47,221.49 244.81,213.43 257.16,205.75 269.50,196.58 281.84,192.00 294.19,191.80 306.53,187.75 318.88,183.03 331.22,183.13 343.56,179.17 355.91,177.88 368.25,176.10 380.59,173.24 392.94,171.43 405.28,171.03 417.62,169.98 429.97,166.84 442.31,165.42 454.66,163.42 467.00,161.83" fill="none" stroke="#b4482b" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="467" cy="161.83" r="4.5" fill="#b4482b"/>
+<polyline points="72.00,368.00 84.34,368.00 96.69,368.00 109.03,368.00 121.38,367.40 133.72,362.75 146.06,340.55 158.41,305.98 170.75,264.82 183.09,233.12 195.44,208.45 207.78,197.59 220.12,188.99 232.47,182.07 244.81,174.79 257.16,172.90 269.50,170.37 281.84,167.17 294.19,164.57 306.53,164.78 318.88,162.31 331.22,162.41 343.56,161.17 355.91,161.74 368.25,160.35 380.59,158.59 392.94,158.70 405.28,155.95 417.62,156.39 429.97,156.04 442.31,155.68 454.66,154.43 467.00,154.38" fill="none" stroke="#007463" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="467" cy="154.38" r="4.5" fill="#007463"/>
+<text x="557" y="126" font-size="19" text-anchor="start" font-weight="650" fill="#183438">Only stop rewards</text>
+<path d="M557 368.0h395" stroke="#d1dbd5" stroke-dasharray="none"/>
+<text x="547" y="373.0" font-size="13" text-anchor="end" font-weight="400" fill="#516c71">0%</text>
+<path d="M557 313.0h395" stroke="#d1dbd5" stroke-dasharray="none"/>
+<text x="547" y="318.0" font-size="13" text-anchor="end" font-weight="400" fill="#516c71">25%</text>
+<path d="M557 258.0h395" stroke="#d1dbd5" stroke-dasharray="none"/>
+<text x="547" y="263.0" font-size="13" text-anchor="end" font-weight="400" fill="#516c71">50%</text>
+<path d="M557 203.0h395" stroke="#d1dbd5" stroke-dasharray="none"/>
+<text x="547" y="208.0" font-size="13" text-anchor="end" font-weight="400" fill="#516c71">75%</text>
+<path d="M557 170.0h395" stroke="#80948a" stroke-dasharray="5 4"/>
+<text x="547" y="175.0" font-size="13" text-anchor="end" font-weight="400" fill="#516c71">90%</text>
+<path d="M557 148.0h395" stroke="#d1dbd5" stroke-dasharray="none"/>
+<text x="547" y="153.0" font-size="13" text-anchor="end" font-weight="400" fill="#516c71">100%</text>
+<text x="557.0" y="393" font-size="14" text-anchor="middle" font-weight="400" fill="#516c71">0</text>
+<text x="655.75" y="393" font-size="14" text-anchor="middle" font-weight="400" fill="#516c71">128</text>
+<text x="754.5" y="393" font-size="14" text-anchor="middle" font-weight="400" fill="#516c71">256</text>
+<text x="853.25" y="393" font-size="14" text-anchor="middle" font-weight="400" fill="#516c71">384</text>
+<text x="952.0" y="393" font-size="14" text-anchor="middle" font-weight="400" fill="#516c71">512</text>
+<polyline points="557.00,368.00 569.34,368.00 581.69,368.00 594.03,368.00 606.38,368.00 618.72,368.00 631.06,367.93 643.41,367.92 655.75,367.73 668.09,367.01 680.44,365.18 692.78,359.94 705.12,352.29 717.47,339.17 729.81,323.61 742.16,305.08 754.50,289.07 766.84,273.67 779.19,261.02 791.53,246.33 803.88,235.23 816.22,229.48 828.56,218.40 840.91,215.85 853.25,210.25 865.59,200.01 877.94,194.57 890.28,190.15 902.62,187.53 914.97,185.37 927.31,183.05 939.66,179.90 952.00,177.73" fill="none" stroke="#b4482b" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="952" cy="177.73" r="4.5" fill="#b4482b"/>
+<polyline points="557.00,368.00 569.34,368.00 581.69,368.00 594.03,368.00 606.38,368.00 618.72,367.81 631.06,366.99 643.41,364.39 655.75,355.26 668.09,330.42 680.44,298.39 692.78,259.92 705.12,232.58 717.47,214.13 729.81,197.60 742.16,186.71 754.50,183.14 766.84,178.82 779.19,175.85 791.53,171.23 803.88,169.56 816.22,167.62 828.56,165.60 840.91,163.91 853.25,163.80 865.59,161.63 877.94,163.84 890.28,160.27 902.62,161.43 914.97,158.53 927.31,158.58 939.66,157.94 952.00,156.69" fill="none" stroke="#007463" stroke-width="3.5" stroke-linejoin="round"/>
+<circle cx="952" cy="156.69" r="4.5" fill="#007463"/>
+<text x="500" y="440" font-size="17" text-anchor="middle" font-weight="500" fill="#183438">New-game PPO updates  ·  8,192 actions each  ·  dashed line at 90%</text>
+</g></svg>

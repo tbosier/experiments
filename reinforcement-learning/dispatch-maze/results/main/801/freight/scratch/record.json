@@ -1,0 +1,22 @@
+{
+  "variant": 2,
+  "arm": "scratch",
+  "seeds": [
+    801,
+    802,
+    803,
+    804
+  ],
+  "parents": {},
+  "limit": 512,
+  "maps": "19a99b2ee2d9502ba00365e56dd3e0c8766f722281d945cdf48fbbff2b83f1a0",
+  "block": 16,
+  "files": {
+    "data.npz": "249a7a46c5d974acc3a00503e5841e7e287de59460fdbec66d1861668465f0a7",
+    "selected.safetensors": "ce1bfdf8a00df2b4ee60566ed372b354a3d4387c29a0ef8fe1ae726f74bf4aa4",
+    "end.safetensors": "a4f43cd8ffcd19c5b76f9f427577f12c82b34b7314ac7f47053e6a95b0a1311b",
+    "state.msgpack": "dd7351aa3acf9d3fef41ec9650a23b3d7fddf0a02c7195d65133ee9d973dfe48"
+  },
+  "train_s": 1.9569094769540243,
+  "train_and_val_s": 2.1114928309980314
+}

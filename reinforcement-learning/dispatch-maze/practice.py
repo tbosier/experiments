@@ -1,4 +1,4 @@
-"""Paired starts for the four training conditions. Pilot students are separate from the reported students."""
+"""Paired starts for the dispatch conditions. Pilot students are separate from the reported students."""
 
 from pathlib import Path
 from time import perf_counter

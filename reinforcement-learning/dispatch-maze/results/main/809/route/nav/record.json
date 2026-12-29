@@ -1,0 +1,24 @@
+{
+  "variant": 0,
+  "arm": "nav",
+  "seeds": [
+    809,
+    810,
+    811,
+    812
+  ],
+  "parents": {
+    "nav": "6471aeb191c6c03404032ec94662e0a68115241f74a7da5a393038383f5d406b"
+  },
+  "limit": 192,
+  "maps": "19a99b2ee2d9502ba00365e56dd3e0c8766f722281d945cdf48fbbff2b83f1a0",
+  "block": 16,
+  "files": {
+    "data.npz": "19f09af3939c0a6025143d5b1f50411691c3c17672a8a017b30be2fef581e7a7",
+    "selected.safetensors": "ddc271c28bbfc844015a23134db8898f9b426ea15d586af0788812aa0b2f0793",
+    "end.safetensors": "14a2ef5ddab286ee18c611e65a2ddad5a4c17aadbff514b6cdb5dd50370bf31d",
+    "state.msgpack": "0d01d1bab028cfe9de4f5c6619989d511d2f6cec913bdb588888d27aa643cce4"
+  },
+  "train_s": 0.7558217840560246,
+  "train_and_val_s": 0.820167573983781
+}
