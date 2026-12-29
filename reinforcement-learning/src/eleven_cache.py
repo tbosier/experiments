@@ -12,7 +12,7 @@ from safetensors.torch import load_file, save_file
 
 import child_agent as ca
 import child_mixed as mixed
-from child_world import DIM, N, World
+from child_world import DIM, N, Trip, World
 from childhood import clock
 
 STUDY = Path(__file__).resolve().parents[1] / "childhood"
@@ -65,6 +65,28 @@ def checked_load(folder, entry, device):
     if path.stat().st_size != entry["file_bytes"] or digest(path) != entry["sha256"]:
         raise ValueError(f"Invalid checkpoint {path}")
     return load_file(path, device=str(device))
+
+
+def saved_exams(seed, device):
+    """Use the exact held-out trips even when CUDA and CPU sample differently."""
+    folder = STUDY / "eleven" / "exams"
+    catalog = folder / "index.json"
+    if not catalog.exists():
+        return None
+    row = json.loads(catalog.read_text()).get(str(seed))
+    if row is None:
+        return None
+    tensors = checked_load(folder, row, device)
+    trips = {}
+    for name in ("old", "standard", "reversed"):
+        prefix = name + "."
+        fields = {}
+        for key, value in tensors.items():
+            if key.startswith(prefix):
+                k = key.removeprefix(prefix)
+                fields[k] = value.bool() if k == "active" else value.long()
+        trips[name] = Trip(**fields, distance=row["distance"])
+    return trips
 
 
 def key(width, seed):
@@ -123,6 +145,9 @@ def build(folder, device, widths, seeds):
                 continue
             if draws is None:
                 draws = mixed.Draws(world, rules(seed, device), seed)
+                exams = saved_exams(seed, device)
+                if exams is not None:
+                    draws.test = exams["old"]
             if width not in warmed:
                 train(world, draws, width, seed, 2)
                 warmed.add(width)

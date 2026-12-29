@@ -59,6 +59,8 @@ Each stage index records seeds, parent file hashes, exact file sizes, device, so
 
 The earlier study archived evaluation scores for joint training. We rebuilt the 48 bases once using the same recipe and seeds. Forty matched every old town score exactly. The other eight differed on retraining. Every new comparison uses its own saved starting policy and the same test trips for before and after. All saved models passed reload checks on the original GPU.
 
+CPU and CUDA can generate different trips from the same seed. We [saved the exact test inputs](exams/index.json) from the original device for all 24 seeds. The scorer loads these trips independently of the training and validation samplers. Replaying all 864 policy evaluations on the archived trips reproduced the original GPU scores.
+
 ## Reuse a model
 
 From the [reinforcement-learning directory](../../#quick-start), use a CUDA-enabled PyTorch installation. To try a different sleep length on the small model, reuse its existing cue memory. This command skips all PPO training.

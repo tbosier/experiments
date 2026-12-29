@@ -85,9 +85,14 @@ class Practice:
 class Exam:
     """Only for scoring already selected weights. Never passed to either learner."""
 
-    def __init__(self, world, seed, variant):
+    def __init__(self, world, seed, variant, *, archived=True):
         self.world = world
         dev = world.device
+        cases = cache.saved_exams(seed, dev) if archived else None
+        if cases is not None:
+            self.old = cases["old"]
+            self.new = cases[variant]
+            return
         self.old = world.draw(
             torch.arange(N, device=dev),
             cache.rules(seed, dev).expand(N, -1),
