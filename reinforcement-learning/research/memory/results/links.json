@@ -1,0 +1,8 @@
+{
+  "warmup_s": 2.4762478040065616,
+  "total_s": 13.628945720032789,
+  "device": "NVIDIA GeForce RTX 5090",
+  "torch": "2.14.1+cu130",
+  "training_updates": 128,
+  "batch": 256
+}

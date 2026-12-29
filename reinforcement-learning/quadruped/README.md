@@ -45,4 +45,6 @@ We then hid the side. At a scheduled check the robot flexes both front knees and
 
 Each row uses the same 3,072 fresh starts across six seeds. Both commands fit inside the five-second budget. The comparison robot in the replay falls at 1.43 m. The robot that uses the response walks 4.69 m. [Inspect the results for healthy, left and right knees](diagnosis.csv).
 
-**The check time and the reflection rule were supplied by us.** The controller gets no fault flag. We know the robot is symmetric and scheduled a check precisely when the failure could occur. Recognizing an unexpected failure without an alarm remains open. This is a simplified game with collision at the feet and trunk. The leg links can pass through terrain. These scores say nothing about hardware reliability.
+**[Follow-up with no scheduled alarm](unscheduled/)** used recent motion to detect a surprise failure. A passive detector raised right-side walking success from 7.16% to 88.90%.
+
+**The check time and the reflection rule were supplied by us in the original experiment.** The controller gets no fault flag. We know the robot is symmetric and scheduled a check precisely when the failure could occur. The follow-up retains the reflection rule and removes the scheduled test time. This is a simplified game with collision at the feet and trunk. The leg links can pass through terrain. These scores say nothing about hardware reliability.

@@ -14,6 +14,8 @@ Did that practice help the model [learn *War and Peace*](llm-compression/book/)?
 
 Why should an agent start over every time the world changes? [Our research plan](reinforcement-learning/research/) follows that question from a single dispenser button to a two-legged robot bringing someone water.
 
+**[Can experience travel?](reinforcement-learning/research/RESULTS.md)** We tested 576 simulated drivers, a robot reaching beyond its practice area, and a memory that connects devices to their parts. [See every gate](reinforcement-learning/research/driving/gates/) or [download the interactive results](https://github.com/tbosier/experiments/releases/download/rl-transfer-lab-v1/tournament.html).
+
 **[Walking with a failed knee](reinforcement-learning/quadruped/)** tests how much earlier practice is worth. Across six new seeds a short lesson on varied ground brought total training from 4.87 s to 2.90 s. A separate two-command knee check let a left-knee specialist switch sides mid-stride. [Replay the same failure with and without using the response](https://github.com/tbosier/experiments/releases/download/rl-walking-v1/walk.html).
 
 **[LunarLander in wind](reinforcement-learning/lander/reliability/)** compares six frozen pilots across 54,656 development and test flights. Accounting for drift and rotation improved landings in wind from 52.6% to 64.8%. [See the impacts, exits, timeouts and costs](reinforcement-learning/lander/reliability/REPORT.md).

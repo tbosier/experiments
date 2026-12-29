@@ -87,6 +87,8 @@ jobs:
           for file in REPORT.md scores.csv; do
             diff -u "lander/reliability/$file" "runs/reports/lander/reliability/$file"
           done
+      - name: Audit steering gates, Stretch, walking, memory and dispenser records
+        run: bash research/verify.sh
       - name: Check language-model compression and rebuild WikiText and novel reports
         working-directory: llm-compression
         run: |

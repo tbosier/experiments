@@ -1,0 +1,7 @@
+# Paired dispenser decisions
+
+Development seeds 21–23 reached the proposed 90% success gate by checking on every attempt. Keep that metric in the curves. Require **at least 95% success and at most 35% extra releases together** for the primary comparison. Freeze this before seeds 110–121. Validate every four updates including zero on 256 cases. Report at first pass or 128 updates with failure flagged, then test 512 independent cases per family. Report both initial and final performance.
+
+One trial is one high-level decision. Each method gets 1,024 simulated outcomes per update. Count a check as extra work by also reporting check rates. Pretrain for 32 updates on different gaps and a different correlation between markings and sensor. Compare ordinary PPO, all four actions evaluated with shared disturbances, and the same four actions with independently resampled disturbances. Compare transfer of the shared actor and value network, resetting Adam. The handheld controller for an early test and top-up is given to every method. No raw motor learning or liquid physics is implied. In the marked replacement stress test only, the calibrated sign is secretly inverted.
+
+Keep 12 seed pairs independent. Report failures, training time including and excluding the lesson, selection time, selected actor size, initial performance, retention and new layouts. The learned choice is worthwhile only if it offers something over the simple expected-cost rule.

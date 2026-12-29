@@ -1,0 +1,10 @@
+{
+  "gpu": "NVIDIA GeForce RTX 5090",
+  "torch": "2.14.1+cu130",
+  "setup_s": 1.226219865027815,
+  "total_s": 2.381088421039749,
+  "lifetimes": 1024,
+  "visits": 12,
+  "seeds": 12,
+  "bytes": 6502592
+}

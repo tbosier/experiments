@@ -2,6 +2,8 @@
 
 **Yes for a first mobile manipulation experiment.** Stretch 3 has a wheeled base and a gripper. This lets us study whether a robot can park in a useful pose, grasp an object and move it through an unfamiliar room before we add the difficulty of balancing on two legs. The [v0.5 release](https://forum.hello-robot.com/t/stretch-mujoco-v0-5-release/1344) supports depth and color cameras, lidar and randomized RoboCasa kitchens.
 
+The [first learning test](stretch/) now includes six paired training seeds, saved actors and a proportional control comparison. This page describes the earlier compatibility check.
+
 ## What ran on the 5090
 
 We ran [the table scene](https://github.com/hello-robot/stretch_mujoco/blob/c78d6a1cd79bb5ead1b679610299563c1a91124a/stretch_mujoco/models/scene.xml) with a dock, a box and a cylinder. MuJoCo 4.2.0 rejected the default robot because the mesh volume of `base_link_2` was too small. We used the vendor's [alternate XML](https://github.com/hello-robot/stretch_mujoco/blob/c78d6a1cd79bb5ead1b679610299563c1a91124a/stretch_mujoco/models/stretch_mj_3.3.0.xml) with the same scene and stepped it directly in MuJoCo Warp. The only change to the scene was the choice of robot file, in memory.

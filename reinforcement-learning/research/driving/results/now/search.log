@@ -1,0 +1,15 @@
+0 generation 0 0.845526 +(+(td zero) zero) 0.137848 s
+tuned,0.843381,0.4,0,+(+(td zero) zero),4,0,0,0,9,0,10,9
+1 generation 5 0.863219 *(-(inv_sqrt_n prev) td) 1.85916 s
+1 generation 11 0.868089 -(td inv_sqrt_n) 3.18148 s
+1 generation 17 0.868133 *(td inv_sqrt_n) 4.50438 s
+1 generation 23 0.876145 *(td inv_sqrt_n) 5.82278 s
+1 generation 29 0.876145 *(td inv_sqrt_n) 7.14103 s
+1 generation 35 0.876145 *(td inv_sqrt_n) 8.45082 s
+1 generation 41 0.876145 *(td inv_sqrt_n) 9.7668 s
+1 generation 47 0.876145 *(td inv_sqrt_n) 11.0835 s
+discovered,0.877351,0.85,0,*(td inv_sqrt_n),6,0,1,8,6,2,0,7
+2 generation 0 0.876145 *(td inv_sqrt_n) 11.4579 s
+decay,0.877351,0.85,0,*(td inv_sqrt_n),6,0,0,0,9,2,0,7
+Total benchmark time including evaluation and output 0.406955 s
+Total benchmark time including evaluation and output 5.54087 s

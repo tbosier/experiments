@@ -1,0 +1,8 @@
+sanity 576 entered, 576 passed, elapsed 0.00487983 s
+basic 576 entered, 431 passed, elapsed 0.0664839 s
+unfamiliar 431 entered, 423 passed, elapsed 0.121096 s
+practice 423 entered, 285 passed, elapsed 0.366263 s
+retention 285 entered, 254 passed, elapsed 0.536735 s
+reversed 254 entered, 229 passed, elapsed 0.732889 s
+audit 229 entered, 207 passed, elapsed 1.98542 s
+Finalists 207. Total 1.98547 seconds, 4 workers

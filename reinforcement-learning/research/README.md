@@ -2,7 +2,9 @@
 
 Imagine asking for water in a kitchen the robot has never seen. It can already walk, pick things up and pour. What would convince us it learned something **during this particular trip** that makes a different kitchen easier tomorrow?
 
-We want a robot that can use familiar skills immediately, investigate a change when the answer affects its next move, and decide what to remember afterwards. This is a research plan. The only new measurements here are checks of the available physics scenes. The dispenser calculation below is an exact toy example.
+We want a robot that can use familiar skills immediately, investigate a change when the answer affects its next move, and decide what to remember afterwards. Below is the original research plan and its exact toy example.
+
+**[First results](RESULTS.md)** cover a [576-design steering tournament](driving/gates/), [PPO transfer on Stretch](stretch/), [unscheduled knee failures](../quadruped/unscheduled/), [dispenser training](transfer/) and [linked memories and sleep](memory/). [Filter the offline leaderboard](https://github.com/tbosier/experiments/releases/download/rl-transfer-lab-v1/tournament.html).
 
 [First experiment](PROTOCOL.md) · [Download interactive example](https://github.com/tbosier/experiments/releases/download/rl-research-plan-v1/pour.html) · [Related work](RELATED.md) · [Simulation and hardware](HARDWARE.md)
 

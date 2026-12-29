@@ -1,0 +1,96 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 424" width="1060" height="424">
+<title>Stretch 3 reaching in MuJoCo Warp</title>
+<rect width="1060" height="424" rx="12" fill="#fcfbf7"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#1e293b">
+<text x="28" y="34" font-size="20" font-weight="700" text-anchor="start" fill="#1e293b">How much practice did it take?</text>
+<text x="28" y="58" font-size="14" font-weight="400" text-anchor="start" fill="#1e293b">Mean validation success (%)</text>
+<polyline points="68.00,344.00 488.00,344.00" stroke="#d6dcd9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<text x="56" y="349" font-size="13" font-weight="400" text-anchor="end" fill="#1e293b">0</text>
+<polyline points="68.00,293.00 488.00,293.00" stroke="#d6dcd9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<text x="56" y="298" font-size="13" font-weight="400" text-anchor="end" fill="#1e293b">25</text>
+<polyline points="68.00,242.00 488.00,242.00" stroke="#d6dcd9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<text x="56" y="247" font-size="13" font-weight="400" text-anchor="end" fill="#1e293b">50</text>
+<polyline points="68.00,191.00 488.00,191.00" stroke="#d6dcd9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<text x="56" y="196" font-size="13" font-weight="400" text-anchor="end" fill="#1e293b">75</text>
+<polyline points="68.00,140.00 488.00,140.00" stroke="#d6dcd9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<text x="56" y="145" font-size="13" font-weight="400" text-anchor="end" fill="#1e293b">100</text>
+<text x="68.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">0</text>
+<text x="138.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">8</text>
+<text x="208.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">16</text>
+<text x="278.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">24</text>
+<text x="348.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">32</text>
+<text x="418.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">40</text>
+<text x="488.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">48</text>
+<text x="278" y="403" font-size="15" font-weight="600" text-anchor="middle" fill="#1e293b">Total PPO updates, including the lesson</text>
+<polyline points="40.00,86.00 64.00,86.00" stroke="#bf472d" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<text x="71" y="91" font-size="13" font-weight="600" text-anchor="start" fill="#bf472d">Fresh PPO, longer follow-up</text>
+<polyline points="40.00,110.00 64.00,110.00" stroke="#007469" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<text x="71" y="115" font-size="13" font-weight="600" text-anchor="start" fill="#007469">Eight near-target updates, then far targets</text>
+<polyline points="68.00,160.40 488.00,160.40" stroke="#94a3b8" stroke-width="1.4" stroke-linejoin="round" stroke-dasharray="4 5" fill="none"/>
+<text x="488" y="179" font-size="12" font-weight="500" text-anchor="end" fill="#526073">90% check</text>
+<polyline points="68.00,344.00 85.50,344.00 103.00,344.00 120.50,344.00 138.00,344.00 155.50,344.00 173.00,344.00 190.50,344.00 208.00,344.00 225.50,344.00 243.00,336.83 260.50,296.98 278.00,245.19 295.50,195.25 313.00,155.94 330.50,144.25 348.00,140.00 365.50,140.00 383.00,140.00 400.50,140.00 418.00,140.00 435.50,140.00 453.00,140.00 470.50,140.00 488.00,140.00" stroke="#bf472d" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<circle cx="68.00" cy="344.00" r="3" fill="#bf472d"/>
+<circle cx="85.50" cy="344.00" r="3" fill="#bf472d"/>
+<circle cx="103.00" cy="344.00" r="3" fill="#bf472d"/>
+<circle cx="120.50" cy="344.00" r="3" fill="#bf472d"/>
+<circle cx="138.00" cy="344.00" r="3" fill="#bf472d"/>
+<circle cx="155.50" cy="344.00" r="3" fill="#bf472d"/>
+<circle cx="173.00" cy="344.00" r="3" fill="#bf472d"/>
+<circle cx="190.50" cy="344.00" r="3" fill="#bf472d"/>
+<circle cx="208.00" cy="344.00" r="3" fill="#bf472d"/>
+<circle cx="225.50" cy="344.00" r="3" fill="#bf472d"/>
+<circle cx="243.00" cy="336.83" r="3" fill="#bf472d"/>
+<circle cx="260.50" cy="296.98" r="3" fill="#bf472d"/>
+<circle cx="278.00" cy="245.19" r="3" fill="#bf472d"/>
+<circle cx="295.50" cy="195.25" r="3" fill="#bf472d"/>
+<circle cx="313.00" cy="155.94" r="3" fill="#bf472d"/>
+<circle cx="330.50" cy="144.25" r="3" fill="#bf472d"/>
+<circle cx="348.00" cy="140.00" r="3" fill="#bf472d"/>
+<circle cx="365.50" cy="140.00" r="3" fill="#bf472d"/>
+<circle cx="383.00" cy="140.00" r="3" fill="#bf472d"/>
+<circle cx="400.50" cy="140.00" r="3" fill="#bf472d"/>
+<circle cx="418.00" cy="140.00" r="3" fill="#bf472d"/>
+<circle cx="435.50" cy="140.00" r="3" fill="#bf472d"/>
+<circle cx="453.00" cy="140.00" r="3" fill="#bf472d"/>
+<circle cx="470.50" cy="140.00" r="3" fill="#bf472d"/>
+<circle cx="488.00" cy="140.00" r="3" fill="#bf472d"/>
+<polyline points="138.00,213.58 155.50,179.31 173.00,148.77 190.50,140.00 208.00,140.00" stroke="#007469" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<circle cx="138.00" cy="213.58" r="3" fill="#007469"/>
+<circle cx="155.50" cy="179.31" r="3" fill="#007469"/>
+<circle cx="173.00" cy="148.77" r="3" fill="#007469"/>
+<circle cx="190.50" cy="140.00" r="3" fill="#007469"/>
+<circle cx="208.00" cy="140.00" r="3" fill="#007469"/>
+<text x="555" y="34" font-size="20" font-weight="700" text-anchor="start" fill="#1e293b">How close did the gripper get?</text>
+<text x="555" y="58" font-size="14" font-weight="400" text-anchor="start" fill="#1e293b">Mean 3-D error on held-out far targets (cm)</text>
+<polyline points="595.00,344.00 1015.00,344.00" stroke="#d6dcd9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<text x="583" y="349" font-size="13" font-weight="400" text-anchor="end" fill="#1e293b">0</text>
+<polyline points="595.00,293.00 1015.00,293.00" stroke="#d6dcd9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<text x="583" y="298" font-size="13" font-weight="400" text-anchor="end" fill="#1e293b">5</text>
+<polyline points="595.00,242.00 1015.00,242.00" stroke="#d6dcd9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<text x="583" y="247" font-size="13" font-weight="400" text-anchor="end" fill="#1e293b">10</text>
+<polyline points="595.00,191.00 1015.00,191.00" stroke="#d6dcd9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<text x="583" y="196" font-size="13" font-weight="400" text-anchor="end" fill="#1e293b">15</text>
+<polyline points="595.00,140.00 1015.00,140.00" stroke="#d6dcd9" stroke-width="1" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<text x="583" y="145" font-size="13" font-weight="400" text-anchor="end" fill="#1e293b">20</text>
+<text x="595.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">0</text>
+<text x="655.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">0.2</text>
+<text x="715.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">0.4</text>
+<text x="775.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">0.6</text>
+<text x="835.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">0.8</text>
+<text x="895.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">1</text>
+<text x="955.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">1.2</text>
+<text x="1015.0" y="369" font-size="13" font-weight="400" text-anchor="middle" fill="#1e293b">1.4</text>
+<text x="805" y="403" font-size="15" font-weight="600" text-anchor="middle" fill="#1e293b">Seconds of simulated time</text>
+<polyline points="555.00,86.00 579.00,86.00" stroke="#bf472d" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<text x="586" y="91" font-size="13" font-weight="600" text-anchor="start" fill="#bf472d">Fresh PPO, 16 updates</text>
+<polyline points="555.00,110.00 579.00,110.00" stroke="#007469" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<text x="586" y="115" font-size="13" font-weight="600" text-anchor="start" fill="#007469">Lesson + 8 updates</text>
+<polyline points="805.00,86.00 829.00,86.00" stroke="#594fbb" stroke-width="3" stroke-linejoin="round" stroke-dasharray="6 4" fill="none"/>
+<text x="836" y="91" font-size="13" font-weight="600" text-anchor="start" fill="#594fbb">Lesson alone</text>
+<polyline points="805.00,110.00 829.00,110.00" stroke="#202d43" stroke-width="3" stroke-linejoin="round" stroke-dasharray="2 4" fill="none"/>
+<text x="836" y="115" font-size="13" font-weight="600" text-anchor="start" fill="#202d43">Proportional control</text>
+<polyline points="595.00,148.45 625.00,157.01 655.00,170.45 685.00,183.35 715.00,195.51 745.00,206.90 775.00,217.50 805.00,227.29 835.00,236.28 865.00,244.52 895.00,252.03 925.00,258.87 955.00,265.08 985.00,270.71 1015.00,275.81" stroke="#bf472d" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<polyline points="595.00,148.45 625.00,163.84 655.00,188.81 685.00,212.89 715.00,235.47 745.00,256.03 775.00,274.06 805.00,289.14 835.00,301.13 865.00,310.23 895.00,317.00 925.00,322.04 955.00,325.84 985.00,328.73 1015.00,330.93" stroke="#594fbb" stroke-width="3" stroke-linejoin="round" stroke-dasharray="6 4" fill="none"/>
+<polyline points="595.00,148.45 625.00,165.94 655.00,194.52 685.00,222.33 715.00,248.59 745.00,272.43 775.00,292.81 805.00,308.75 835.00,319.93 865.00,327.11 895.00,331.60 925.00,334.44 955.00,336.22 985.00,337.31 1015.00,337.96" stroke="#007469" stroke-width="3" stroke-linejoin="round" stroke-dasharray="none" fill="none"/>
+<polyline points="595.00,148.45 625.00,169.61 655.00,204.29 685.00,237.63 715.00,268.06 745.00,293.67 775.00,312.64 805.00,324.54 835.00,330.98 865.00,334.47 895.00,336.56 925.00,337.85 955.00,338.66 985.00,339.18 1015.00,339.51" stroke="#202d43" stroke-width="3" stroke-linejoin="round" stroke-dasharray="2 4" fill="none"/>
+</g></svg>
