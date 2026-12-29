@@ -1,0 +1,17 @@
+# Cost of learning a new dispatch simulation
+
+The four feasibility seeds 1701–1704 are excluded. In an initial pilot, separately educated components already solved a four-drop game together. The main task adds a new control decision about whether to visit the pickup location or the remembered destination. A second pilot checked the new task. These pilots informed the 512-update cap, 48-update navigation lesson and 90% criterion. The following comparisons precede the 16 main seeds.
+
+## Conditions
+
+Use seeds 801–816 from the [delayed recall study](../delayed-recall/). Each gets a new navigator and the same four-note Transformer architecture. Five initializations are compared on an eight-stop freight game. Scratch starts every weight fresh. Reader imports the exact eight-turn note reader trained in the earlier study. Navigation imports a navigator trained to reach a single visible dock. Both combines those two sets of weights. Frozen uses the imported reader and a fresh navigator and keeps the reader unchanged. The other groups allow all parameters to change. Never carry optimizer or episode state between tasks.
+
+Test four-drop routes without pickups on the four unfrozen conditions as a simpler control, capped at 192 updates. Repeat the eight-stop task without distance rewards or a time penalty using scratch, reader, frozen and both, capped at 512 updates. All conditions pay for prior practice when reporting total cost. Archived reader cost is its original, full 256-update training run. The same seeds, assignment streams and per-tick action noise are paired within each game. Actual episodes diverge after policies act. Rotate run order by group. Use the saved policies directly without new demonstrations.
+
+## Measures
+
+The primary comparison is reader versus scratch on the eight-stop game with distance feedback. Charge through the second consecutive validation check at 90% or better, testing from zero every 16 updates. Charge misses the full cap. Report attainment alongside the capped mean and conditional results where both pass. Emphasize new-game and all-in actions and synchronized training time. Each update collects 8,192 real transitions. Time four independent policies in parallel, excluding compilation, evaluation and saves. Run all trials to their caps. No decisions from a test layout select weights.
+
+Record before-training, selected and final success on 4,096 held-out layouts. Also compute success throughout training, route length relative to the shortest solution, collisions, and performance on the original lookup task. Use paired seed bootstrap intervals for the differences. Counts of episodes are not independent training replicates. Validation and test share their respective layouts and action noise across arms. Deduplicate the wall openings and unordered delivery coordinates jointly across splits. Check optimal lengths and actual completion with a separate breadth-first solver.
+
+The learned policy can see its location, the two openings, valid directions, encoded customer notes and the current request. Every condition has the same interface connecting recall probabilities to features of the four potential docks. The eight-stop model also sees the current pickup coordinates and whether the vehicle needs to load. No rule selects a driving direction or switches the policy's target for it. Training with progress feedback uses true remaining distance to the next required stop. That distance is absent from the policy inputs.
