@@ -36,6 +36,8 @@ OPENBLAS_NUM_THREADS=1 OMP_NUM_THREADS=1 python check_scenes.py
 
 The test reads models from installed packages. No third-party robot assets are bundled here. The [MuJoCo Warp API](https://mujoco.readthedocs.io/en/stable/mjwarp/api.html) exposes GPU model and simulation data.
 
+**Follow-up with Stretch 3.** [The CUDA check](STRETCH.md) ran 128 copies of Hello Robot's table scene. The base, lift and gripper responded to commands. This gives us a way to study navigation and arm coordination before adding biped balance. The full kitchen and camera pipeline still needs a separate evaluation.
+
 **Additional setup.** The [RUABench download instructions](https://ruabench.github.io/docs/installation.html) require an Isaac environment and separate scene assets. We have not run it. The first integration test should confirm that the local GPU can load F-DEV-01 in isolation and read its score. Keep its official evaluation separate from the simpler dispenser experiment. A whole-body kitchen, fluid model and human handoff are additional work.
 
 ## A shopping shortlist
@@ -50,6 +52,7 @@ USD list prices checked 29 December 2026. Options, assembly, shipping, duties an
 | [OpenDuck kit listing](https://navbot.com/products/openduck-mini-desktop-reinforcement-learning-robot-kit?variant=44908708790342) | $599 | Verify exact model compatibility before paying. The vendor advertises 16 actuated joints. Require the matching model, motor mapping and supported runtime. |
 | [Hiwonder TonyPi](https://www.hiwonder.com/products/tonypi) or [AiNex](https://www.hiwonder.com/products/ainex) | $599.99 or $729.99 displayed | Educational humanoids. AiNex advertises ROS, Python and a Pi. Confirm whether the quoted kit includes the desired hands, usable sensor feedback and direct joint control. A programmable gait sequence does not establish access for learned balance control. |
 | [Unitree R1 Air and R1](https://www.unitree.com/R1/) | $4,900 and $5,900 | Treat the developer version and useful hands as separate procurement questions. [Unitree directs programming and SDK users to EDU sales](https://shop.unitree.com/products/unitree-r1). We have no confirmed price for an appropriate full research system. |
+| [Hello Robot Stretch 4](https://hello-robot.com/purchase/) | $29,950 | Mobile manipulator on wheels. The [v0.5 simulator](https://forum.hello-robot.com/t/stretch-mujoco-v0-5-release/1344) models the earlier Stretch 3. We can run that simulation without purchasing hardware. |
 
 If the main interest is locomotion, rehearse the target biped in its own simulator and verify the runtime before buying. If the main interest is getting water, start with the arm and empty lightweight cups. A wheeled base can isolate navigation and arm coordination before adding balance. No small robot in this table is a demonstrated kitchen-to-person water service.
 
