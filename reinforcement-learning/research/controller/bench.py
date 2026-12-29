@@ -14,6 +14,7 @@ from pathlib import Path
 import numpy as np
 from belief import Belief, diagnostic_filters
 from sign import SIDE, SWAP, Wiring, diagnostic
+from single import Single
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "lander/reliability"))
 from flights import NORMAL, engine, load_pilots, make
@@ -56,6 +57,8 @@ BATCH = 64
 
 
 def policy(n, arm):
+    if arm in ("repeat", "feasible"):
+        return Single(n, arm)
     return Belief(n, arm) if arm in ("hmm", "imm") else Wiring(n, arm)
 
 
@@ -233,6 +236,15 @@ def schedule(stage, root, winner):
     elif stage == "dev":
         designs = [(WORLDS[:5], ["drift", "known", "three", "best", "vote"], 96)]
         base = 173000000
+    elif stage == "pair":
+        designs = [(WORLDS[:5], [winner], 96)]
+        base = 173000000
+    elif stage == "fresh":
+        designs = [
+            (WORLDS[:2], ["three", winner], 512),
+            (("home", "wind", "late"), ["three", winner], 128),
+        ]
+        base = 177000000
     elif stage == "filters":
         designs = [(WORLDS[:5], ["hmm", "imm"], 96)]
         base = 173000000
@@ -280,14 +292,27 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument(
         "stage",
-        choices=["screen", "dev", "test", "context", "filters", "confirm", "transfer"],
+        choices=[
+            "screen",
+            "dev",
+            "test",
+            "context",
+            "filters",
+            "confirm",
+            "transfer",
+            "pair",
+            "fresh",
+        ],
     )
     parser.add_argument(
         "--root", type=Path, default=Path("../../lander/adaptation/results")
     )
     parser.add_argument("--out", type=Path, default=Path("runs/a"))
     parser.add_argument("--workers", type=int, default=4)
-    parser.add_argument("--winner", choices=["three", "best", "vote", "hmm", "imm"])
+    parser.add_argument(
+        "--winner",
+        choices=["three", "best", "vote", "hmm", "imm", "repeat", "feasible"],
+    )
     args = parser.parse_args()
     out = args.out
     out.mkdir(exist_ok=True, parents=True)
@@ -296,6 +321,8 @@ def main():
         raise FileExistsError(prefix)
     if args.stage == "test" and args.winner is None:
         parser.error("specify the qualifying controller")
+    if args.stage in ("pair", "fresh") and args.winner not in ("repeat", "feasible"):
+        parser.error("specify a passing first-response rule")
     if args.stage in ("confirm", "transfer") and args.winner not in ("hmm", "imm"):
         parser.error("specify the qualifying filter")
     checks = diagnostic() + "; " + diagnostic_filters()
@@ -310,7 +337,7 @@ def main():
         "winner": args.winner,
         "source": {
             f: hashlib.sha256(Path(f).read_bytes()).hexdigest()
-            for f in ("bench.py", "sign.py", "belief.py")
+            for f in ("bench.py", "sign.py", "belief.py", "single.py")
         },
     }
     if args.stage in ("context", "transfer"):

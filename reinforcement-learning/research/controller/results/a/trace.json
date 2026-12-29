@@ -1,0 +1,53 @@
+{
+ "episodes": 2688,
+ "actions": 614815,
+ "increments": 420466,
+ "pick": "repeat",
+ "repeat": {
+  "reverse": {
+   "n": 576,
+   "early": 0,
+   "miss": 80,
+   "median": 4.5
+  },
+  "combined": {
+   "n": 576,
+   "early": 0,
+   "miss": 8,
+   "median": 5.0
+  },
+  "wind": {
+   "n": 768,
+   "false": 0
+  },
+  "late": {
+   "n": 768,
+   "false": 0
+  },
+  "pass": true
+ },
+ "feasible": {
+  "reverse": {
+   "n": 576,
+   "early": 1,
+   "miss": 5,
+   "median": 3.0
+  },
+  "combined": {
+   "n": 576,
+   "early": 4,
+   "miss": 4,
+   "median": 3.0
+  },
+  "wind": {
+   "n": 768,
+   "false": 7
+  },
+  "late": {
+   "n": 768,
+   "false": 4
+  },
+  "pass": false
+ },
+ "seconds": 3.6038696250179783
+}
