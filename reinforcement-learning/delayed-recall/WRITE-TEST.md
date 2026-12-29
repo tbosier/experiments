@@ -1,0 +1,9 @@
+# Can we decide which four bytes to keep?
+
+An exploratory follow-up specified after training. The comparison in [PLAN.md](PLAN.md) gives the four-note policy an explicit rule for what goes into memory. Here we derive a rule from the **full-history Transformer trained directly at 100**, using all 16 seeds. No new training. We leave the readout unchanged across four conditions.
+
+Randomly interleave the four notes and 100 road signs before a query. Each note and road sign is a byte. The customer is hidden during writing. Shuffle using the same permutation for each quartet of matched tests. The one-layer attention reader has no position encodings, so the complete set of tokens is unchanged. This is an isolated memory test. The task here is to answer at the end, without scoring driving.
+
+For each of the four **possible** customers and each head, compute its attention distribution over one copy of each possible observation token and the question itself. Take each token's maximum normalized attention over queries and heads and rank all 20 tokens. This 20-byte lookup table depends only on model weights and the possible questions. It gives no privileged access to the next question. Keep the four highest ranked arrivals, allowing duplicates. Ties favor earlier arrivals. Compare with the same rule compiled from the initial random network, the last four arrivals and explicitly storing the four notes. Use the same **trained** reader in every case.
+
+Write each memory to disk. In a separate process read only those four bytes and the final question per decision. Score using matched action noise. Measure delivery success and how many notes survived. Report the learned ranking's performance as measured, including any cases where a common road sign displaces useful facts. There is no claim that PPO learned an autonomous write policy. The reduction to a fixed ranking and the four-slot budget are experimental choices.
