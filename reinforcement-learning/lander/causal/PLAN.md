@@ -1,0 +1,14 @@
+# Do estimated engine effects improve PPO?
+
+Run the four primary conditions on the actual discrete Gymnasium LunarLander-v3 game. Use the six matched seeds 41–46, the same 16 training lanes, the original curriculum, the two 16-start validation sets and the 50-start test set of [the prior benchmark](../return/DESIGN.md). Both validation averages must reach 200 at the same checkpoint. Check from zero every eight 4,096-action updates. Count misses at the 120-update cap and show the pass counts. Score test episodes only after selecting a policy.
+
+1. Scratch PPO. Reuse the saved runs with the same initialization, action stream, validation, test and optimizer settings.
+2. Scratch PPO with a fitted action-effect model.
+3. Plain PPO lessons followed by plain PPO.
+4. Action-effect lessons followed by action-effect PPO.
+
+Cross the lesson types with the opposite adaptation type as secondary controls. Where a trained starting policy passes by itself, both adaptation types have identical outcomes and no updates. Reuse that evaluation. Train both sets of lessons anew on CUDA with identical initial weights, reset tapes and action noise within seed. Keep the saved steering and throttle objectives, 24 updates of 2,048 actions per specialist, masks, and block-diagonal fusion. Both landing learners get fresh optimizers and critics. Check isolated practice every four updates on a fixed batch of starts. Record how soon each method recovers 90% of the improvement from the untrained to the final ordinary specialist, by lesson and seed. Also evaluate the fused pilot after 12 updates per skill on the test starts as a diagnostic only. Never select a policy on that test.
+
+The intervention estimator compares the randomized controls with coast in the pre-action, airborne part of a rollout. Use the known action probabilities to residualize the treatments. Use separate environment folds to estimate physical contrasts and the dependence of advantage on those contrasts. Use a clipped, all-action control variate in PPO. No counterfactual calls to Box2D, demonstrations or access to alternative outcomes. This is one specific causal estimator. It uses the randomized treatment mechanism and a specified set of physical outcomes. It does not discover the dynamics graph.
+
+Measure new and total actions, PPO updates, learning seconds, validation seconds, success and held-out return. Lesson updates contain half the actions of landing updates. Report training costs separately from checks and setup. Compare paired seeds, including conditional times for joint passes. Timing comparisons against historical scratch PPO may reflect differences in system load. The primary effect is the change in total actions between the two complete curricula. Given the small sample and previously high zero-step success, treat this as an exploratory experiment.
