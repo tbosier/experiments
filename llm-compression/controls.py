@@ -32,6 +32,36 @@ class LowRank(nn.Module):
         return self.layer(x) + 2 * F.linear(F.linear(x, self.down), self.up)
 
 
+@torch.no_grad()
+def attach(net, params, initial=None):
+    """Use the same rank and scale for a new patch or a stored pair of factors."""
+    torch.manual_seed(592)
+    updates = {}
+    for name in params:
+        key = name.removesuffix(".weight")
+        wrapper = LowRank(net.get_submodule(key))
+        if initial is not None:
+            wrapper.up.copy_(initial[name + ".a"].to(wrapper.up) * 0.5)
+            wrapper.down.copy_(initial[name + ".b"])
+        net.set_submodule(key, wrapper)
+        updates[name + ".a"] = wrapper.up
+        updates[name + ".b"] = wrapper.down
+    return updates
+
+
+@torch.no_grad()
+def fold(net, params, updates, base, dest):
+    patch = {
+        k: (p * (2 if k.endswith(".a") else 1)).half().cpu() for k, p in updates.items()
+    }
+    for name in params:
+        key = name.removesuffix(".weight")
+        net.set_submodule(key, net.get_submodule(key).layer)
+    save_file(patch, dest)
+    apply_patch(params, base, load_file(dest))
+    return sum(v.nbytes for v in patch.values())
+
+
 def direct(out, work, device, stream=False):
     net, params, tok = load("135M", device)
     base = {k: p.detach().clone() for k, p in params.items()}
@@ -41,24 +71,9 @@ def direct(out, work, device, stream=False):
 
         parts, _ = divide(x)
         x = torch.cat(parts)
-    torch.manual_seed(592)
-    updates = {}
-    for name in params:
-        key = name.removesuffix(".weight")
-        wrapper = LowRank(net.get_submodule(key))
-        net.set_submodule(key, wrapper)
-        updates[name + ".a"] = wrapper.up
-        updates[name + ".b"] = wrapper.down
+    updates = attach(net, params)
     history, elapsed = fit(net, x, updates, None if stream else 73, 2e-4)
-    patch = {
-        k: (p * (2 if k.endswith(".a") else 1)).half().cpu() for k, p in updates.items()
-    }
-    for name in params:
-        key = name.removesuffix(".weight")
-        net.set_submodule(key, net.get_submodule(key).layer)
-    dest = work / "direct-r4.safetensors"
-    save_file(patch, dest)
-    apply_patch(params, base, load_file(dest))
+    size = fold(net, params, updates, base, work / "direct-r4.safetensors")
     test = score(net, corpus(tok, "test", device))
     if stream:
         printscore("Stream direct", test)
@@ -68,7 +83,7 @@ def direct(out, work, device, stream=False):
             loss=history,
             training_s=elapsed,
             packing_s=0.0,
-            storage=sum(v.nbytes for v in patch.values()),
+            storage=size,
         )
         return
     validation = score(net, corpus(tok, "validation", device))
@@ -79,7 +94,7 @@ def direct(out, work, device, stream=False):
         seconds=elapsed,
         scores=test,
         validation=validation,
-        bytes=sum(v.nbytes for v in patch.values()),
+        bytes=size,
     )
 
 

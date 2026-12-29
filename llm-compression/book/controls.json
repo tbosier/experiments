@@ -1,0 +1,9 @@
+{
+  "arms": [
+    "roll-reset",
+    "roll-split",
+    "base-direct",
+    "roll-direct"
+  ],
+  "direct_lr": 0.0002
+}

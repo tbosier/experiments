@@ -1,0 +1,40 @@
+{
+  "source": "https://www.gutenberg.org/cache/epub/2600/pg2600.txt",
+  "digest": "ae71ccd8d4d79bb959ead5c71a17d6cbb5b40ed42b6b110d1527ea0213c8bb87",
+  "model": "SmolLM2-135M",
+  "arms": [
+    "base-full",
+    "roll-roll",
+    "full-full",
+    "base-roll",
+    "roll-full",
+    "full-roll"
+  ],
+  "checks": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    48,
+    64,
+    80,
+    96,
+    112,
+    128
+  ],
+  "windows": [
+    2041,
+    273,
+    466
+  ],
+  "window": 256,
+  "batch": 16,
+  "lr": 2e-05,
+  "rank": 4,
+  "compress_every": 16,
+  "torch": "2.14.1+cu130",
+  "device": "NVIDIA GeForce RTX 5090"
+}

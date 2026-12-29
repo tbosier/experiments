@@ -1,13 +1,17 @@
 """Validate the patch algebra and split boundaries with tiny CPU tensors."""
 
+import tempfile
 import unittest
+from pathlib import Path
 
 import numpy as np
 import torch
 
+from book import check_steps
+from book_report import crossing, target_ppl
 from chain import HOLD, PIECES, divide
 from compress import apply_patch, factors
-from controls import LowRank
+from controls import LowRank, attach, fold
 from wiki import losses, restore
 
 
@@ -59,6 +63,35 @@ class Tests(unittest.TestCase):
         with torch.no_grad():
             a.up.normal_()
         torch.testing.assert_close(a(x), x @ (a.layer.weight + 2 * a.up @ a.down).T)
+
+    def test_resume_and_fold_existing_factors(self):
+        model = torch.nn.Sequential(torch.nn.Linear(8, 6, bias=False)).requires_grad_(
+            False
+        )
+        params = dict(model.named_parameters())
+        base = {k: v.detach().clone() for k, v in params.items()}
+        patch = {
+            "0.weight.a": torch.randn(6, 4).half(),
+            "0.weight.b": torch.randn(4, 8).half(),
+        }
+        x = torch.randn(5, 8)
+        a = attach(model, params, patch)
+        self.assertTrue(all(p.requires_grad for p in a.values()))
+        before = model(x)
+        before.sum().backward()
+        self.assertTrue(all(p.grad is not None for p in a.values()))
+        with tempfile.TemporaryDirectory() as d:
+            size = fold(model, params, a, base, Path(d) / "test.safetensors")
+        self.assertEqual(size, 2 * 4 * (8 + 6))
+        torch.testing.assert_close(before, model(x))
+
+    def test_book_steps_and_targets(self):
+        checks = check_steps(128)
+        self.assertEqual([n for n in checks if n % 16 == 0], list(range(0, 129, 16)))
+        self.assertEqual(check_steps(31)[-2:], [16, 31])
+        self.assertAlmostEqual(target_ppl([16.0, 4.0], 0.5), 8.0)
+        self.assertEqual(crossing([0, 16, 32], [16.0, 8.0, 9.0], 8.0), 16)
+        self.assertIsNone(crossing([0, 16, 32], [16.0, 8.0, 9.0], 6.0))
 
     def test_loss_uses_the_next_token(self):
         x = torch.tensor([[0, 1, 0]])

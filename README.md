@@ -6,6 +6,8 @@ Small experiments about questions I keep coming back to. Each folder has the que
 
 Can a model learn from a stream of text while keeping only small changes? I trained on WikiText-2, tested [how small the changes could get](llm-compression/REPORT.md) and compared [eight consecutive updates](llm-compression/chain/) to uninterrupted training. One rolling 2.44 MB update kept 89% of the improvement in test log loss on top of a 269 MB model.
 
+Did that practice help the model [learn *War and Peace*](llm-compression/book/)? It reached a common prediction target five updates earlier with ordinary book training. Recompressing throughout the book never reached the target in 128 updates.
+
 ![Eight compressed changes to a language model](llm-compression/chain/comparison.png)
 
 ## [Reinforcement learning](reinforcement-learning/)

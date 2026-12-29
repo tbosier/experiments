@@ -64,7 +64,7 @@ def encode(params, anchor, dest, rank):
     return sum(v.nbytes for v in patch.values())
 
 
-def train_chunk(net, params, piece, opt, num, total):
+def train_chunk(net, params, piece, opt, num, total, *, lr=LR):
     net.train()
     history = []
     for x in piece.split(BATCH):
@@ -72,7 +72,7 @@ def train_chunk(net, params, piece, opt, num, total):
             (num + 1) / max(1, 0.05 * total),
             0.55 + 0.45 * math.cos(math.pi * max(0, num / total - 0.05) / 0.95),
         )
-        opt.param_groups[0]["lr"] = LR * rate
+        opt.param_groups[0]["lr"] = lr * rate
         opt.zero_grad(set_to_none=True)
         loss = losses(logits(net, x), x).mean()
         loss.backward()

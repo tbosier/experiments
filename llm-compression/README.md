@@ -6,7 +6,7 @@ I fine-tuned two pretrained language models on WikiText-2. I kept the starting m
 
 ![Cost and accuracy of storing changes](comparison.png)
 
-[Results by model and rank](REPORT.md) · [Eight consecutive chunks](chain/) · [Compact CSV](scores.csv)
+[Results by model and rank](REPORT.md) · [Eight consecutive chunks](chain/) · [From WikiText to a novel](book/) · [Compact CSV](scores.csv)
 
 ## What would I store?
 
@@ -14,12 +14,13 @@ For the 135M model the original weights take 269.03 MB. All 210 trained differen
 
 There is also a reason to keep changes separate. Training on WikiText improved test perplexity from 26.15 to 17.12, but Python source perplexity rose from 8.41 to 9.15. A directly trained rank-four adapter scored 17.22 on WikiText and 9.75 on Python. When I removed the update the original model predictions returned. This small check covers one other kind of text. It cannot tell us which facts or reasoning abilities changed.
 
-## Two experiments
+## Three experiments
 
 1. **[Compress a change after training](REPORT.md).** One pass through the shuffled training windows. Compare rank 1, 4, 16, 64 and 128 with the full change. Permute a rank-four update’s input and output coordinates, try training rank four directly, and apply SVD to the original matrices as a separate control.
 2. **[Learn a stream in pieces](chain/).** Keep corpus order. Reserve the end of each piece, train on the rest, compress, then continue. Compare the saved chain to uninterrupted training, optimizer resets, one repeatedly rewritten update, and the same byte budget spent only at the end.
+3. **[Switch to War and Peace](book/).** Ordinary fine-tuning needed 78 book updates from a rolling WikiText start and 83 from the original model to reach the same validation threshold. Recompressing every 16 book updates missed the threshold. Two separately saved changes worked better on the novel than repeatedly squeezing both tasks into one.
 
-The two protocols use different training windows and orders. Compare numbers within the same experiment.
+The shuffled and streaming protocols use different training windows and orders. Compare numbers within the same experiment.
 
 ## Reproduce
 
@@ -40,10 +41,11 @@ For training I used a GeForce RTX 5090 with CUDA 13.0. The next commands install
 python -m pip install --upgrade --force-reinstall torch==2.14.1 --index-url https://download.pytorch.org/whl/cu130
 python -m pip install -r requirements.txt
 python run.py chain
+python run.py book
 python run.py sizes
 ```
 
-Use `python run.py all` for both. Pick a fresh destination with `--out`. No API key or planner is used. The scripts save local model differences in safetensors format. The repository contains aggregate measurements and per-window scores. It does not distribute the models or the text.
+Use `python run.py all` for all three. Pick a fresh destination with `--out`. No API key or planner is used. The scripts save local model differences in safetensors format. The repository contains aggregate measurements and per-window scores. It does not distribute the models or the text.
 
 ## Measurement details
 
